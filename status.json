@@ -1,0 +1,979 @@
+{
+ "updated": "12-05 13:42",
+ "tz": "Asia/Tokyo",
+ "price": 44660.66,
+ "market": {
+  "price": 44660.66,
+  "range5": 0.5991473157592994,
+  "base5": 0.6770707868246209,
+  "move15": -0.07743548702131564,
+  "prev24": 20.70404614536389,
+  "vol_ratio": 0.49430256462493866,
+  "oi": 33284.16750000008,
+  "funding": 0.0034229953141799996,
+  "ls": 2.63,
+  "ls_chg15": -0.020000000000000018,
+  "ma7_slope": 0.13481763460543306,
+  "ma7_mode": "surge",
+  "cross": {
+   "黄金期货": null,
+   "美债10年收益率": null,
+   "纳指期货": null,
+   "美元指数": null,
+   "原油期货": null,
+   "美元兑日元": null
+  },
+  "stocks": {
+   "updated_ms": 1796445723191,
+   "data": {
+    "QQQ": {
+     "regular": 654.41,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 672.16,
+     "ext": {
+      "price": 647.61,
+      "at_ms": 1796432399000,
+      "session": "盘后"
+     },
+     "fullday": 654.41
+    },
+    "SPY": {
+     "regular": 728.08,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 739.18,
+     "ext": {
+      "price": 723.3,
+      "at_ms": 1796432397000,
+      "session": "盘后"
+     },
+     "fullday": 728.08
+    },
+    "IWM": {
+     "regular": 275.8,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 276.71,
+     "ext": {
+      "price": 274.81,
+      "at_ms": 1796432389000,
+      "session": "盘后"
+     },
+     "fullday": 275.8
+    },
+    "NVDA": {
+     "regular": 138.81,
+     "regular_at_ms": 1796418001000,
+     "prev_close": 150.57,
+     "ext": {
+      "price": 133.63,
+      "at_ms": 1796432399000,
+      "session": "盘后"
+     },
+     "fullday": 138.81
+    },
+    "MSTR": {
+     "regular": 64.4,
+     "regular_at_ms": 1796418001000,
+     "prev_close": 70.96,
+     "ext": {
+      "price": 61.06,
+      "at_ms": 1796432399000,
+      "session": "盘后"
+     },
+     "fullday": 64.4
+    },
+    "COIN": {
+     "regular": 91.32,
+     "regular_at_ms": 1796418001000,
+     "prev_close": 97.38,
+     "ext": {
+      "price": 88.51,
+      "at_ms": 1796432398000,
+      "session": "盘后"
+     },
+     "fullday": 91.32
+    },
+    "BMNR": {
+     "regular": 12.27,
+     "regular_at_ms": 1796418002000,
+     "prev_close": 13.17,
+     "ext": {
+      "price": 11.7215,
+      "at_ms": 1796432398000,
+      "session": "盘后"
+     },
+     "fullday": 12.27
+    },
+    "CRCL": {
+     "regular": 44.7,
+     "regular_at_ms": 1796418002000,
+     "prev_close": 45.61,
+     "ext": {
+      "price": 43.23,
+      "at_ms": 1796432384000,
+      "session": "盘后"
+     },
+     "fullday": 44.7
+    },
+    "HOOD": {
+     "regular": 69.06,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 73.2,
+     "ext": {
+      "price": 67.5668,
+      "at_ms": 1796432399000,
+      "session": "盘后"
+     },
+     "fullday": 69.06
+    },
+    "MARA": {
+     "regular": 5.075,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 5.82,
+     "ext": {
+      "price": 5.019,
+      "at_ms": 1796432399000,
+      "session": "盘后"
+     },
+     "fullday": 5.075
+    },
+    "IREN": {
+     "regular": 14.48,
+     "regular_at_ms": 1796418001000,
+     "prev_close": 16.3,
+     "ext": {
+      "price": 14.0603,
+      "at_ms": 1796432370000,
+      "session": "盘后"
+     },
+     "fullday": 14.48
+    },
+    "BITO": {
+     "regular": 12.92,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 13.91,
+     "ext": {
+      "price": 11.6985,
+      "at_ms": 1796432396000,
+      "session": "盘后"
+     },
+     "fullday": 12.92
+    }
+   }
+  },
+  "taker": {
+   "sell": 340368815.0528,
+   "buy": 305966170.3303
+  },
+  "oi_coin": 14475.002065705052,
+  "oi_chg1h": -1.375443228493467,
+  "px_chg1h": 1.360462212731517,
+  "ls_1h": 2.65,
+  "ls_chg1h": -0.03000000000000025,
+  "liq_1h": [
+   {
+    "long": 1000329.0,
+    "short": 11101539.0,
+    "source": "全网（Coinalyze）"
+   },
+   {
+    "long": 17010.0,
+    "short": 657144.8859099998,
+    "source": "OKX"
+   }
+  ],
+  "oi_chg15": 0.41171037684524237
+ },
+ "ruler": {
+  "session": "工作日非美股时段",
+  "activity": "活跃",
+  "h1_median_pct": 0.61,
+  "h4_p80_pct": 2.17,
+  "h1_median_pts": 272,
+  "h4_p80_pts": 969
+ },
+ "upcoming": [],
+ "alerts": [
+  {
+   "time": "2026-12-05T04:38:06.174931+00:00",
+   "time_local": "12-05 13:38",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] 加密货币，超53万人爆仓！比特币跌破43000美元 - Sohu",
+   "body": "直接相关 利空 · 来源：Sohu · 发布 12-05 13:38\n加密货币，超53万人爆仓！比特币跌破43000美元 - Sohu\n\nhttps://news.google.com/rss/articles/CBMijAFBVV95cUxNVmxwdXdIZDI4dkpQOTltVzQySEcycnFKVkFIc2lvUjVIVnFxWnZmczZOMjRIMlFaRzN3M0o4ZFpDVHRQRFczczdjdFZsZXd6cXlCUnVBRXg4UkN4NnFaSVRtOHF2VlBNbGJFZlFaQ1pQaThuWS1TZG5iVWxhelk4RFhOYnNMM3lxT1cxeA?oc=5\nBTC 当时 44,693",
+   "email": false,
+   "subject": "[Google新闻·中文] 加密货币，超53万人爆仓！比特币跌破43000美元 - Sohu"
+  },
+  {
+   "time": "2026-12-05T04:36:10.573637+00:00",
+   "time_local": "12-05 13:36",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 3/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近6根收盘都在MA7上、近3根量连续递减、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 3/6"
+  },
+  {
+   "time": "2026-12-05T04:36:04.336260+00:00",
+   "time_local": "12-05 13:36",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin fell below $50,000 for the first time s... - Pluang",
+   "body": "直接相关 中性 · 来源：Bitcoin Magazine、Pluang、www.tokenpost.com · 发布 12-05 13:36（3 家来源报道）\nBitcoin fell below $50,000 for the first time s... - Pluang\n\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxNRGZwMy14R0tuekowZWxLODRENnlxSzJLZ3dYbk5weVM1Q09ybUltaWEzc1BEdDBQcmNrRC1HQ1hvR3EyWFJseTVCVHdQWkg4dlkwdkppLXlFc3JENDZQNnBsbzlxdldpdDFoRXFnWmM5M1RPb1NYR2lVZ24tY2NDSkJNbkdla0xLM2MzUE1MaUNiVHgwc2szVlhBcw?oc=5\nBTC 当时 44,735",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin fell below $50,000 for the first time s... - Pluang"
+  },
+  {
+   "time": "2026-12-05T04:32:11.370618+00:00",
+   "time_local": "12-05 13:32",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「MACD正柱比上一根短」。现在满足的是：近6根收盘都在MA7上、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2026-12-05T04:29:00.157817+00:00",
+   "time_local": "12-05 13:29",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「近6根收盘都在MA7上」。现在满足的是：近6根收盘都在MA7上。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2026-12-05T04:27:47.870947+00:00",
+   "time_local": "12-05 13:27",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟涨跌 +0.59%",
+   "body": "单分钟涨跌到了 0.5%。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟涨跌 +0.59%"
+  },
+  {
+   "time": "2026-12-05T04:20:58.098604+00:00",
+   "time_local": "12-05 13:20",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「MACD正柱比上一根短」。现在满足的是：近3根量连续递减、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2026-12-05T04:20:58.098350+00:00",
+   "time_local": "12-05 13:20",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2026-12-05T04:20:58.098025+00:00",
+   "time_local": "12-05 13:20",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 1/6",
+   "body": "刚满足「MACD正柱见顶衰减」。现在满足的是：MACD正柱见顶衰减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 1/6"
+  },
+  {
+   "time": "2026-12-05T04:20:48.337852+00:00",
+   "time_local": "12-05 13:20",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "5 分钟 MA7 斜率放缓",
+   "body": "5 分钟 MA7 斜率放缓：峰值 0.185%/根，现在 0.081%/根，低于峰值的 60% 并且逐根走低。放缓≠反转。不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 5 分钟 MA7 斜率放缓"
+  },
+  {
+   "time": "2026-12-05T04:19:43.827146+00:00",
+   "time_local": "12-05 13:19",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Why A Cybersecurity Scare Sent Bitcoin And Other Cryptocurrencies Down Sharply? - ETV Bhar",
+   "body": "直接相关 中性 · 来源：ETV Bharat、NBC Bay Area、The Manila Times · 发布 12-05 13:19（3 家来源报道）\nWhy A Cybersecurity Scare Sent Bitcoin And Other Cryptocurrencies Down Sharply? - ETV Bharat\n\nhttps://news.google.com/rss/articles/CBMiywFBVV95cUxNbkdZMTV6cmRDOHFHbk9ESllwOUMzR1c0WmprOFJCbTBuU3FtaDd3ajRoQldnbnlXVUZfYWJ4QjBSR2F5WElTWTRUbFhTNS10b3ZqZzdWSkoxV3VDOFJyWW1WVGVhdlBSNkVVcUFkMktWWVpjMlNJcE1xTmtSeTBWa096dk1uLVJQcTcycmxhTzI2dk5GeGJUUXZyNjlfVlJlZjUyX3NRNkJXUFJZU3VkOG1NZEVCcldmYWlFVU9hQ2RmbFBZenR4a3h0Y9IB0AFBVV95cUxOdEd3VG9OYWpZZFBzbGFrNlpSakxfY25rQ1RpX3R0d1FLOGFMMExZazA1MWJzZmF0TmZjV0hLUVAyRnNQcm1fNkU2bU1YWWZPS3ZaSmZTVlBiOW1GajFJUWxHSTY0OXV0OFpiSUpXekZuU05POVFzMjNHN085V3lEUHg0VXRRVW9BanNlTlRJLWtPVGpYWlhKQ0UwVTNRdXBMVVFkOGlSYXc4cndxbGdOeHRGVEdpQ09qazVfNF9yWmJZSVlaWEx3Rm9SSmRJc0tp?oc=5\nBTC 当时 44,442",
+   "email": false,
+   "subject": "[Google新闻·比特币] Why A Cybersecurity Scare Sent Bitcoin And Other Cryptocurrencies Down Sharply? - ETV Bhar"
+  },
+  {
+   "time": "2026-12-05T04:19:43.825620+00:00",
+   "time_local": "12-05 13:19",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Solana fell to $52.10, its lowest since November 2023, during a crypto selloff that liquid",
+   "body": "直接相关 利空 · 来源：Pluang · 发布 12-05 13:19\nSolana fell to $52.10, its lowest since November 2023, during a crypto selloff that liquidated $2.29 billion in positions. - Pluang\n\nhttps://news.google.com/rss/articles/CBMifkFVX3lxTFBNSnY4TDBXRGFoQkhjWmcwTU1iVnppa0VRNTFTMi0tRUkwU3VSNkJzeUduWnJJRlhRQUZMTTFNd1hmSmxIeVNBN0Y5a2RZb3REY1JNUEZRaEtfNGxlb1FhU0hTckNzRkIwdFpEV0t6aGRuU2k3aFZVd2NQSW5aQQ?oc=5\nBTC 当时 44,442",
+   "email": false,
+   "subject": "[Google新闻·比特币] Solana fell to $52.10, its lowest since November 2023, during a crypto selloff that liquid"
+  },
+  {
+   "time": "2026-12-05T04:18:39.049927+00:00",
+   "time_local": "12-05 13:18",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟涨跌 -0.53%",
+   "body": "单分钟涨跌到了 0.5%。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟涨跌 -0.53%"
+  },
+  {
+   "time": "2026-12-05T04:16:44.924161+00:00",
+   "time_local": "12-05 13:16",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin Sees $21.37 Million in Long Liquidations in One Hour - www.tokenpost.com",
+   "body": "直接相关 利空 · 来源：www.tokenpost.com · 发布 12-05 13:16\nBitcoin Sees $21.37 Million in Long Liquidations in One Hour - www.tokenpost.com\n\nhttps://news.google.com/rss/articles/CBMiWkFVX3lxTE1nWWd6a2NiTmxQdVhVY0twdUdHdE1GbHVhWlNFNE42UmZpZm1pWXhWSVBpNlFvSVRvWUhCRTRfLW1MWjRNeEgzS1dXNXdndklqOFVTSFhlT2d4dw?oc=5\nBTC 当时 44,618",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin Sees $21.37 Million in Long Liquidations in One Hour - www.tokenpost.com"
+  },
+  {
+   "time": "2026-12-05T04:13:49.509713+00:00",
+   "time_local": "12-05 13:13",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「RSI6>70」。现在满足的是：RSI6>70。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2026-12-05T04:13:49.509410+00:00",
+   "time_local": "12-05 13:13",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 1/6",
+   "body": "刚满足「RSI6触及70」。现在满足的是：RSI6触及70。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 1/6"
+  },
+  {
+   "time": "2026-12-05T04:13:39.796502+00:00",
+   "time_local": "12-05 13:13",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "5 分钟阶梯三连阳",
+   "body": "连续 3 根阳线，实体都不小于全幅的 40%，收盘逐根抬高，回踩不深过前一根全幅的一半，合计涨幅不少于 0.30%。只是形态提醒，没有对应的三连阴。不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 5 分钟阶梯三连阳"
+  },
+  {
+   "time": "2026-12-05T04:07:31.633362+00:00",
+   "time_local": "12-05 13:07",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin fell 0.69% to $44,295 as $34.01 million in positions were liquidated in one hour. ",
+   "body": "直接相关 利空 · 来源：Pluang · 发布 12-05 13:07\nBitcoin fell 0.69% to $44,295 as $34.01 million in positions were liquidated in one hour. - Pluang\n\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxNZDkyMWttRXVwQTk0M3dXM0VaT1FlbGNva09ULXVXMF9TSlZGUXhkNUlKcE1pRVhXeTVRVEdlTWlSQ0JNT3FsV2EtWXpDc0lDQXpWZ2N0V0VMLWNieGpkc1Jqb20wbk4wUkQzQnpWYWUySUZzaC1JVFhRUlJoYldoUjdfbWJhM1BMczdsS0xiVWJaMzND?oc=5\nBTC 当时 44,242",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin fell 0.69% to $44,295 as $34.01 million in positions were liquidated in one hour. "
+  },
+  {
+   "time": "2026-12-05T04:07:31.631815+00:00",
+   "time_local": "12-05 13:07",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin saw $7.77 million in short liquidations as its price rose 0.11% in one hour. - Plu",
+   "body": "直接相关 利空 · 来源：Pluang · 发布 12-05 13:07\nBitcoin saw $7.77 million in short liquidations as its price rose 0.11% in one hour. - Pluang\n\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxQczNBU2RSbEltYTU2VTNONzVZc3AxdFJjVU5zbUU4LXNHQmJhNk92aDRwTm1xc1lhdUtmZTBjcDkxNFZ1Wk9DZ3AyZVJod2J4eGhzcjhuVS1YS083MEhYVXowZlhXWXVlRktfQlNYc195VkdqbzNNdkl1UFJBbGdHSjFXLUNVQlo4UXgtZXJGalVWTkNmVUQ4?oc=5\nBTC 当时 44,242",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin saw $7.77 million in short liquidations as its price rose 0.11% in one hour. - Plu"
+  },
+  {
+   "time": "2026-12-05T04:04:32.795594+00:00",
+   "time_local": "12-05 13:04",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Why Is Bitcoin Down Today? Price Falls 14.9% to $44,225 on Quantum Fears and ETF Outflows ",
+   "body": "直接相关 利空 · 来源：Around Prague · 发布 12-05 13:04\nWhy Is Bitcoin Down Today? Price Falls 14.9% to $44,225 on Quantum Fears and ETF Outflows - Around Prague\n\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxQOVpqbE1tdVBpTFlfYmxJZ1BkYkloQ0VvYXZQUDFucFVVR0xVRTh4Y2lrRC1ueXZxMTFHY0Q5WEhab3pDckdRMGVSdXQ0QXdaUVBtVm5aT2V1dldEMlZhRXdvUmtpRXZUQ2Q5Zm9ldUFsRFJ3Rm1zREdSTjhFRjBZQUFlYTVXeFgtS0pRN1dVU0VWd0txWEgtV2RweWVKLWdjbVlKeGp2VG9ZQ0I4Nnh0ZEtB?oc=5\nBTC 当时 44,194",
+   "email": false,
+   "subject": "[Google新闻·比特币] Why Is Bitcoin Down Today? Price Falls 14.9% to $44,225 on Quantum Fears and ETF Outflows "
+  },
+  {
+   "time": "2026-12-05T03:58:39.611025+00:00",
+   "time_local": "12-05 12:58",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 3/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：MA7准备上穿或10根内刚上穿MA25、近3根量连续递减、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 3/6"
+  },
+  {
+   "time": "2026-12-05T03:58:33.710299+00:00",
+   "time_local": "12-05 12:58",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] 加密货币全线暴跌致52万人爆仓，比特币年内跌50%-36氪 - 36kr.com",
+   "body": "直接相关 利空 · 来源：36kr.com、凤凰网财经 · 发布 12-05 12:58（2 家来源报道）\n加密货币全线暴跌致52万人爆仓，比特币年内跌50%-36氪 - 36kr.com\n\nhttps://news.google.com/rss/articles/CBMiWEFVX3lxTE5CckxYMzlmY3B5SWhaa2puN190XzZZaUFSZlEwRTQxdFp4ZHlsRk9zNk9pYUhvU3pNZHpuWFBiaEJiSENRZm5hdWZkcG5NMnB1Yk9NazJTd2g?oc=5\nBTC 当时 44,096",
+   "email": false,
+   "subject": "[Google新闻·中文] 加密货币全线暴跌致52万人爆仓，比特币年内跌50%-36氪 - 36kr.com"
+  },
+  {
+   "time": "2026-12-05T03:54:33.793388+00:00",
+   "time_local": "12-05 12:54",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 3/6",
+   "body": "刚满足「MA7上穿后拐头准备下穿」。现在满足的是：J>100后拐头向下、MACD正柱见顶衰减、MA7上穿后拐头准备下穿。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 3/6"
+  },
+  {
+   "time": "2026-12-05T03:54:27.787836+00:00",
+   "time_local": "12-05 12:54",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] CoinGlass|Binance - 加密货币|比特币|爆仓|量子计算_新浪新闻 - 新浪网",
+   "body": "直接相关 利空 · 来源：新浪网 · 发布 12-05 12:54\nCoinGlass|Binance - 加密货币|比特币|爆仓|量子计算_新浪新闻 - 新浪网\n\nhttps://news.google.com/rss/articles/CBMiY0FVX3lxTE83RnJDOThsZ0J1WW9HM05FN3FmUzhxVDNDdHRfUTRCTXowXzVqbDdhZjJsalZqS2tucGNhcjJCVXNDVDVEN0FJSWZTQUtfc1gzRWJkby1fWDV3QjdHZVdMdm51aw?oc=5\nBTC 当时 44,193",
+   "email": false,
+   "subject": "[Google新闻·中文] CoinGlass|Binance - 加密货币|比特币|爆仓|量子计算_新浪新闻 - 新浪网"
+  },
+  {
+   "time": "2026-12-05T03:50:35.313893+00:00",
+   "time_local": "12-05 12:50",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 2/6",
+   "body": "刚满足「J>100后拐头向下」。现在满足的是：J>100后拐头向下、MACD正柱见顶衰减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 2/6"
+  },
+  {
+   "time": "2026-12-05T03:48:27.811202+00:00",
+   "time_local": "12-05 12:48",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Fed rate decision December 9: bitcoin ahead of CPI - CryptoTicker.io",
+   "body": "直接相关 中性 · 来源：CryptoTicker.io · 发布 12-05 12:48\nFed rate decision December 9: bitcoin ahead of CPI - CryptoTicker.io\n\nhttps://news.google.com/rss/articles/CBMiggFBVV95cUxQSWFYNHVXXzlUYVM1Sm9kUF9ObENsU1VHeHRfZ2sxdW9IYnJvdWNYNWZvblZxX0lJVE9Dckk1czZWbnJMaDBxQ3hLbTJVSEdaSkxCQXhfNG9PVldGUFhsc2xKT0lQY1kwNzZVcE9yd3JKVEhhRVFLVGNNdUtXdFhleUlR?oc=5\nBTC 当时 44,291",
+   "email": false,
+   "subject": "[Google新闻·比特币] Fed rate decision December 9: bitcoin ahead of CPI - CryptoTicker.io"
+  },
+  {
+   "time": "2026-12-05T03:46:28.218660+00:00",
+   "time_local": "12-05 12:46",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] 爆仓卖压把比特币一天打回两年前 十字路口紧盯两大关键指标(美股天天说直播片段20261204) - Howl.Link",
+   "body": "直接相关 利空 · 来源：Howl.Link · 发布 12-05 12:46\n爆仓卖压把比特币一天打回两年前 十字路口紧盯两大关键指标(美股天天说直播片段20261204) - Howl.Link\n\nhttps://news.google.com/rss/articles/CBMiO0FVX3lxTE9saGl5Z1FLMEplSnZDX3pDY2E2elhhbWJtZVpyeGc4QWY3M0k1cDFyaWJGT2JxNXF4aVBz?oc=5\nBTC 当时 44,280",
+   "email": false,
+   "subject": "[Google新闻·中文] 爆仓卖压把比特币一天打回两年前 十字路口紧盯两大关键指标(美股天天说直播片段20261204) - Howl.Link"
+  },
+  {
+   "time": "2026-12-05T03:46:28.211154+00:00",
+   "time_local": "12-05 12:46",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] 比特币一度跌至 4.18 万美元：量子恐慌、杠杆出清与美联储预期 - 吴说",
+   "body": "直接相关 中性 · 来源：吴说 · 发布 12-05 12:46\n比特币一度跌至 4.18 万美元：量子恐慌、杠杆出清与美联储预期 - 吴说\n\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnFfbDh2cGlaRUY2Zm5zblM5NWJiR3NkekJlMExmUzlBQzY4MGFSSUhWRzRyOVFRbHV6NzUtM0E1OTRVZXVvdHY1VHktX1lsVUU2WFctTWZiTVhucUhKVTFGN0VoLTk2bXpNTkRiZlJzVzNScF81WE5TRnJQWDUxanJKazd6Ykt3U2J3RXZQYXhpUlY3STg3U29oLUswUktXZW5CR2I1QlJQR1k?oc=5\nBTC 当时 44,280",
+   "email": false,
+   "subject": "[Google新闻·中文] 比特币一度跌至 4.18 万美元：量子恐慌、杠杆出清与美联储预期 - 吴说"
+  },
+  {
+   "time": "2026-12-05T03:46:28.209837+00:00",
+   "time_local": "12-05 12:46",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] 比特币闪崩至4.2万美元，超52万人爆仓，特朗普旗下公司面临抵押清算风险提供者Investing.com - 英为财情 Investing.com",
+   "body": "直接相关 利空 · 来源：英为财情 Investing.com · 发布 12-05 12:46\n比特币闪崩至4.2万美元，超52万人爆仓，特朗普旗下公司面临抵押清算风险提供者Investing.com - 英为财情 Investing.com\n\nhttps://news.google.com/rss/articles/CBMic0FVX3lxTE5sTnJ6ekQ0TFloRTZwM3hnMnNaUjQwTDFHMl9WdFZSNEp4THdrSmhYc1R3enV1VXJFekJDcmV6Mzh3RU9Ya2xRNFBWVWhLV1FSZVdYS3lqZ0lkMlpENDQ0Y3VfLXg4T3dPajluUi1WdGdyLTA?oc=5\nBTC 当时 44,280",
+   "email": false,
+   "subject": "[Google新闻·中文] 比特币闪崩至4.2万美元，超52万人爆仓，特朗普旗下公司面临抵押清算风险提供者Investing.com - 英为财情 Investing.com"
+  },
+  {
+   "time": "2026-12-05T03:46:28.204241+00:00",
+   "time_local": "12-05 12:46",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] 加密市场继续暴跌：比特币价格一年腰斩，近24小时超52万人爆仓 - ThePaper.cn",
+   "body": "直接相关 利空 · 来源：ThePaper.cn · 发布 12-05 12:46\n加密市场继续暴跌：比特币价格一年腰斩，近24小时超52万人爆仓 - ThePaper.cn\n\nhttps://news.google.com/rss/articles/CBMiYEFVX3lxTFBmby1PM2tiOElRU05PejlpcDAtdDhoSDdzdlF5VzFINExWdDd5a2NYWTRuY2JyTFlGRGlqZTBjRDFfSTEwa1JmUTZaaWVnZDV5V1l3SVI3Y0FpN1RWR1JGSQ?oc=5\nBTC 当时 44,280",
+   "email": false,
+   "subject": "[Google新闻·中文] 加密市场继续暴跌：比特币价格一年腰斩，近24小时超52万人爆仓 - ThePaper.cn"
+  }
+ ],
+ "news": [
+  {
+   "time": "12-05 13:42",
+   "source": "Google新闻·中文",
+   "title": "加密货币，超53万人爆仓！比特币跌破43000美元 - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUtKbmE1RlBtRzB6cVV1VzdaZzRaZFNfRWZuWmVnVWF3eUs2N25wUUNTcHhPLXRyQmNoTmlJdTJ5ZUZWZFpSSzVpNVBNM0tMMS1FdjhyNnRQQlRlYTFZdkRnVjgtWU5KbVpGX1VoUC1zMHVpbjBXalhUQlBRWGEzRGlyVjAzYnds?oc=5",
+   "level": "yellow",
+   "relevance": "直接",
+   "lean": "利空",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:42",
+   "source": "Google新闻·地缘",
+   "title": "Ahn Bo-hyun's Sacred Jewel Hits Prime Video as a Goryeo War Epic - AltBollywood.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWUNEVl94cVNxZUttOFVNOVY0V1E1QW53XzBURlhrcWJJZTdUTEd2TUM3Qy1lSEJxY0pIajNCelJhY0FkZTVSSEZKV01KaDV5WkdubDFud2xqTmlwUmN3RTZMaXlROVI3cmUzTXBfOHRiRHNpdTA1UnNBVGtld3dlRlhHQVZ2Rlp2T3B5STY3Tzg5UnJmc2ZXZUhpU1VlVEdWZkVOblpYMHFBMUZk?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:42",
+   "source": "Google新闻·地缘",
+   "title": "From the language movement to the liberation war: what’s inside RU’s museum? - The Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0F5TW8yUXpGaHM0ejNpenJoTVd0SUlvZTZUS0dldEdpZEtzMExOZEx3TEN1Y1BuZE1WczJKOFRGa2E2a3N2eEFtQ0lyUFB2ZGZvaEl2Tm1iTTNxbnZVUkQwUjlPQm1tUUstOWRKam9scEM3QVNyVUk1aWt2MFpnOGt4TEJ6TmVTYTA3MGlPelpRZ2VVMkEzNTgzd3NFZ2M4enBuNVg5el9kazg?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:42",
+   "source": "Google新闻·地缘",
+   "title": "Worse than War: Solutions on reducing violence could have massive social and economic impacts - The Irish Times",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVpWSWlUVHl5d0lsUXhSWFJqM3R3b01uNkZua0tPWUxleG1VMnNlOHU4T2VBRUdlUFUwR3lPYkR4Q1Q2ZGE1MUU1NWVTXzMwVjhMSDZHY1hCNjVrb0diZkpKSVBUSWtiSGRkUy1oNWlqaEx3VWc0OTdleUQ3ZDhQT2oweXNVTnNkeUxjcGNtdWpzZ1hOLUlqY3pmOHlyTHlsTW9KbkM3RW1nTTJEQkRITloxNV9jZzdsa2J4NC1YVTFrR2dXWmxRdjhPWkl6N1hfNkp0RWFWT0FQZDZNTENBbTdXQlpzR3M?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:42",
+   "source": "Google新闻·地缘",
+   "title": "Ansarullah forces report 52 Saudi air and missile attacks on Yemen - ABNA English",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYTE5WXZRekZXQmtXck91RmRrTXdacnlndXRtSkIxNGlIODMzSE9sQy15Ry1YVTdMZFVFbDg5UjA5Ym5MNjhvNlNuM3E4VEl5ZGNnU3RsWmdsWWNXWVFyUW1CWWpELTdoNjBOTHBmQW1ScWYxaU04QWE0ZUt3eDhMQ19HU1E2Y255bjZIT3RhRE5NbFhJZUYwbXlnTQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:42",
+   "source": "Google新闻·宏观",
+   "title": "USD/JPY Weekly Outlook: What will it take to break the dollar? - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOclYyT1BwTE9NU19sOHc2X1pzeWRRYlpmYlZ0Wkg4Y1NmREVCUnVQQ1NWX21mV0RoazhWSTcyU3dYOGdKNHJUQWVQM0lKWXBqNGtvSEgyMmMtRS1EUGVnRndoZzV4UENUNkdqTWtrV2JsQUx6TklHbjNCWGdhLWVlMjlPdVRjTWZBRWFfczRhWk9JTW5Ja25KNTdfRWREOXN4bFFkTFR2UQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:40",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin Price in USD Plummets 15.71 Percent to US$43,865, What Caused the BTC Price Drop? - Aktualita.co",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QclFDalZXWUVCRjNDT3NVSmgtNmlDeXJjNHg4SHJ6U0F0UHF1UFJZdVBSZE0zUUpkaEZVUUc1TU1xUGM3NjdwajdreXRQU2wxbExuQVF6Sl9tMzZCM1dHVUh6aFBkMllDSzRuSVBReDJsX1E?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:40",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin Well Announces Cyber Security Incident - Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHcS1tUTVyMFZKSkNfckZOZXk0VktjU2RKcjVFX0lSRC1Xejl5UDZ0MmR2M0dHMkRycWZQVGNiU2hLTXRrQmdSRHFTNUEzS0doQ09jWlowd0RjTUtzRGxYRmU3YXpOODVNQi1QbWJVeGVLWFFvTmxucnItaEx0UQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:38",
+   "source": "Google新闻·中文",
+   "title": "加密货币，超53万人爆仓！比特币跌破43000美元 - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmxwdXdIZDI4dkpQOTltVzQySEcycnFKVkFIc2lvUjVIVnFxWnZmczZOMjRIMlFaRzN3M0o4ZFpDVHRQRFczczdjdFZsZXd6cXlCUnVBRXg4UkN4NnFaSVRtOHF2VlBNbGJFZlFaQ1pQaThuWS1TZG5iVWxhelk4RFhOYnNMM3lxT1cxeA?oc=5",
+   "level": "yellow",
+   "relevance": "直接",
+   "lean": "利空",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:38",
+   "source": "Google新闻·地缘",
+   "title": "Maatrubhumi: May War Rest In Peace Review, Cast, Story and What Critics Are Saying - TechnoSports Media Group",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aDNhVllteTBDTGlYTUIyUGswWW9NbFRMazNTckhUdGpxZjJWVHEydjV5dU1xUVZWV09CMzZ4QXJPYTQ5T1BEaVZOQnJVNWJqYTJDZXFNSTdzMmdpbUJVdmU0b0Q?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:38",
+   "source": "Google新闻·地缘",
+   "title": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours - inkl",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSER1U2ZSYTFseFJTWG1MU3pRUDNsZVhvNWZIQmpTa2dBNF8wbGZzX0RVcXd6Z01zLUNpRy1Xdk9kb1FhT1l2TkFXSVBhMUdzeHVCTUpnQ2t4UTllM011bW1WQmF5d1dRanNmRmd0X29md3QwZ0hpQ2hjQ0lLZkFWbkcxejdCVlhfQm42cmlYWXBRLUFFeTNkUmZqbDRUMk9KcTRYQ1JjLXc1WDdDSlVGNzJGNjQ4NVN3Q2RlM3k4R0o?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:38",
+   "source": "Google新闻·地缘",
+   "title": "Oil prices are fluctuating between the prospect of weak demand and supply risks. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbVdCNDlmUGZCdUJKUURYcWNLRzZpQ3NrODZpZ2Q5eDNtMWJpT3RwVGo2RzhLeTlTQ3lYbERHUUlBRjdwb01zWHpGd1UzVTNfemI5WVJmbWhFRFhmT0w2ak1mcVlwSjMyX2k1U2wzbXZVVS1PeHhtb1NqaGpTWFJ5bWZnRjFONE56emUzSFN1M2xQUU1hOWc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:38",
+   "source": "Google新闻·比特币",
+   "title": "US Payrolls Fell 6,000 in November as Fed Hike Bets Hold - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fbXVWS3NPelFkdzF5Rlk4YVBYOGV6d2NhYk9DQ0VRNlFvNW01TkFIRHZfRk00dXgzMzVKOEsxLThqb1dDYWpXWGNfNDlnMURkVTlpZWNxU0lMa2dMZTV3dGpCVkdnU1R6OFE?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:38",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin slides below $45,000 after intelligence agencies urge post-quantum cryptography - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOEloLVMzclBkVFZ5V28wMHk3d2xSYlZ3d0psbmJSUGdxdnpVTFFrS0dTbXItaWx4WWVRa0dFOTRkbEdSLTNYbS10dmQyTWJIdWpCcE0wN0hCMVFXejBvWmtzLXVaNGdXNUJSYVF3ZHRSV2lKelBUeTF4ZkhCa1hVWDJNOG1yZ21DT0lhNzcwSk4wc3JTV2NLQ0o5T09pZWNNaWdJZ1lKRUN4OGhybXJ1ODVqX0t1VFN4Vmp5ZkN4V3ItT0FJMUw1bU1fT2E?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:38",
+   "source": "Google新闻·比特币",
+   "title": "Who is Adam Back? The Blockstream CEO who says bitcoin's quantum scare is 'under control' - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXhub3pIa0RMUFc3dUFaZ1NldGV4a181cUtFLTY4U1NVanRQNXNOS1NvNlE4eHhkZXc4OGxOWGZDeE9sTGROXzFFeXpPSTBXTVpFRi1sZTBqSmRLRGx6ZXNCaWdPWlR1R1dnTnRRc3VzVTBpOW9RLU1DNTVpMVNWVjhtRk9MOFIxaU1BRnZ2cHYzWlh3N1U5T3QzcVNOZEZKaGJJRC05bWpUTV9C?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:36",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin price on 4 Dec at 10:40 pm ET Prediction & Odds - Bitcoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JZk1WMGVGUkNXWUhveUVSRFZMNjRDSTNMQTVGRVVuYW5jVUg4VWVPc2JjM3YxYWUzVTBjWFNHb0lmYnhuWWlEd3JycklUTlBDdnd6OVEyWmltS3lrRXFUUk9UcHdveFVWU2dySGFSNkZ0R1ky?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:36",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin price on 4 Dec at 11:30 pm ET Prediction & Odds - Bitcoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtZ3Z3dm9kU1NBeVFSRUJiTFluNnBtZ2tMVGNVaGpTMlBLdTNxNjlIckMzTDdpak9UZXc5WW9jTk5ZYXhUVXp2cDBvc0gwQm96ZGRlaUpyd3RXUnhlbG42U1c2ekFrN2F0NVpiSklrdWVyMlRN?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:36",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin price Today at 11:35 pm ET Prediction & Odds - Bitcoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXQUlVbG9GaFBCNHlrVi1Ed3hSeE1zWW1DZ20xb0l0Nm1EdHotelNza2U4cy1oLVFlazJ1RWhiak13MDFtN3VFc2h0Y0w4blJfS3V4ck93dEV0VTNFX2VhV0xjOE1oeHdUNUFLdXdGQ3h4WkJW?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:36",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin fell below $50,000 for the first time s... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGZwMy14R0tuekowZWxLODRENnlxSzJLZ3dYbk5weVM1Q09ybUltaWEzc1BEdDBQcmNrRC1HQ1hvR3EyWFJseTVCVHdQWkg4dlkwdkppLXlFc3JENDZQNnBsbzlxdldpdDFoRXFnWmM5M1RPb1NYR2lVZ24tY2NDSkJNbkdla0xLM2MzUE1MaUNiVHgwc2szVlhBcw?oc=5",
+   "level": "yellow",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:34",
+   "source": "Google新闻·中文",
+   "title": "量子恐慌来袭，但美国政府的 16.4 万枚 BTC 却至今未动 - 区块周刊BlockWeeks",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsZnhCZllQVzRIV2hIZEx5MkxScnZVbzF0b3lVYWhUSGhEQnlvZFF5akNBTWJHVklnakJnMzZHZGZKZGlrOGFrZGtn?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:34",
+   "source": "Google新闻·中文",
+   "title": "人工智能威胁密码学：比特币崩溃。银行和大型科技公司纷纷采取措施应对。 - L'Unione Sarda",
+   "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNRU9EUHhhVExJeTFiWjhWaWJVZ0llZG9YbEotRnowRjVMSTZrb2o3NlRZT3NESXpfWXcxNVFMVkVSNmhrZjVCUDAzUENObllodzRNR1dFTi00a0dDTXdUZm1DOEtydnZjSWhneE5NbC1YaDlOeURDNUYySmUzRVN5ejNDWTczVWZwdHhPTDZxTmJhLTdBR2ZJa2UwMW9EMnNXY2xodVZQUUNTZDNaNDNWdmh6NHFmeW9raUc2elB0d1duT3BoQWowLWRtNVNYeFNHbFpWRVJ1UFk3Mm51bVRiYXI3UU40dHpVbU5ZcFk2ckdVcVFTVXBNc2ozbkk1SkYyV3BRVjAzbHQ5NE14R3NBN0oyeWtkdTJQOE9ubkNlNmdNTDNKUDdWMnZIbnJlUHRWcUdmOGJiSDNLMFNKSHRvenR0R3R6QzNtVjc3WF9hVE8wTGZaYlRSQ2NrbVFMXzY4MWxBcEZudDZiRDNCSlh0SC1MTm9qN1JWMFR5VzhzdVRKSDdyRi1QVE56S1pnYnV1ekRoeVNWUUJYWDAtNG1TaUNaV1ZwNHJtNk1VTnNoUlhSTXZPa0tPUVJjcDAteGhkYk9iU0daUjFSTDYtb0RYZWhlZWXSAdQDQVVfeXFMTUVPRFB4YVRMSXkxYlo4VmliVWdJZWRvWGxKLUZ6MEY1TEk2a29qNzZUWU9zREl6X1l3MTVRTFZFUjZoa2Y1QlAwM1BDTm5ZaHc0TUdXRU4tNGtHQ013VGZtQzhLcnZ2Y0loZ3hOTWwtWGg5TnlEQzVGMkplM0VTeXozQ1k3M1VmcHR4T0w2cU5iYS03QUdmSWtlMDFvRDJzV2NsaHVWUFFDU2QzWjQzVnZoejRxZnlva2lHNnpQdHdXbk9waEFqMC1kbTVTWHhTR2xaVkVSdVBZNzJudW1UYmFyN1FONHR6VW1OWXBZNnJHVXFRU1VwTXNqM25JNUpGMldwUVYwM2x0OTRNeEdzQTdKMnlrZHUyUDhPbm5DZTZnTUwzSlA3VjJ2SG5yZVB0VnFHZjhiYkgzSzBTSkh0b3p0dEd0ekMzbVY3N1hfYVRPMExmWmJUUkNja21RTF82ODFsQXBGbnQ2YkQzQkpYdEgtTE5vajdSVjBUeVc4c3VUSkg3ckYtUFROektaZ2J1dXpEaHlTVlFCWFgwLTRtU2lDWldWcDRybTZNVU5zaFJYUk12T2tLT1FSY3AwLXhoZGJPYlNHWlIxUkw2LW9EWGVoZWVl?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:34",
+   "source": "Google新闻·中文",
+   "title": "黄金：美联储预期暂时限制上涨空间 – 道明证券 - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeUlETjltd3NzcVlBTnBIR2xvU1FCNmh4MU9qR2xydEtHZkVjQjE0T2h5Ump4aldtclRIbEw4T3BvYXNlYkNXSWQxRWhQTHEzcEFqQzJPcXczM2ZoNWZKdFVuZ1gySmtJZjR0N0lRSlV0SjNkUS1NN1Q4U001eGM5VzQ3YTd1QjFvb3RoLUpHdmE5djhVaWhUOUhrVVBpbGc0dFZxUnpJVTFfdDd1aXhvLVBhVkczeVd2U1VUYXU5RTgyY1VWbWVjVW8xMHo3SmdqalR3a2FqVURpWm91dEVpMUVMYms4VTU3aUE?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利多（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:34",
+   "source": "Google新闻·中文",
+   "title": "无人再爱比特币 - 潮起网",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EV1h0TEFIcS1odXFIdVMtYmw5WTZsNV91cWVXQjNvbTdHOC1Gell2OEhHbGJrcjZ6b2N3cnk2RmpHR2FhN0lVcXBQRF9IZURVNzFremhHWlpudG1JMkpqcU9RWQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:34",
+   "source": "Google新闻·地缘",
+   "title": "Maatrubhumi Box Office Collection Day 1: Salman Khan's war drama opens at Rs 6.75 cr, records worst opening since Antim - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORFZUaU04STR1WERNZ1FkM1BLN2c4SnE5Q0RLS3k1dzRMZU42dFdUMmRNTmNubU1ib2ltV05fNlRXNUlUU0FWa1RqM2RTdmFHM2ZpS3NwZ0h1elU1Sm00ZExEZDlmdkJFTy1VYjVFdGFOV0ZtRm5oaTlsbUtRaGFjRW9OcmltbmFiZi13V2wxakRERkVWeVdhMHFRcXRhaTZSS2hXc09xRlZjZmJvd3FCaldCZVhvRlUxc0JhQW9IOXB5Y2ZjZDlMTVVnUS0yWVlIWWdXV2lHNlpUQ2J2a2Q0bDNuY1h0VDdyT2hZQTRYQVFYZEZMRHZHR2lPbmF6bHhaSGx0VEhPYUVDMWM?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:34",
+   "source": "Google新闻·地缘",
+   "title": "Dana White’s War Room Meeting Leak Reveals Potential UFC 337 Headliners - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYkl1ZmxFMF9XQjdoNmxSVW16MWV2b0plbnFHODdVaGxTbXZtalpfd29HV1F2TU1oQ2FvMWVEMEJ2WnNtVWtxNk55ZHJIYWh1N2Q1NG9ybk1xdGVoOXVWelhaZTkxZUJFU244QTBoNEFWcE1jOVgyNngtVi1SQ0J1X3ZHRXh5MzQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:33",
+   "source": "Google新闻·比特币",
+   "title": "The code red over AI cracking crypto may be a false alarm - Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUHRBNS1KMVIxWHpReVNCQ0U4YkFUU2ZYcHRJSmhwVUlCNWpkYUJWamdlaEpfTlktSVplXzRGcW1jU3o2T2l1N3plYnZNV01rQTdXZVlEOGJTeUp0THpGODZ2WjFCT2xZMkFaT1QtTWVBTjhPUm1ESDhFS2hDaG92LTg5VHNFOVdoOUZrX0cxSTVCdUdHYkhsTmVCT0JHcVNHeVdPWGpXekbSAa4BQVVfeXFMTlVTTGk3V3Q3V3dqU2oxOUpTbUE0bU94bWVkaEdmZzhiRjBrU3o1VHBTaVVCTG5JNkpCVVdKT185X0FCSXduMmZKQ2VmLUJ5cDc1NEJ6LUFUYWlCZF9LaHpNbHNOV2N2R2NFbDAtMWZVRXZ2aVJwU2E1bU1wYXZPRWVaYTF5VGdraGY4RDZmVFg4eFBBTVpjLXBwaUpxTFNobm5qUmtoWTBPWGZ2QjVn?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:33",
+   "source": "Google新闻·比特币",
+   "title": "Crypto Loses Over $250 Billion In A Day As Bitcoin Sinks Below $45,000 - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1NmSGxEQUxiZ05haGxnVkxxeXBuRC1rOG53U0lZNnBrVWVmaFFpV1pYTUo2WWxaVkFxclE3VFA5T2JjX05yb1haVjR6bTFMa1YtQzRQVXBXZDhjb3U2VzltTXFRTTloQ1MwNWt5RXlUczY0cFZmTExqdkl2Ql9TWGxLMS01S1M2bjJoRDZlX2Z2c3BlTlEtRmZuQWJVbzJMSk5yMFo0SFVkTDQ5MDQ3d0t30gG6AUFVX3lxTE1QV1hEaXVsXzUtYjNrWUVxNkZaSUFvd0VsdHZrSlptT2RYOHFubHJGNkZUc2VBVkxnbHZ6SmtUWmVhUFJCRzJWeEJpYmpsWnA2V092Y0ZGcVFhZEdJQk5xZ01zTnlZZ01GRllMdTB5MkwzZlh0dUVZMkVHR0JLVTVVTzEwc1Y2X21tWk51SWpvd2hYRkNOY3BHTFhSRHJ5d2NrRmN3UWZ3VkpwS19BTGJLQjY2c1g5QUFGdw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:30",
+   "source": "Google新闻·中文",
+   "title": "新兴技术及应用产业日报(12.04) : 量子威胁比特币 - Sohu",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTRJTEFYa2RVZ1lRVGhtTEdpM25PWHlZR0lXT3p4eXQtR0FucHJIRjJRRGwzcUZjT0xlLXRqeXVvcXQxb2g0cXBzNFdDWW1qNkwtX2JyeWpQWjMxN0pGUnRaU2JjQllfVkllQWhYVkd6dnNMTldVaUU2NTJhMi00ampRVGpqS3J5?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:30",
+   "source": "Google新闻·中文",
+   "title": "绝望与新生：比特币的 486 次死亡史 - 链捕手ChainCatcher",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QemxjSmNwQ2NISUQ4V2tMaXFZS21PcWU0MnA2S1pCSDU5TFZKcmZkREl2ZEF0VHZwTkdnM0pvU19CdDdtVUF3YUQ0UFBIdU1sWFhlMnN4OA?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:30",
+   "source": "Google新闻·中文",
+   "title": "机构：截至4日上午，42.9%比特币钱包处于亏损状态 - 新浪网",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nR20yTVRXNl9VbDRPNjQzWk5WVmM3UzFxYkVFVDdUSDl3YktsM3EyaERkb3Q0clgwRkZGbTdIcXhnWjg0Ull5VUZBY00yb3M?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:30",
+   "source": "Google新闻·中文",
+   "title": "比特币，价格暴跌 - 新浪网",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVlGY3VrUUs5bXVWajlKY2lvT204MDdEQjFUWlpVMjh4Y2xTUDRYQzFLbDNHZVZ0MGNJWVlReXE4dEJSbW9mOGVieWJiaEduWkFoMjRETjFCa0xZYnB6UlFYX0lmR3d5aGJHendlMjRwTGtscklGMHpLU1g2YnZxd2J3?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:30",
+   "source": "Google新闻·地缘",
+   "title": "North Korea Troop Casualties Reach 2,000 in Ukraine War - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa3QyXzlhczJxRkNFNmJtenlwdER2TDVlMjlKS1RoZVgtRVViQ3k3T2pmV0tIS2xrLVNVblBzTlByd2FVa2tlc2E0MUVfbGFfUWdyd1RDeEk3cHUtelhLd3R0QmZ0RF9zZGFxRVVHQ244YWF1Rm5sSWRZWDdPbldSSUR0QlhBRmc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:30",
+   "source": "Google新闻·地缘",
+   "title": "Maatrubhumi Box Office Collection Day 1: Salman Khan's war drama opens at Rs 6.75 cr, records worst... - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQRDBGekE0MGRVQW9leUpBUnI5bmQ5SndwVWh1cnZ6YUlwOFNLUko1eDQ0SlNkeUxrVGJKZmN3MUZQSGJGSEpocUhtQzlUZW1KRUhlOFpQcGJyWE1KNzJBLUlyZnFubFVoeEZaeEo4RS1EMUhvYWF0ajV0ZVpHS1F4TlJkS1pxak0tS0FUejgxNHd5NmJCaFFpcnJNU3M4R1N4Y1F2RnhIblJSSWNOX0t6R3prUUQtc1ZUN2NZcHh5a0VmNHBGcVNuMmY4dTc2T1hSWWgxTWxuOG5welBWV0c4SVNQMEhTaEdzbHl0MU1MZnh6MUxtSENXTkxCNk1oaHEyQzVvaWtzZ3BLNDl2NFU40gGUAkFVX3lxTFBOdmtiMFJ5TVF0TlhYVjl2am1TNC1GSlNuLVZLcFhjSDVMQWQ1U2tHNjZPYTBFY0NEQ0trWFQzQjJvem9seDFkek1SbU45SFc5YWxyeGMzcDVPUG43bW9acERvVUxzTFR3SVFERGxRT2xQSC15Tkx0WjVrQ0xtelNVSjJvTmF4T3pIaEp4QUhNX19iYUNpZ3ZWQjJmWFhEcl9lR2J3Z2ViNEdCRFVfMWdTY0JjSHJ0WGhRUnl6VXA4Wm1rb2Y4U05QNmk5T1Z5ZjVRYUdnOEdwcFhYYnZrb2IyX2xGc1gzbHZXSUl5bTE4TVJNWUFvSzBNZUQtMUFSQnhIQ054RUlYanhoRm9qcWV1NjdRXw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:30",
+   "source": "Google新闻·地缘",
+   "title": "The 1982 Falklands War Explained in 90 Seconds (74 Days, 8,000 Miles Away) - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xbnZYeDJQdXQ2TXh3ejI1ZnRvM2xQWXkzYTEza1dQdHNmdWNaTHFSTUdLMFg5WVBlcy1n?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:30",
+   "source": "Google新闻·地缘",
+   "title": "Trump Defends Iran War Despite Republican Setbacks in US Midterm Elections - Deshabhimani",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZnBUWjhnTEhTdTMtX205NzM5SEkzVmZfMFBfcUxnRFh6UkF2QzNHTk1HaVp5SFNrcVN1dlJmQWF2bTF1RzdreWp5NF9rZW5EampHc1lIY2lzN3Q0cDFFdVpHUExkWTR3ZVBKUzVXRTF1ZjFtMElQVEhDVk5XNFZmNl92ZngzME9tSks2ajIzQXk2LUxLc19DbV94MkhWWHRWQkpNVURZXzlZNkNsZC1ZQzVvbV9zNVdrSGdMTGtRQzlVdlNtX1dmM3JBTQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:30",
+   "source": "Google新闻·比特币",
+   "title": "What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkRWamhjTS0zc0wwRU04NFJPWDgxTVJJTHl6ZVpjSDJlRXNxMFlwNWd2OWVhdjdkaTNuSWJZZFN2S2llc3BuaU9QVXJNaEtpdnU4RkZBQkVhUzFMTmE5MDJaSjlnbnBFTjI4TnFCejVybE9PZVh5dkY3UEh5LTl3X0JSY2ZXTm9sODhQckhxYkduVHVDempES25Rb09yU1XSAaQBQVVfeXFMTVB1Y2tJV1lkamlrQThRNUM0emZ4ZmJuNkNqNnVHSjl6Tmp3Y0hEOXRwMXBPdU12Ul9rcDlHQXd2WTRfajVKWENiMWFnbXdzV3FwY2dLZmpWVS1XNkpGV2hjZ2oxbVdYYVI4UHJ0ZGFpUFlNSjZHdVJFbFJpZUM1N1JWbXRqMERlXzRIQjYteXVEZXd5TVp5emhlQkp3Zl9xTUtOOGw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:27",
+   "source": "Google新闻·比特币",
+   "title": "Tom Lee Says Crypto Markets Price In Cryptographic Security Concerns - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BcVJVVDZpSERTUVRDcndKV0owbTJad0dLSU1BejAzZjEtVlRfZFlEeGRlVTltMWk0VFRBSUQ1cDlWbW5aMXd0cjZXUWNBTlhqM0JiQV8wZ3ZCRXc?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:27",
+   "source": "Google新闻·比特币",
+   "title": "Zhao Changpeng Says Bitcoin Will Continue to Exist - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84UjVBQ1ZYYy1IOTAwdUFBNndmNGJzWlJjWVQ4eDRZNzU0c2FubXpKYUdsVU9IX09fZmVTN05Ca1lRbW14bHpyOFBsZjVGVVhoc043dm5n?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:27",
+   "source": "Google新闻·比特币",
+   "title": "CZ Writes Bitcoin Will Continue to Exist Through Market Downturns - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zOU1nUUN5YU5ONkw4N1p0NnM3UWpBZFQ2TFNtcFNnSGRVNG90cmpENGdXY1E3S0VKOTFZS0tMTWRjbXJ6M2VIb1BqODRQc0FZQmczaDBR?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-05 13:27",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin price on 4 Dec at 11:25 pm ET Prediction & Odds - Bitcoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sYTY2WUVqYzRWRXN5Q0l5REtXV1FPRkh6ZEd2NjBra21ZZkN3czd3bUw5Tkw4XzJzM0gwMjctQjFlN1JnWGE0dlBtci1Hc1lhX0FIUnY1TkI4ZUZ0NjEwNkttTTVUMnBBOHlLVUltTVB1eUwx?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  }
+ ]
+}
