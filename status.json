@@ -1,0 +1,1016 @@
+{
+ "updated": "12-06 21:32",
+ "tz": "Asia/Tokyo",
+ "price": 45883.4,
+ "market": {
+  "price": 45883.4,
+  "range5": 1.1932151470803183,
+  "base5": 0.513071037122648,
+  "move15": 1.6792903187347497,
+  "prev24": 12.057740454097365,
+  "vol_ratio": 5.286986480393456,
+  "oi": 31749.516000000087,
+  "funding": -0.00927387589492,
+  "ls": 2.47,
+  "ls_chg15": 0.2100000000000004,
+  "ma7_slope": 0.21491681218097636,
+  "ma7_mode": "surge",
+  "cross": {
+   "黄金期货": null,
+   "美元指数": null,
+   "纳指期货": null,
+   "原油期货": null,
+   "美债10年收益率": null,
+   "美元兑日元": null
+  },
+  "stocks": {
+   "updated_ms": 1796560324624,
+   "data": {
+    "QQQ": {
+     "regular": 654.41,
+     "regular_at_ms": 1796418001000,
+     "prev_close": 672.16,
+     "ext": {
+      "price": 647.61,
+      "at_ms": 1796432399000,
+      "session": "盘后"
+     },
+     "fullday": 654.41
+    },
+    "SPY": {
+     "regular": 728.08,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 739.18,
+     "ext": {
+      "price": 723.3,
+      "at_ms": 1796432397000,
+      "session": "盘后"
+     },
+     "fullday": 728.08
+    },
+    "IWM": {
+     "regular": 275.8,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 276.71,
+     "ext": {
+      "price": 274.81,
+      "at_ms": 1796432389000,
+      "session": "盘后"
+     },
+     "fullday": 275.8
+    },
+    "NVDA": {
+     "regular": 138.81,
+     "regular_at_ms": 1796418001000,
+     "prev_close": 150.57,
+     "ext": {
+      "price": 133.63,
+      "at_ms": 1796432399000,
+      "session": "盘后"
+     },
+     "fullday": 138.81
+    },
+    "MSTR": {
+     "regular": 64.4,
+     "regular_at_ms": 1796418001000,
+     "prev_close": 70.96,
+     "ext": {
+      "price": 61.06,
+      "at_ms": 1796432399000,
+      "session": "盘后"
+     },
+     "fullday": 64.4
+    },
+    "COIN": {
+     "regular": 91.32,
+     "regular_at_ms": 1796418001000,
+     "prev_close": 97.38,
+     "ext": {
+      "price": 88.51,
+      "at_ms": 1796432398000,
+      "session": "盘后"
+     },
+     "fullday": 91.32
+    },
+    "BMNR": {
+     "regular": 12.27,
+     "regular_at_ms": 1796418002000,
+     "prev_close": 13.17,
+     "ext": {
+      "price": 11.7215,
+      "at_ms": 1796432398000,
+      "session": "盘后"
+     },
+     "fullday": 12.27
+    },
+    "CRCL": {
+     "regular": 44.7,
+     "regular_at_ms": 1796418002000,
+     "prev_close": 45.61,
+     "ext": {
+      "price": 43.23,
+      "at_ms": 1796432384000,
+      "session": "盘后"
+     },
+     "fullday": 44.7
+    },
+    "HOOD": {
+     "regular": 69.06,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 73.2,
+     "ext": {
+      "price": 67.5668,
+      "at_ms": 1796432399000,
+      "session": "盘后"
+     },
+     "fullday": 69.06
+    },
+    "MARA": {
+     "regular": 5.075,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 5.82,
+     "ext": {
+      "price": 5.019,
+      "at_ms": 1796432399000,
+      "session": "盘后"
+     },
+     "fullday": 5.075
+    },
+    "IREN": {
+     "regular": 14.48,
+     "regular_at_ms": 1796418001000,
+     "prev_close": 16.3,
+     "ext": {
+      "price": 14.0603,
+      "at_ms": 1796432370000,
+      "session": "盘后"
+     },
+     "fullday": 14.48
+    },
+    "BITO": {
+     "regular": 12.92,
+     "regular_at_ms": 1796418000000,
+     "prev_close": 13.91,
+     "ext": {
+      "price": 11.6985,
+      "at_ms": 1796432396000,
+      "session": "盘后"
+     },
+     "fullday": 12.92
+    }
+   }
+  },
+  "taker": {
+   "sell": 262069429.0126,
+   "buy": 267846563.8421
+  },
+  "oi_coin": 14101.31827322727,
+  "oi_chg1h": -0.888476169539909,
+  "px_chg1h": 0.8565535651088307,
+  "ls_1h": 2.16,
+  "ls_chg1h": -0.06000000000000005,
+  "liq_1h": [
+   {
+    "long": 1380809.0,
+    "short": 1215459.0,
+    "source": "全网（Coinalyze）"
+   },
+   {
+    "long": 26870.0,
+    "short": 610994.68509,
+    "source": "OKX"
+   }
+  ],
+  "oi_chg15": -2.527715300501998
+ },
+ "ruler": {
+  "session": "周末",
+  "activity": "活跃",
+  "h1_median_pct": 0.65,
+  "h4_p80_pct": 2.22,
+  "h1_median_pts": 298,
+  "h4_p80_pts": 1019
+ },
+ "upcoming": [
+  {
+   "title": "美股开盘",
+   "at": "12-07 23:30",
+   "at_ms": 1796653800000,
+   "in_min": 1557
+  },
+  {
+   "title": "美股开盘",
+   "at": "12-08 23:30",
+   "at_ms": 1796740200000,
+   "in_min": 2997
+  },
+  {
+   "title": "Federal Funds Rate",
+   "at": "12-10 04:00",
+   "at_ms": 1796842800000,
+   "in_min": 4707
+  },
+  {
+   "title": "FOMC Economic Projections",
+   "at": "12-10 04:00",
+   "at_ms": 1796842800000,
+   "in_min": 4707
+  },
+  {
+   "title": "FOMC Statement",
+   "at": "12-10 04:00",
+   "at_ms": 1796842800000,
+   "in_min": 4707
+  },
+  {
+   "title": "FOMC Press Conference",
+   "at": "12-10 04:30",
+   "at_ms": 1796844600000,
+   "in_min": 4737
+  }
+ ],
+ "alerts": [
+  {
+   "time": "2026-12-06T12:32:01.886601+00:00",
+   "time_local": "12-06 21:32",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟涨跌 +1.11%",
+   "body": "单分钟涨跌到了 0.5%。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟涨跌 +1.11%"
+  },
+  {
+   "time": "2026-12-06T12:32:01.886271+00:00",
+   "time_local": "12-06 21:32",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 23.0 倍",
+   "body": "这一分钟涨跌 +1.11%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 23.0 倍"
+  },
+  {
+   "time": "2026-12-06T12:30:12.630561+00:00",
+   "time_local": "12-06 21:30",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 3/6",
+   "body": "刚满足「J>100」。现在满足的是：近6根收盘都在MA7上、J>100、RSI6>70。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 3/6"
+  },
+  {
+   "time": "2026-12-06T12:30:12.630349+00:00",
+   "time_local": "12-06 21:30",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 3/6",
+   "body": "刚满足「近6根收盘都在MA7上」。现在满足的是：近6根收盘都在MA7上、J>100、RSI6>70。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 3/6"
+  },
+  {
+   "time": "2026-12-06T12:30:12.630035+00:00",
+   "time_local": "12-06 21:30",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 2/6",
+   "body": "刚满足「J>100后拐头向下」。现在满足的是：J>100后拐头向下、RSI6触及70。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 2/6"
+  },
+  {
+   "time": "2026-12-06T12:30:02.955357+00:00",
+   "time_local": "12-06 21:30",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟涨跌 +0.51%",
+   "body": "单分钟涨跌到了 0.5%。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟涨跌 +0.51%"
+  },
+  {
+   "time": "2026-12-06T12:28:05.498360+00:00",
+   "time_local": "12-06 21:28",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin Falls to $42000 as Crypto Liquidations Hit $3.672 Billion - Demokratis.co.id",
+   "body": "直接相关 利空 · 来源：Demokratis.co.id · 发布 12-06 21:28\nBitcoin Falls to $42000 as Crypto Liquidations Hit $3.672 Billion - Demokratis.co.id\n\nhttps://news.google.com/rss/articles/CBMiekFVX3lxTFAxanhiZktvV2ZKU1ZFNk4tZFgzc25STjFyTFlJWUdxd2dSUVpBRW01ellOSWVPbFNmM19YVXprTmhrazdMODFYZ0t4NElfQ09zRDc3VVg0ejY4UVpoSnFZWUZWeUI5R2t5UmYtZ0llMHdoejBwanNZN3FB?oc=5\nBTC 当时 45,418",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin Falls to $42000 as Crypto Liquidations Hit $3.672 Billion - Demokratis.co.id"
+  },
+  {
+   "time": "2026-12-06T12:26:11.227595+00:00",
+   "time_local": "12-06 21:26",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：RSI6>70、近3根量连续递减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2026-12-06T12:22:09.580398+00:00",
+   "time_local": "12-06 21:22",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin Crash Triggers 3.672 Billion Dollar Crypto Liquidations - cwibc.co.id",
+   "body": "直接相关 利空 · 来源：cwibc.co.id · 发布 12-06 21:22\nBitcoin Crash Triggers 3.672 Billion Dollar Crypto Liquidations - cwibc.co.id\n\nhttps://news.google.com/rss/articles/CBMic0FVX3lxTE5MNEpkZENScjdCUldRbG1ONnVhQVRpTjlPajJmMHBOOFd5ZU9KRnEyOGQ4cDZWa1NyaE5jRVBfOXJWaC1UcllfTTB0WGw2a2g0ZEI3aWNFcHFoUU9fc0xyUFhYY05yT19BS09CM1MzenlDQ1U?oc=5\nBTC 当时 45,332",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin Crash Triggers 3.672 Billion Dollar Crypto Liquidations - cwibc.co.id"
+  },
+  {
+   "time": "2026-12-06T12:19:06.324289+00:00",
+   "time_local": "12-06 21:19",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「RSI6>70」。现在满足的是：RSI6>70。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2026-12-06T12:19:06.323988+00:00",
+   "time_local": "12-06 21:19",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 1/6",
+   "body": "刚满足「RSI6触及70」。现在满足的是：RSI6触及70。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 1/6"
+  },
+  {
+   "time": "2026-12-06T12:15:07.155989+00:00",
+   "time_local": "12-06 21:15",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2026-12-06T12:13:59.947913+00:00",
+   "time_local": "12-06 21:13",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Key facts: ETF Outflows Hit BTC; Arkham Claim Retracted; Forecast Cut - TradingView",
+   "body": "直接相关 利空 · 来源：TradingView · 发布 12-06 21:13\nKey facts: ETF Outflows Hit BTC; Arkham Claim Retracted; Forecast Cut - TradingView\n\nhttps://news.google.com/rss/articles/CBMixwFBVV95cUxQTk9SajQ4dXI2cVhXX0VTaENUdndoUjdzeVVCaEFZeGU5enlBUVhUNFEwSHc4eU4xb01ZZ1J2dXpwV3U5SXJMUjM3UzNsZ1NheTJSaERjV29jdzR5andacFpoZngxc1RiU29uT3BZRjBBWGNKRVRQcE5CS3JCTzl4dy1NUmthSnNRc0lwaHN5Z1hIMTRRODdSZnVqRVNEdVd5TW9xeEVEUmhNb0lXS2QxVFRwOVBzX3kwTzVZMGdvZVpldndEZWpr?oc=5\nBTC 当时 45,141",
+   "email": false,
+   "subject": "[Google新闻·比特币] Key facts: ETF Outflows Hit BTC; Arkham Claim Retracted; Forecast Cut - TradingView"
+  },
+  {
+   "time": "2026-12-06T12:11:00.890048+00:00",
+   "time_local": "12-06 21:11",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin rose 2.43% to $45,050 as $12.27 million in short positions were liquidated in one ",
+   "body": "直接相关 利空 · 来源：Pluang · 发布 12-06 21:11\nBitcoin rose 2.43% to $45,050 as $12.27 million in short positions were liquidated in one hour. - Pluang\n\nhttps://news.google.com/rss/articles/CBMimAFBVV95cUxOczFNWEh2RENsaVpLWmVPX3k4LTI5dmZ3Z0ZLd052STVmR1I2RjQ2RHkwQXBYOE5nZFJKX3p5VzZYc1FPeVFJM1JhOE1HOEJTblVKRUktYXFJY0RaVGdmdWFDTkM2TmNpTF80YnBzRy1jUjdJaENYZmNwX21IQ24wWGlGRXd2b3Q1c2QySXlyZ1MxMmxFRlZ2Yw?oc=5\nBTC 当时 45,179",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin rose 2.43% to $45,050 as $12.27 million in short positions were liquidated in one "
+  },
+  {
+   "time": "2026-12-06T12:08:51.882720+00:00",
+   "time_local": "12-06 21:08",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Whale's Insight: Fed Hikes And Quantum Security, What Matters For Crypto Now? - Seeking Al",
+   "body": "直接相关 中性 · 来源：Seeking Alpha · 发布 12-06 21:08\nWhale's Insight: Fed Hikes And Quantum Security, What Matters For Crypto Now? - Seeking Alpha\n\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxOak96Wjc5VHNIRDk1QW5VNzFSbXRjdHdTbkJKbkJxSmxVN1haaGIwaTBTN2ZJVmVwNmg5REtCS3FDY0xNeXFHTkJiMzZLRGdLeXVaNTc4Nzd5YmExTHctcUIwRWpLZk5MSkQxOEpGa2x3WVliSWdzbUxxUGZ4Um53WWFZd3BTZUktOEpQeXNIRjlBZjJfZnlFVXFnWQ?oc=5\nBTC 当时 45,030",
+   "email": false,
+   "subject": "[Google新闻·比特币] Whale's Insight: Fed Hikes And Quantum Security, What Matters For Crypto Now? - Seeking Al"
+  },
+  {
+   "time": "2026-12-06T12:07:56.096361+00:00",
+   "time_local": "12-06 21:07",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做多六维 1/6",
+   "body": "刚满足「MACD负柱向零收敛」。现在满足的是：MACD负柱向零收敛。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做多六维 1/6"
+  },
+  {
+   "time": "2026-12-06T12:06:53.041764+00:00",
+   "time_local": "12-06 21:06",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] Russian companies purchased more than €100 million worth of Nvidia components in circumven",
+   "body": "间接相关 利空（弱） · 来源：Google新闻·地缘、Українські Національні Новини (УНН) · 发布 12-06 21:06（2 家来源报道）\nRussian companies purchased more than €100 million worth of Nvidia components in circumvention of sanctions – Yle - Українські Національні Новини (УНН)\n\nhttps://news.google.com/rss/articles/CBMi0wFBVV95cUxQVXRRYjVtVGxBSk5UNnZPc0R3T3hEMjE4N2F0NlotN2xicHJ0NDlLOUpCNF9KR2huMkxLWEQ0ZzVtMl9iRW5fSHozMGVzZGQ4NlRPZ0ZQdHpEY241dDVubGZ6Y215ZnhHSHRIMlptV2JndjlGS1BFb21BdWdxSzQ3dV9RemZqY1pIVUpWeDBsUF9veUtZY0s3MWpBVWpTdWdWLUN2TG9zdENYYWNPMW5IYjVfaTlNX0dzYzMwOWJSaE1hc3BkcjZwR3NKdGtOT1F0YkpJ0gHSAUFVX3lxTE02SkU5bXRGSVpPQ08wSmJLWW8zR0hVZ0w3TVc4R1g3RWNiWjk0VWktcU5SQ0Z0NUh5dm9rSGxiTlJLcEpkOUhBeXNaeFpmSmNvRWo3aHR3WGZka2VpSEltblJDYkFaUlB6SnRmVDgxYnpKclc5TExxdzloalBfSUFONVhaNU9vcjJ4ckFacjNrRlRQMEpnYXA5M1BMLWNWbUFnNXBycVJ6azh0WEVtMXFTWTViNW1UOEhYU0dUX0FOQzVZYnpYRTJaaWlsZnM4bjB3QQ?oc=5\nBTC 当时 45,010",
+   "email": false,
+   "subject": "[Google新闻·地缘] Russian companies purchased more than €100 million worth of Nvidia components in circumven"
+  },
+  {
+   "time": "2026-12-06T12:06:47.633090+00:00",
+   "time_local": "12-06 21:06",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 6.2 倍",
+   "body": "这一分钟涨跌 -0.07%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 6.2 倍"
+  },
+  {
+   "time": "2026-12-06T12:05:51.598844+00:00",
+   "time_local": "12-06 21:05",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Leveraged Crypto Positions Worth $2.81 Billion Liquidated as Bitcoin Fell - www.tokenpost.",
+   "body": "直接相关 利空 · 来源：www.tokenpost.com · 发布 12-06 21:05\nLeveraged Crypto Positions Worth $2.81 Billion Liquidated as Bitcoin Fell - www.tokenpost.com\n\nhttps://news.google.com/rss/articles/CBMiWkFVX3lxTE0zMUJIRDY2YUVLTVU2M2NLczNaNVRpdk1YbW1vNkgtbGJPalBmbjg3RzdJY0JjVWowUGpJNWQ0LWl3SXhVVzBJcm9jcUpkR1QxY2FsVVpiLWJiQQ?oc=5\nBTC 当时 44,931",
+   "email": false,
+   "subject": "[Google新闻·比特币] Leveraged Crypto Positions Worth $2.81 Billion Liquidated as Bitcoin Fell - www.tokenpost."
+  },
+  {
+   "time": "2026-12-06T11:59:53.281430+00:00",
+   "time_local": "12-06 20:59",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] 重磅！《富爸爸穷爸爸》作者清崎清仓全部加密货币，称担心AI黑客攻击 - 区块周刊BlockWeeks",
+   "body": "直接相关 中性 · 来源：区块周刊BlockWeeks · 发布 12-06 20:59\n重磅！《富爸爸穷爸爸》作者清崎清仓全部加密货币，称担心AI黑客攻击 - 区块周刊BlockWeeks\n\nhttps://news.google.com/rss/articles/CBMiSkFVX3lxTE5yVHVvdm41bnlqaHNueWR4aU80MTBKUnVrXzZRYW44cnZIczlaZm16WElQQXpuZ3dCaGFpZUxXbjNxX1pHQmY5RHNB?oc=5\nBTC 当时 45,022",
+   "email": false,
+   "subject": "[Google新闻·中文] 重磅！《富爸爸穷爸爸》作者清崎清仓全部加密货币，称担心AI黑客攻击 - 区块周刊BlockWeeks"
+  },
+  {
+   "time": "2026-12-06T11:56:52.792584+00:00",
+   "time_local": "12-06 20:56",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2026-12-06T11:52:52.975013+00:00",
+   "time_local": "12-06 20:52",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 1/6",
+   "body": "刚满足「顶部长上影+十字星」。现在满足的是：顶部长上影+十字星。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 1/6"
+  },
+  {
+   "time": "2026-12-06T11:48:49.622699+00:00",
+   "time_local": "12-06 20:48",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·宏观] Philippine bond yields rise on rate hike bets and inflation concerns - Traders Union",
+   "body": "间接相关 利空（弱） · 来源：BusinessWorld、Traders Union · 发布 12-06 20:48（2 家来源报道）\nPhilippine bond yields rise on rate hike bets and inflation concerns - Traders Union\n\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxOMmpITkhjNEU3bXFfMnBFVnhSTzA3OXJsdjdzMUxPNngtUW1LQTF4VzI0aGR3V2x3MVlHOW9fRlg2Ujdwa2RVNmdTYTU5aVJKd0M2M3UzOTlNUGFLcFpKWXhmMUdxQ2psVXc1aUFzLXU0cWRFeE52RFFNQ3Q4TURvQ2pfcmRvTVhFNGlBVFl4SmF5Q3ZRbUc5eXVPMA?oc=5\nBTC 当时 45,200",
+   "email": false,
+   "subject": "[Google新闻·宏观] Philippine bond yields rise on rate hike bets and inflation concerns - Traders Union"
+  },
+  {
+   "time": "2026-12-06T11:44:50.132732+00:00",
+   "time_local": "12-06 20:44",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做多六维 1/6",
+   "body": "刚满足「MACD负柱向零收敛」。现在满足的是：MACD负柱向零收敛。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做多六维 1/6"
+  },
+  {
+   "time": "2026-12-06T11:39:43.053485+00:00",
+   "time_local": "12-06 20:39",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin's Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap - Bitcoin News",
+   "body": "直接相关 利空 · 来源：Bitcoin News · 发布 12-06 20:39\nBitcoin's Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap - Bitcoin News\n\nhttps://news.google.com/rss/articles/CBMiowFBVV95cUxOaGVnTWRXRzRPSTdSYV9kVlFlMGtjemMwTVRDTzBXaXRqU2d5TEdISHZXd1VBU0lud3ZFdmR1SVhRaF9kMGdNcW1PdjQwODVobDBidHJ3NW5mb2t5VDBiZHprMmxsZ19uNHc0WENtcmFmejJnbHJVaXEwVy1kLXU4YWJ4SDNSOVVFU3JqbjU4NU5XcTFzQWxpdTZfeGVFVExKSjBJ?oc=5\nBTC 当时 44,990",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin's Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap - Bitcoin News"
+  },
+  {
+   "time": "2026-12-06T11:36:46.877248+00:00",
+   "time_local": "12-06 20:36",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Federal Regulators Flag Unapproved Crypto Mining at Smithville Dam - Wisevoter",
+   "body": "直接相关 中性 · 来源：Wisevoter · 发布 12-06 20:36\nFederal Regulators Flag Unapproved Crypto Mining at Smithville Dam - Wisevoter\n\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxObVpqMldSV25ZYWZiOHhTbGU5SERNdTBHU2JzTlZoSHpTNmRBYlIzczlUSXV4ZzgwSTI2RE53MXJXelJKYUw3NFNrbWZobjJESDFxSURMdWVQb2xyQ0JhdFZiUUpsaDZxUy1TVXdNSlhQNTlVZUFQSExwZU9vdnZ1OS1FUjhzLUpKR3c?oc=5\nBTC 当时 45,066",
+   "email": false,
+   "subject": "[Google新闻·比特币] Federal Regulators Flag Unapproved Crypto Mining at Smithville Dam - Wisevoter"
+  },
+  {
+   "time": "2026-12-06T11:36:46.865414+00:00",
+   "time_local": "12-06 20:36",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Crypto Liquidations Reach $3.672 Billion, Rank Fifth on Dec. 4 - www.tokenpost.com",
+   "body": "直接相关 利空 · 来源：www.tokenpost.com · 发布 12-06 20:36\nCrypto Liquidations Reach $3.672 Billion, Rank Fifth on Dec. 4 - www.tokenpost.com\n\nhttps://news.google.com/rss/articles/CBMiWkFVX3lxTE9FcGJ4QllYd2ZDNEZXMS1yY3NXa2FpR2RLWGVVeDRoR1VhRjZXSDhVaHRteHRQVkV3UTNzSDVYT2x6ZXl2am5EcVBEVHJ3YVZZa1dNWF9Ub1V6UQ?oc=5\nBTC 当时 45,066",
+   "email": false,
+   "subject": "[Google新闻·比特币] Crypto Liquidations Reach $3.672 Billion, Rank Fifth on Dec. 4 - www.tokenpost.com"
+  },
+  {
+   "time": "2026-12-06T11:36:46.827395+00:00",
+   "time_local": "12-06 20:36",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin Rebounds Above $51K But Fed, ETF Outflows Keep $42K Bottom in Doubt - BigGo Financ",
+   "body": "直接相关 利空 · 来源：BigGo Finance · 发布 12-06 20:36\nBitcoin Rebounds Above $51K But Fed, ETF Outflows Keep $42K Bottom in Doubt - BigGo Finance\n\nhttps://news.google.com/rss/articles/CBMidkFVX3lxTE1rblNjdUpocjlFbVk5UU9YQ2Z0bEZyRTZrUmxaakFsdW1ScTI0Zk9MbWZQbllSWkpZaEpYN1dlZnUzeFE3T0NPY0tiMWYtNURacGMtS1owWjJpN2c0UVBJVHRNLUJoUlcta3RyTEgyNWphck80c1E?oc=5\nBTC 当时 45,066",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin Rebounds Above $51K But Fed, ETF Outflows Keep $42K Bottom in Doubt - BigGo Financ"
+  },
+  {
+   "time": "2026-12-06T11:36:46.821355+00:00",
+   "time_local": "12-06 20:36",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's se",
+   "body": "直接相关 利空 · 来源：Yahoo Finance · 发布 12-06 20:36\nStablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's selloff won't rattle Treasuries - Yahoo Finance\n\nhttps://news.google.com/rss/articles/CBMimAFBVV95cUxPSjZQYml1eEZJNTZ1c1NyNUh2Wl9xeGNFMmJhZ2dDTjFJdXN1VTNNaXJHT0V2dV9FcmpqTGxCa0dfRXlNYnlUVFQzUFZYenJGUHJlV0NIeFcxOU9DdnQwMHJ6SlJUQl9UcTJMYlVTNDdicTl0OFRZNlpMeWdlejVfX1VYb2hxdEZXTC1qRUw0QUNEQ2MwYVItTQ?oc=5\nBTC 当时 45,066",
+   "email": false,
+   "subject": "[Google新闻·比特币] Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's se"
+  },
+  {
+   "time": "2026-12-06T11:36:46.414476+00:00",
+   "time_local": "12-06 20:36",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Odaily快讯] “1204爆仓”跻身史上十大加密市场爆仓事件第五，单日爆仓金额超36亿美元，",
+   "body": "直接相关 利空 · 来源：Odaily快讯 · 发布 12-06 20:36\n“1204爆仓”跻身史上十大加密市场爆仓事件第五，单日爆仓金额超36亿美元，\n\nhttps://www.odaily.news/zh-CN/newsflash/543436\nBTC 当时 45,066",
+   "email": false,
+   "subject": "[Odaily快讯] “1204爆仓”跻身史上十大加密市场爆仓事件第五，单日爆仓金额超36亿美元，"
+  }
+ ],
+ "news": [
+  {
+   "time": "12-06 21:32",
+   "source": "Google新闻·地缘",
+   "title": "What SNL’s “Sister” sketch reveals about why daughters become the default caregiver for elderly parents - www.vox.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3R1VDdKcWhVTDc1dmhZbnVUbVhaOW1PMDVHNjY0STZxeHJjR2sxd3ctdGJJdzNQekdaX3E1cDFxZEhiUldJbnFvTHVCNjVsUGJ2T1VoR0xicGh4dFpONVQ3ZzBoUzlITHBEdmE0MVpPQzRSZmxXdFVONkZaWFBKQmNVNHJnVFNqTndlVw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:32",
+   "source": "Odaily快讯",
+   "title": "BTC突破46000 USDT，24H涨幅9.57%",
+   "link": "https://www.odaily.news/zh-CN/newsflash/543452",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:30",
+   "source": "Google新闻·比特币",
+   "title": "Ethereum Targets December 2029 for Quantum-Resistant Security Upgrade as 42 Million ETH Face Exposure - Hokanews",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMUEZaMnhfa0NoMFh3RDIwZEhKbWFTVEFVMzVxNV9MRm5Vd3lMaVVtYkRrVFBtT0pDRGE0M0ZDVnRUUUNFWmVVY3RpNVZMVUpUVnZhQVRnVHQ0T0hKX3ltNE1FZ3duSlZjYW1TTHVsT19fUWN1VXVtcmVXQlI?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:30",
+   "source": "Google新闻·比特币",
+   "title": "Six Crypto Tokens Face Nearly $70 Million in Scheduled Unlocks - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBELThYZlFmMC1GVVFIRUVhY1RQR21XYzJNUGdCTlVLTHdtYVZiX1lDWWZnbG1vSUJYVFBSWXRPU0NWeUc0TWhxbGhxc1RlalVWYWFFOUJLWW4xdw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:30",
+   "source": "Google新闻·比特币",
+   "title": "Wall Street liquidity radar: Prime volume falls 7.5% as U.S. Bitcoin discount widens - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lNlV6djFXVWs0RHNWRWg3RlNNZm5JT1NoS0p6dnkxNVh1MWJoNkN5bDJHT3c4c2NFVEx4MElENjlFZG93ckl4STIxWkNZS0F5a0NyRG9MNmpEdw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:30",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin price on 6 Dec at 7:25 am ET Prediction & Odds - Bitcoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUZjBOV25vS3lsWWlkREpmTFZ6aWF3M01RWEtINnV5N1psdU1LODA4dEFGQUxmdm9KY1ZRdGxDWjFnN29VZEhxUkdmQnMzTFVwbGdTU1pOajlTb2JSaEJPSGpJMTRaLVllLUlQcUFTVGhRbDA?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:30",
+   "source": "Google新闻·比特币",
+   "title": "George Soros boosts Intel stake by 2,730% as fund leans into AI chip stocks - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nTVFtb3AwRkg1WGNleVRDRjROZW1JSEF0QVVkUElaOGlmbzcyN2R5YmJhV1JIbHRMcFBLMkJvSTR2RENNbW95dm1PY1Bwb1hldkFRU3FGLXVOREhQbzlMSnZlcVdvWWV5UU1TVmJfYzk?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:29",
+   "source": "Google新闻·中文",
+   "title": "美联储公布最新利率决议，9票赞成3票反对。基准利率维持不变 - 网易新闻客户端",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15aU5MenVoZVVMWXRDY1NZRkhCRHdrSVBHSkFTWjRoUXRJdE5EVXdNRmhKNTlhMnBMNmRZelpPVE1UNlVicU1QcHlhbzB2RmVDSEVBWjJ1U3hINGJaemk4em5mUW5fWEdCWlpDakZ4dlpFMXdtNjd4dg?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:28",
+   "source": "Google新闻·地缘",
+   "title": "UN Security Council to Vote on Sudan Sanctions - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFBrMXhHd01CUDBPZjdaVXZyX1lnbDJ5TEFkUnpYRFdSUVpQdTg5ZE5NbGJ6NVl5ZmtOcjlxYXJGX0VRdVJmbDNPcm5iZ3VMaEFFYUdvQ2E0eHpVVEY0Y0N0Z05KT1Z5VTlfMWRLOEN2el9hZlNwV1p3N3RDaTFRWXpQaEI3dw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:28",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin Falls to $42000 as Crypto Liquidations Hit $3.672 Billion - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxanhiZktvV2ZKU1ZFNk4tZFgzc25STjFyTFlJWUdxd2dSUVpBRW01ellOSWVPbFNmM19YVXprTmhrazdMODFYZ0t4NElfQ09zRDc3VVg0ejY4UVpoSnFZWUZWeUI5R2t5UmYtZ0llMHdoejBwanNZN3FB?oc=5",
+   "level": "red",
+   "relevance": "直接",
+   "lean": "利空",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:28",
+   "source": "Google新闻·比特币",
+   "title": "Weekly: Quantum Threat, Another Bitcoin Crash, WLFI Issues, and New Challenges for NVIDIA - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTl8xMTczMi03a0lmYng2eWNSZUY2T0JaNDh4cWY4VnhsazEycXFmQV9Tb3ZpT3A5TXFkTUptR2NneFJwTF9ZaE1CS0tWRzdUMnZUVXdFb1JMNllpWDR0b3lZWGFDNGg4S05IQ2JhZDJfdFBGcGVfR3plajdZal9KWWNQN0V4Z180b3J5NG8tR0JGZFVYOHhzZ01sRXAzRm5lanFFVE44MzVvdGdlR09LbQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:26",
+   "source": "Google新闻·中文",
+   "title": "加密末日担忧蔓延：比特币暴跌，OpenAI与Anthropic加快转向抗量子密码 - 中央日报",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zUkJVcEJESlJMZ1Fxc2RQTmx6VXZkZWdVeW1TQkdrMWpuWENySmhCOXF3SDNkbmVkMVJEak44ZVFWWUJKLXVocUphQW1fclZqOUtKVW1rM0t4NEN6U3JRb2gwREwyYjBNcWlxSA?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:26",
+   "source": "Google新闻·中文",
+   "title": "加息25个基点？！美联储，重磅来袭！ - 新浪网",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY1FGa2ctOW5hMk50RGJwaXBEYjl4RVQ0UWZfUjAtZW9QWjhZc1pjVlFONGtTVFB2UXlkN3VGaENKOHltU1FIekgxbWNyVVNqZ3ZmUlB0YS16ZjF3Y3dVMHNCNWtLMXpxYTdPVWtzSjBheUYyZlZNLUE0WFFyUFFmblJXYw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:26",
+   "source": "Google新闻·宏观",
+   "title": "Japanese Yen Technical Outlook: USD/JPY Breaks Above 160—Intervention Threat Rises - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNEtCV2Y1dFFwTTdmeEl4RVU5LUJINjNCcV81NUItOU5OSmN2dUZfcnpielBvWFRyV0tGRHY2WXJVSDNpbTl3MGo4aVp6aHdTUTREQWp3LXhhemxCYThoRm5CekkyVE8wTzFhWU45RV81MHpDYkYybDhfTG94dVFYRnVUVUFLYXZPVUctZDdYNFpBaTZ5OUpPVzgtRGpJQ1FHY3F0OHd0WFlMRlc3Z3YybE44MEsyMVJ6Q1FWbkhqd0tpMFUzSWNkeA?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:25",
+   "source": "Google新闻·比特币",
+   "title": "Satoshi Nakamoto Bitcoin Wallet Rumors Grow After 50 BTC Move, but CryptoQuant Finds No Patoshi Match - Hokanews",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa2tmQUpsTkVoV3pkdUhLQWUxQ2dtT1NJTk5YQzk4bnFUSnN6cGdNVFp4dDFvOFFSR2hjNHZQQ0dXOUJ2MkZVdTVZRk1UVWV1WV9pbGluNkQwWlRJX2ZBM21JemF5bUFWUV9mSG5VVGRWY3MtbXNXeWxzTmt2VkFIOVR3?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:25",
+   "source": "Google新闻·比特币",
+   "title": "Six Crypto Projects to Unlock $69.8 Million in Tokens - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMR0FJZExrMUZ6S3pNRmtyalNRRmtheEEtVV9JeEN3MThqUHBJUzlFbVB4cHUxdlBtUUl5TzlxeTFaVU1teUpTV2JvM1dNMjlKalBSY3JQYk1aSEg5VDZlZjcwcXZjZ2lsd0xXNmsyREJlby1EdEVVTDR3Y1F1Zw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:25",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin price on 6 Dec at 6:45 am ET Prediction & Odds - Bitcoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91Z2w3OENaMnF1TTJKQTFtZHRYMmVJcTFvV2R1dzR6WExyMGxGSTJwbl9wTkJFenNIMlRIQmJmUXM5YmZlSVNzZVV2ckNsNFQ2QkViQ1A5d1NwTWRBcl9YMkVLNXRhQm0yWkhsMjNMWHRQSEU?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:25",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin/Cryptocurrency Business to Invest $400 Million With Data Center in Greene County - Raccoon Valley Radio",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT19HWFMtWERsLU9Yc0I4VV9qTl9MT01lSHFlWE5tOU1PdTczSTR2UG41MXRWOWRnN05lZTh1SjF1M3M3Y18xTlBFVlhVR0RtSVlmRmRNU0ZCV09VNzRvUzEtdE9WNURudzJBeWlwSFNKNFliamlubzViMUUxVWNnaDZfX1p2LUNIQXdDaXZwZHFZMzZOakxxbUFTOFVCV3AzZ3JybHpBRXN6Y1ZQNUc2Y0xMYVdLSXNvWTlZYzkzT1BGWXpWMzl5MExjbnlUVVk?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:24",
+   "source": "Google新闻·地缘",
+   "title": "Plateau attacks: ‘They have declared war on us’ — Mutfwang - Vanguard News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYnBRVDJqX3QyQUJ6RFEtb0FTbDVxZHliSEdROW4tMkRjaHRSTDlTbElybmpkdVdzeTY3bXE1SDctMExsdGpyMzZTd3ZvVzhUWjdkYjB1LWZBMkdMdGFHbmdNYUtrSi1VUFd0amV5V09yWlVTOW01czJwcHFNMGxiSDNvdG1vRVM2ZWRXNFZ2bnY3eUlr0gGaAUFVX3lxTE82R2N6bG55SlpGVDRVVnZJMnR6R2JhN3ZOUXAxMGFhckw4ZENkRWtvOGRkOGoyQWVTVXhxWVRiaGw0dUh2amdxM2RTWDlLbm1oOV95OVJCQzJseVhQZ09KMzZRNFc4Y1dJSGZhU29pUEtNV2NISGVYOHRXZUp3R2ZVaE82WWRtREp0WHJrOHZja0VtSnJrR0pmZGc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:24",
+   "source": "Google新闻·地缘",
+   "title": "Brazilian Official Arrives in Jordan for Humanity in War Conference - Fana News -",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbnlQUGNHMWhPTXJSQVZnYjZPQ0tHRDROYWZ4SnRZQng4a3ZZM1VkYkpJRHN0SjhiQVZxS2ZaaF9aVlZaRnZPWkk0ckhfeE1fYlVzRWpnRGlsbk0ybzlWcGVIaUgxVUVxcldDOUtDNEs1OHdzWmpYdXlsS3hjN3hFb0s1VzZZQmxqQWVxQXlTZ2tTX01Ta3ZsSk5uSDcxUXk4TW9wZkZpS0c?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:24",
+   "source": "Google新闻·地缘",
+   "title": "US Senate Democrats Push to Curb Iran War Funding Ahead of Dec. 11 Shutdown Deadline - Kyiv Post",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02RFBjY21TS0N2Rm01R2FDQkNUUUZLSlJxQWMxOXhlandwejI4ajFNc3dqNHRiUGJpclp6U2stR2VRVkg3SnR2eF9XQQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:24",
+   "source": "Google新闻·地缘",
+   "title": "Pope on war in Ukraine: No reason can justify violence against civilians - Vatican News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXY2TWYxV3dLRmJsMTBhWWNOcjFVS3FyTEFiaE9JUWYxMlAwRm9WUm9RWEgtbFlURXNWTTJrclNQUWVMMjVRd3dPOWgwdzBrV21YMVVCcXNUS1NWQjZzNkp1OWxvRzd1Wm1ELTlHdC05bWZwaUxjOTBRbzE5b01OVlpUYzdaNGlzaTBETVJEYk9BdVNCU3BiQlpSR0xjSHpabUp5M1d6U2R0YnlSTEJGb0thbzZiQQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·中文",
+   "title": "Babylon比特币质押余额一周缩水约85%，拟转向Vault业务 - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmpaaV9kUWZQaE1odXBIbUZKR2luZkxsV0QzbnRleUhvcTJvQlo4bmFKNEd4cXhCVDd5ZjdxMGVQNlNwVmJLaTdaMjl2UnNza2tUQUNZcWd6RlpNWTcxZ29YSlJuRXppaGFMSy1JQzVyaDMyY3MtdE5ndkRaVG5uLXdTdFRDVTl2c2VTWEsxcGphanhMYU1yY2RjdFVkLVIwNnJqallvYkZUdjQ2WkFUdQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·中文",
+   "title": "从25万美元到100万美元：回顾过去几年那些轰动市场的比特币预测 - 加美财经",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02RUdXVzYwZEJEZExpdUtrUDdYMmg4OTJrc2xZc1NiU3FldnE4SGg0dUU3VTF0X0hQc2x3b0w0Njc3dnFTR05tYnBmLVVyYUU3ZDg1bVdSMVFEUQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·比特币",
+   "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears - NewsBTC",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRTYxbzlPbGd2NkE2dndkZjgzcGZCSUZ0N1piRGV0bnNWNGUxV1piWmZzbkhydloydXZBQzdvclRXdVNGTzdLNXZSeldlbXJ5b3c2S0F2VHN1NTNTeVZIcjl1OExRWEtzck1yTDVuT2lmOHlNS3ZIWko1c3ZtY0JkSVBYbUM0d9IBhgFBVV95cUxPRTYxbzlPbGd2NkE2dndkZjgzcGZCSUZ0N1piRGV0bnNWNGUxV1piWmZzbkhydloydXZBQzdvclRXdVNGTzdLNXZSeldlbXJ5b3c2S0F2VHN1NTNTeVZIcjl1OExRWEtzck1yTDVuT2lmOHlNS3ZIWko1c3ZtY0JkSVBYbUM0dw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin price on 6 Dec at 7:15 am ET Prediction & Odds - Bitcoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zLTFKNFNPa3NBUXlmNXNMbUUwMF9UR012RG1oME4zbG5nUXYtcVJqb29hdEdCQ19td1pZYnR1Um0xUjlTNnhpV0gtZWlVZm0wLW9HaUNfMEJ2a1RRZGQwQ2dBXy1vck5GWWhPUHZhWThibjA?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·比特币",
+   "title": "A new wallet opened Hyperliquid’s largest BTC l... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjNXNHlpcXRMWnJmYmVBaGhUakYzRW04RU9mV2ZZa1E2VnJtUmJNTWlIRnZ3MVRLWmNhS3JjcUgzTUE3SWtubkNjUjF2U1g0WG1WNTBPN1lEZmNVaFJmYkZERE9yQXNlMnd1bE83cks3N3FNUE9qOWJKM09pQlE2RXFRNG42dXlZc2tudQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin price Today at 7:20 am ET Prediction & Odds - Bitcoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ETXRkWjdKZndIdzRsRV9WRUd1NXNub1pGdzJQRHVIT0x5UnhiaU92SGNzTTRHYXBPeGFVYlNaemZhZHY2Z3FlSWJRVldES0xfdzBlTmtGNHlsa3dBQUxYbTA2cHp4aWhzeU5NX2lfNUlxaXc?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·比特币",
+   "title": "A new address holds Hyperliquid’s largest BTC l... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemE2RkxjRkc0eFZiVU92TzljdUhta1d0R1piVUd1eV9WVS1ONzRadUVucEhVRGphNDl3Q3JYVTNrYzVGRlB3WkktWFh6MlZLSDRSUUxxOXdRY1VhYmRJdzhkTHBlVklLZUdMTHZQZnhIRXZDQXVPX2VBM01IZnJHZU1VcDE2R0VnVWM4RDUwSQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·比特币",
+   "title": "More than $2.81 billion in leveraged crypto pos... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEFNdlhSaENIMHpuYkU0Zkd3WFlSTnV4TlRtOWR0UVF2dldJT0xqQlVPNjhQZVR1QU5UMGxwMTFqMnpvb1F0N3FTbi03ODViaFpzbWtnXzZSQTlmTlA1cjJPTGlzREtLZVM1OWY5V01GRG9URFVleDcxQzlpNEdQRTM2UWVvYmg1TE10VTVwb2F2RWEtSHhLemt3TklEYTBLbUp4SW41OA?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin could bottom at $20,000–$30,000 in the second half of 2027, CoinEx founder Haipo Yang predicts. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcG13M0lMdVc3YkNIb0xJTFhkV0xEQXQ4OG1wTlhVU0pwVDYwVy1IUlRqQmpNTUpWdEJ3R0xvMVRfaXc3SmQtSl9acU1ORXp3eElNbDZtUk1WeEhvM3JiRFpyYThUREhwZzg3X0k2QUNCVVMya1Rfckd2dHVUcXdlU2drbEU1VDNzaDRyRmUyR09zWmt1?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin Crash Triggers 3.672 Billion Dollar Crypto Liquidations - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MNEpkZENScjdCUldRbG1ONnVhQVRpTjlPajJmMHBOOFd5ZU9KRnEyOGQ4cDZWa1NyaE5jRVBfOXJWaC1UcllfTTB0WGw2a2g0ZEI3aWNFcHFoUU9fc0xyUFhYY05yT19BS09CM1MzenlDQ1U?oc=5",
+   "level": "yellow",
+   "relevance": "直接",
+   "lean": "利空",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·比特币",
+   "title": "Babylon bitcoin staking plunges 85 percent, pushes shift to vault business - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVlhhREszWGtEMHVpcmtiQk5lbGNwZE1NemlCMEdzSTJWS0t3X0h6aEc4TFdpYjFoRVBoZHRLcXBUY0tpNHo5aHNNWFJLTUhXOW11MTNudzRESURZYnkwc0pwM2VQdDZ3YXUyTjk5cGtJdDBIUmg4SFlhdzZ4QTZLVFZoc2swYy1OWnpYZXVkWmxaTUNJMXMySGFhX054cFBiTEdGdnVvQ2F6Zk5iMlBpaw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:22",
+   "source": "Google新闻·比特币",
+   "title": "Espresso CEO says Bitcoin could move 99.6% of holdings to quantum-safe addresses in 64 days - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlQ2YnVKSnpzSjRFU3V4UWtYZEpCeS1UVHRJOWZ6ejBnTjFDRkR1RlZuRTF3QnRLbmI5S0FpNV9OQ0stTEFJX29GSGs1WGhoVzA4Z2NvdHRIUVctQ0IyanRzRTdqd09aQTdvbkdtbE5Zdkk3WERJaTloZlRxS1BsSg?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:19",
+   "source": "Google新闻·比特币",
+   "title": "First Trust NASDAQ Cybersecurity ETF (CIBR) stock price, news, quote and history - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KVmo5cENNOFg1VE5sNUdlUDRNTnV2NHQ4TjFxYkpsN2Z0c2t0NWVHblVPb204SHJ2S1ZfQU1xN0RyRUQ5VWtnblVBa0VxV1A0Qnc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:19",
+   "source": "Google新闻·比特币",
+   "title": "Why Is Bitcoin Up Today? BTC Jumps 9.31% to $45,099 After Record Two-Day Wave of Losses - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTRGUzhpZW1KRnZvdEJiUUtLUnVtZy1nSkhnODMzNTFtdUp1amRXUng4eDJZZVlCdHNoQjZOOWFJVDN5S005RERBdDJUMEtSN3R2R2c5ZWNIcVNyTi1SYUcxdjc1aWUzYlNtcHVvWGp6aHpYU0ZFX1NNUkpRcnA0OHZDUWV4NHdsUEM0ekJDSGJmbmxtWFdKbkZkS0RkYkNBMTExa3VIVmxFeUM3SkdRLXpB?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:19",
+   "source": "Google新闻·宏观",
+   "title": "3 Financial Stocks for Higher Rates as Cash Yields Stay Attractive - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVkZ2LWh1TVZUdk4xMmZmVEk2M21fSmRJTTBET3Q5WlRQdjhqbWNjSzlqel8yNnZNUGJqeFZ1ckdxQUFBaDE4NVVLQkl3ZFVkTXZmWTFpU3FMMGw1cGZDMXpuOGRNYUN4WE05aGNkSHR5cEthRVFCc29lRjlOeUNaOFZNalR1V1IweFNOZ3E3cDBxcTVpUk9qbTdLUlJxak1hMlZXUWZVTnQ0SmhYeUpfX0w5NHBZZFFIR3lMNl96VGFqYmJVNmJQWGFKUjQ2djBkb2F2NFhaZ3NrU2xnZ1E?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:18",
+   "source": "Google新闻·地缘",
+   "title": "UK Decommissioned 23 Nuclear Submarines, Including 9 Tomahawk-Armed and 4 Ballistic Missile Carriers, Yet Is Only Now Beginning to Scrap Them - Defense Express",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdGhIaFFjQzJCWm9CNFdPdER2Zm5fSjl0ejE0OXlodWY2LTVGQWdkZ0UtcmpUNnVrZHRzTFJJa3BwZ3VfbktJVmdnOGh5eVZGMThEWVpDV0U0MVphS09FZzAxMEhoaHJ0ckVPQXlPdDhkaU1CSDUyNUhfQWREelF3OWJlRy1MVXVJSl9nWDNSOGszdHFXYm1pcDBsamtzdjk2aEpBaUJ2eVFIN1NvSnlXMzVEazlfQjRkcGcxblRsMlZPSHdfSkxJblY4UDZMeTdQY1BJNHZXU2F4QnJWeE5vc19ZdTI2VjdrbWtJT0lORjJLOV9PNWNYV3VkWmdZc0JteWFtZHJQSGl2cDNVa3c?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:18",
+   "source": "Google新闻·地缘",
+   "title": "Plateau attacks: ‘They have declared war on us’ — Mutfwang - Vanguard News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYnBRVDJqX3QyQUJ6RFEtb0FTbDVxZHliSEdROW4tMkRjaHRSTDlTbElybmpkdVdzeTY3bXE1SDctMExsdGpyMzZTd3ZvVzhUWjdkYjB1LWZBMkdMdGFHbmdNYUtrSi1VUFd0amV5V09yWlVTOW01czJwcHFNMGxiSDNvdG1vRVM2ZWRXNFZ2bnY3eUlr?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-06 21:18",
+   "source": "Google新闻·地缘",
+   "title": "Writ filed to protect national heritage of Liberation War - Daily Times Of Bangladesh",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbUNwWHZfYXlCS1BpdVR2Q2F6cmVCTFFLYzQ5VXV5VW1IRnNFd1NZb2JoZ3hRRmQzRTIwaWNCZ3Z3eUN3Nl94VFE5MTBxMFVzYlVNM2NxNWNoeWYxZFdSMGVVQW5tRWxCcy05NTZ1ZGdQbklvM3JCSjlkMkZvWGozaw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  }
+ ]
+}
