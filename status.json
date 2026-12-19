@@ -1,0 +1,986 @@
+{
+ "updated": "12-19 21:38",
+ "tz": "Asia/Tokyo",
+ "price": 47142.48,
+ "market": {
+  "price": 47142.48,
+  "range5": 0.18400848356310082,
+  "base5": 0.23243344871859983,
+  "move15": 0.005197281376378982,
+  "prev24": 8.218887093257484,
+  "vol_ratio": 1.8188212963135268,
+  "oi": 32600.23840000012,
+  "funding": 0.0084359772025,
+  "ls": 1.96,
+  "ls_chg15": -0.020000000000000018,
+  "ma7_slope": -0.028024165777562615,
+  "ma7_mode": "idle",
+  "cross": {
+   "美债10年收益率": null,
+   "黄金期货": null,
+   "原油期货": null,
+   "纳指期货": null,
+   "美元兑日元": null,
+   "美元指数": null
+  },
+  "stocks": {
+   "updated_ms": 1797683895054,
+   "data": {
+    "QQQ": {
+     "regular": 677.9,
+     "regular_at_ms": 1797627601000,
+     "prev_close": 667.39,
+     "ext": {
+      "price": 679.2612,
+      "at_ms": 1797641999000,
+      "session": "盘后"
+     },
+     "fullday": 677.9
+    },
+    "SPY": {
+     "regular": 727.39,
+     "regular_at_ms": 1797627600000,
+     "prev_close": 716.803,
+     "ext": {
+      "price": 728.409,
+      "at_ms": 1797641988000,
+      "session": "盘后"
+     },
+     "fullday": 727.39
+    },
+    "IWM": {
+     "regular": 266.81,
+     "regular_at_ms": 1797627600000,
+     "prev_close": 264.92,
+     "ext": {
+      "price": 267.288,
+      "at_ms": 1797641991000,
+      "session": "盘后"
+     },
+     "fullday": 266.81
+    },
+    "NVDA": {
+     "regular": 141.22,
+     "regular_at_ms": 1797627601000,
+     "prev_close": 137.77,
+     "ext": {
+      "price": 141.77,
+      "at_ms": 1797641998000,
+      "session": "盘后"
+     },
+     "fullday": 141.22
+    },
+    "MSTR": {
+     "regular": 59.15,
+     "regular_at_ms": 1797627601000,
+     "prev_close": 58.8,
+     "ext": {
+      "price": 60.9981,
+      "at_ms": 1797641997000,
+      "session": "盘后"
+     },
+     "fullday": 59.15
+    },
+    "COIN": {
+     "regular": 93.67,
+     "regular_at_ms": 1797627601000,
+     "prev_close": 92.87,
+     "ext": {
+      "price": 95.2012,
+      "at_ms": 1797641996000,
+      "session": "盘后"
+     },
+     "fullday": 93.67
+    },
+    "BMNR": {
+     "regular": 12.67,
+     "regular_at_ms": 1797627602000,
+     "prev_close": 12.51,
+     "ext": {
+      "price": 13.0971,
+      "at_ms": 1797641992000,
+      "session": "盘后"
+     },
+     "fullday": 12.67
+    },
+    "CRCL": {
+     "regular": 45.58,
+     "regular_at_ms": 1797627602000,
+     "prev_close": 44.86,
+     "ext": {
+      "price": 46.57,
+      "at_ms": 1797641994000,
+      "session": "盘后"
+     },
+     "fullday": 45.58
+    },
+    "HOOD": {
+     "regular": 73.14,
+     "regular_at_ms": 1797627601000,
+     "prev_close": 72.43,
+     "ext": {
+      "price": 74.39,
+      "at_ms": 1797641982000,
+      "session": "盘后"
+     },
+     "fullday": 73.14
+    },
+    "MARA": {
+     "regular": 5.04,
+     "regular_at_ms": 1797627601000,
+     "prev_close": 4.7,
+     "ext": {
+      "price": 5.09,
+      "at_ms": 1797641993000,
+      "session": "盘后"
+     },
+     "fullday": 5.04
+    },
+    "IREN": {
+     "regular": 14.18,
+     "regular_at_ms": 1797627601000,
+     "prev_close": 13.19,
+     "ext": {
+      "price": 14.426,
+      "at_ms": 1797641995000,
+      "session": "盘后"
+     },
+     "fullday": 14.18
+    },
+    "BITO": {
+     "regular": 12.1,
+     "regular_at_ms": 1797627600000,
+     "prev_close": 12.21,
+     "ext": {
+      "price": 12.17,
+      "at_ms": 1797641884000,
+      "session": "盘后"
+     },
+     "fullday": 12.1
+    }
+   }
+  },
+  "taker": {
+   "sell": 25602961.0313,
+   "buy": 20841337.3769
+  },
+  "oi_coin": 10662.991957172848,
+  "oi_chg1h": 0.11740051926909523,
+  "px_chg1h": -0.21505166893179828,
+  "ls_1h": 1.99,
+  "ls_chg1h": -0.030000000000000027,
+  "liq_1h": [
+   {
+    "long": 49808.0,
+    "short": 303833.0,
+    "source": "全网（Coinalyze）"
+   },
+   {
+    "long": 0.0,
+    "short": 72934.05842999999,
+    "source": "OKX"
+   }
+  ],
+  "oi_chg15": 0.09280653826484464
+ },
+ "ruler": {
+  "session": "周末",
+  "activity": "活跃",
+  "h1_median_pct": 0.65,
+  "h4_p80_pct": 2.22,
+  "h1_median_pts": 306,
+  "h4_p80_pts": 1047
+ },
+ "upcoming": [
+  {
+   "title": "美股开盘",
+   "at": "12-21 23:30",
+   "at_ms": 1797863400000,
+   "in_min": 2992
+  }
+ ],
+ "alerts": [
+  {
+   "time": "2026-12-19T12:38:20.914975+00:00",
+   "time_local": "12-19 21:38",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做多六维 1/6",
+   "body": "刚满足「MACD负柱向零收敛」。现在满足的是：MACD负柱向零收敛。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做多六维 1/6"
+  },
+  {
+   "time": "2026-12-19T12:37:15.575150+00:00",
+   "time_local": "12-19 21:37",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Will Bitcoin Crash in 2027? What the Data Says. - Nasdaq",
+   "body": "直接相关 利空（弱） · 来源：Nasdaq、The Motley Fool、Yahoo Finance · 发布 12-19 21:37（3 家来源报道）\nWill Bitcoin Crash in 2027? What the Data Says. - Nasdaq\n\nhttps://news.google.com/rss/articles/CBMiekFVX3lxTFA5VHdqdUk0SW83ZUkyMlN6YWtTbDRpUEQ5a0FEakMxQmNQVWgzWmplTFdXTUxyY3V4aWVzZFJPdldTM2FXNXRocmNnV1pBNERGQ0xVLS12WllZdk9xTFdyV2Vhejdja0loYTNZSWZ2eHhYdzI3by1EdWx3?oc=5\nBTC 当时 47,155",
+   "email": false,
+   "subject": "[Google新闻·比特币] Will Bitcoin Crash in 2027? What the Data Says. - Nasdaq"
+  },
+  {
+   "time": "2026-12-19T12:32:16.063723+00:00",
+   "time_local": "12-19 21:32",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Velo's Bridge Partner Breach Triggers 829M VELO Theft and Emergency Suspension - The Crypt",
+   "body": "直接相关 中性 · 来源：The Crypto Times · 发布 12-19 21:32\nVelo's Bridge Partner Breach Triggers 829M VELO Theft and Emergency Suspension - The Crypto Times\n\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxPeS1pbERFV24xWmNpWUQ1SXRVb1NoNEJrUm9ncGl3UjQxVE5rNDBhV0VpQ1NHV3YxNzNKMGpkTzBXa2N6UmhKNkRvUC0zY05pcXk5dXBaa2lkaGN0ek9mS2ZPUURIY2tscXRwVHdCQUpZek1vMVdsTHR6akk3Z1puTm0tS0ptemhiU0VVTHU0UGZaY1dhTG5tQjhxei1semZmZWlzRV9BM2hDTlc1bWlvTDI3VGJqenM?oc=5\nBTC 当时 47,144",
+   "email": false,
+   "subject": "[Google新闻·比特币] Velo's Bridge Partner Breach Triggers 829M VELO Theft and Emergency Suspension - The Crypt"
+  },
+  {
+   "time": "2026-12-19T12:29:15.889822+00:00",
+   "time_local": "12-19 21:29",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Coinbase data breach at Au10tix: customer data exposed - CryptoTicker.io",
+   "body": "直接相关 中性 · 来源：CryptoTicker.io · 发布 12-19 21:29\nCoinbase data breach at Au10tix: customer data exposed - CryptoTicker.io\n\nhttps://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SY3F0VjU1UmpSczZtU2FwX3VabF9HUmlCbFBLYW5WQmpTWXgxYi1fWFlUMWtwaDlHeUdkVkRFOTdNU2NiTXdCeXlhRFpDQmZHMEtkbFJST3pVMmxmaC1KYy02SnkxNVk?oc=5\nBTC 当时 47,118",
+   "email": false,
+   "subject": "[Google新闻·比特币] Coinbase data breach at Au10tix: customer data exposed - CryptoTicker.io"
+  },
+  {
+   "time": "2026-12-19T12:26:21.559028+00:00",
+   "time_local": "12-19 21:26",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2026-12-19T12:25:16.624520+00:00",
+   "time_local": "12-19 21:25",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] XRP价格逼近0.80美元 ETF九个交易日资金净流入为零 - Bitcoin News",
+   "body": "直接相关 利多 · 来源：Bitcoin News · 发布 12-19 21:25\nXRP价格逼近0.80美元 ETF九个交易日资金净流入为零 - Bitcoin News\n\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxQUV9WRXJZU2F6SFNEbkRZN0lCV3c1YXJBZDVBQWhPODlKcUZDeElyV0JxUEwtS042VnZCcE9XSGdlLWxvVHNHWGh3YnAxTDRyMm9OV25rZU1Qb3RLT0Z2bWdGYnpqM1hBamtpVVpVa0VCa1BfQW4xSEFaOEJaMnY3T0pmbkNxTGU2RzZBUDVUUFVobEhpSWNPbmhNdFphYmZxdjBHTGRzejNDZ3dRbXVWWmpfam9PZFFFd3c?oc=5\nBTC 当时 47,133",
+   "email": false,
+   "subject": "[Google新闻·中文] XRP价格逼近0.80美元 ETF九个交易日资金净流入为零 - Bitcoin News"
+  },
+  {
+   "time": "2026-12-19T12:10:21.870326+00:00",
+   "time_local": "12-19 21:10",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2026-12-19T12:10:14.961943+00:00",
+   "time_local": "12-19 21:10",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Key facts: Bitcoin ETFs gain; weekly outflows return; MARA sells BTC and repays loans - Tr",
+   "body": "直接相关 利空 · 来源：TradingView · 发布 12-19 21:10\nKey facts: Bitcoin ETFs gain; weekly outflows return; MARA sells BTC and repays loans - TradingView\n\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1ljZmhpTmhlMThwOUpVQXoyN2JtY0hzS1liemdoYjluWFQ5TjZBWld2NlJMdG1aTzBHM19HeFkycnE4QXZHY3p3UHN4Sy15aHBhZEhJenRaU0IwQ0RROUZpd3Q0N01TanZ1RlVjZXQ0TmNldmJaN19nOVRValpMMnF5Z0FSUUllb3B6djE0aDRFN1dMU2VtSkN4VUdBc1Nvd2hQOVhVWGpRQnd2MHk5Nncwa0lIZU5Kc3FUYlRaZVh5R1ZZa051SWVWZEV3UEp2SHVWNzNEdnpUUjVF?oc=5\nBTC 当时 47,171",
+   "email": false,
+   "subject": "[Google新闻·比特币] Key facts: Bitcoin ETFs gain; weekly outflows return; MARA sells BTC and repays loans - Tr"
+  },
+  {
+   "time": "2026-12-19T12:02:21.321048+00:00",
+   "time_local": "12-19 21:02",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2026-12-19T12:02:21.320675+00:00",
+   "time_local": "12-19 21:02",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 2/6",
+   "body": "刚满足「MA7上穿后拐头准备下穿」。现在满足的是：MACD正柱见顶衰减、MA7上穿后拐头准备下穿。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 2/6"
+  },
+  {
+   "time": "2026-12-19T11:55:09.898662+00:00",
+   "time_local": "12-19 20:55",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] Gala 黑客铸造 35 亿代币并转 460 万美元至 Tornado Cash - Bitcoin News",
+   "body": "直接相关 中性 · 来源：Bitcoin News · 发布 12-19 20:55\nGala 黑客铸造 35 亿代币并转 460 万美元至 Tornado Cash - Bitcoin News\n\nhttps://news.google.com/rss/articles/CBMisAFBVV95cUxQVThRbmtFZ1pJY1F1N1IxZ3RmSTNCaE9nUkk0YmZ2YWdic0Q3N20tU3J2UDhuWlY0R2VkOE9YMmR1cVJSd0tuUm9QU0d2N3gybEpjNFo2QjBHSm5TQ3hCNkc0THN5WWtkdE44d3hGSUFwWEczZG1VbzBDZDI4UDY1aS03TkRtaGl6SExielF6czFIcWx4bkM0d2lzUmJHalhzWlRpX1Y4RWd0ZjJCVkRLdA?oc=5\nBTC 当时 47,256",
+   "email": false,
+   "subject": "[Google新闻·中文] Gala 黑客铸造 35 亿代币并转 460 万美元至 Tornado Cash - Bitcoin News"
+  },
+  {
+   "time": "2026-12-19T11:51:14.878826+00:00",
+   "time_local": "12-19 20:51",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2026-12-19T11:43:25.736037+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] US Treasury lifts sanctions on six companies and nine tankers - KSLM Radio",
+   "body": "间接相关 利空（弱） · 来源：KSLM Radio、UA.NEWS · 发布 12-19 20:43（2 家来源报道）\nUS Treasury lifts sanctions on six companies and nine tankers - KSLM Radio\n\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxNUGdJV1lvNlZGRzZMRXVIS2RGU004UHpQRmdVWjcxTEtxY0I1T2w1OWloMWczLUZGbFNfaHRtcXpzYzg0QmJ2bGh4a3NhN3dPZ0dycHlGQkMzcXNtYWZkTlFiV3BiWVlBdmRZMVdNVnZuOTJ1RGplUlllc1ZULTZCVWViUjRRVXRCY0hlbFVHd096VDE1eTZwSTlBelNhZw?oc=5\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Google新闻·地缘] US Treasury lifts sanctions on six companies and nine tankers - KSLM Radio"
+  },
+  {
+   "time": "2026-12-19T11:43:25.134321+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Coinbase Data Breach: What Did Au10tix Expose About User IDs? - CoinGabbar",
+   "body": "直接相关 中性 · 来源：CoinGabbar · 发布 12-19 20:43\nCoinbase Data Breach: What Did Au10tix Expose About User IDs? - CoinGabbar\n\nhttps://news.google.com/rss/articles/CBMiekFVX3lxTE5pejRSN0Juc1FBWmVzTWdaWTZjQWpZMm1KOVdISVkyaWdCNlFJRzA1S3dxd3MyV3hETzlFREI4LV8yWXBaS2JOckZsOTNuMUpyczREOE5tTWNkb0FuUE1kZ004dzJ5ZWZ0MFJPTVlLRFllUVIyT3UyQlZB?oc=5\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Google新闻·比特币] Coinbase Data Breach: What Did Au10tix Expose About User IDs? - CoinGabbar"
+  },
+  {
+   "time": "2026-12-19T11:43:25.128415+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Ethereum ETF Inflow Snaps a Long Streak as ETH Jumps: Is It Linked? - CoinGabbar",
+   "body": "直接相关 利多 · 来源：CoinGabbar · 发布 12-19 20:43\nEthereum ETF Inflow Snaps a Long Streak as ETH Jumps: Is It Linked? - CoinGabbar\n\nhttps://news.google.com/rss/articles/CBMiiwFBVV95cUxPNlNXSXVQaXo4aDhjdjVLSXZSTkVEZ3FYSTNKSGhVZzd3dFZQNG5ELXMzbGV1VGozUU1IYXBBdDZPNW51amJBZF80Wm1jRHJtOHcyQ3pTMFBKdVRKZEcxVTBhRWlncWMzZHo2aFJzY3ZwdFk4MnZCRG00NS1TVVBYVjB4cU9XeTdPRC1F?oc=5\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Google新闻·比特币] Ethereum ETF Inflow Snaps a Long Streak as ETH Jumps: Is It Linked? - CoinGabbar"
+  },
+  {
+   "time": "2026-12-19T11:43:25.122909+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] EVAA Protocol Freezes Lending Platform After $1.2M Drained From TON Main Pool - The Crypto",
+   "body": "直接相关 中性 · 来源：The Crypto Times · 发布 12-19 20:43\nEVAA Protocol Freezes Lending Platform After $1.2M Drained From TON Main Pool - The Crypto Times\n\nhttps://news.google.com/rss/articles/CBMitgFBVV95cUxPVExuOTU3QVFkYUZCdTJoWHlaUGw1OGlTMGYyYzF6LXR1eW10YW83ZjZpU2xodVZRTzhwNXVIX0NvVnVnYWgtLVlJa29NbWl6Y2pFcGFDeVBSRmkwMEtzZ3RpdUtCOERxcW9QSXdTXzlkQmZVbGpLeXNSajhjN0NQWE1POWZ5Wi1CRGhmX292YTJzSkhTQ1k1YkxQa19EQ1ZZODk4MXpQX0xiUWN6R3lORUIySjJOdw?oc=5\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Google新闻·比特币] EVAA Protocol Freezes Lending Platform After $1.2M Drained From TON Main Pool - The Crypto"
+  },
+  {
+   "time": "2026-12-19T11:43:25.111672+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] US crypto ETF flows dip amid Bitcoin ETF outflows - The Cryptonomist",
+   "body": "直接相关 利空 · 来源：The Cryptonomist · 发布 12-19 20:43\nUS crypto ETF flows dip amid Bitcoin ETF outflows - The Cryptonomist\n\nhttps://news.google.com/rss/articles/CBMiakFVX3lxTE5oLVgwbEIwdlM5bTVvN2huTFllOENVYnViQ0U2UDdvb3RlMERnWk9NUklDb2xWVlB5cDJ0S2JqcmZzOE9pRkxCbUpFR2Z4MlM4Nk04RkFMV2dTbmVtOHZrTlh2eVFwZGxOR1E?oc=5\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Google新闻·比特币] US crypto ETF flows dip amid Bitcoin ETF outflows - The Cryptonomist"
+  },
+  {
+   "time": "2026-12-19T11:43:25.089843+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] 1Password breach traced to fake job interview - Crypto News",
+   "body": "直接相关 中性 · 来源：Crypto News · 发布 12-19 20:43\n1Password breach traced to fake job interview - Crypto News\n\nhttps://news.google.com/rss/articles/CBMifkFVX3lxTE1JSE1yc2JfN3RVcHEweDBxNF9JOEJfejkzRXp4UEI0ejhaSmFQTnh4RUd3Rzd6bDZvUHV5UGE3allOS01kUUJqTEVKSXprSXVUSG5yZ2dFNVlvVE9TeGFQeHlTNEtzNXM5Uzh6SjlpZnRTVUhnUFlqMk5pS3ZzUQ?oc=5\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Google新闻·比特币] 1Password breach traced to fake job interview - Crypto News"
+  },
+  {
+   "time": "2026-12-19T11:43:25.085597+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook - Invezz",
+   "body": "直接相关 利多 · 来源：Invezz · 发布 12-19 20:43\nCiti crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook - Invezz\n\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxPdDgyZHU4cDAtbXQ4QnJ4R1BYU0N3bzluMjlmdi1Pc18zWDVScDRUdTBseFVHSm82VWdVZzFKel9aSkNtMlJUZzd2ZTdwaF9GV2JvMlhBaThNRV9tRHBEbFhfN1Bjd3czdHZxbG5lVmVsUnFabUlDaFRfakRoTE95dEZyNXp3Wi0wOE05Q21VMHNFamFXUWptM29EMVlOUk5tLVVra0lFUQ?oc=5\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Google新闻·比特币] Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook - Invezz"
+  },
+  {
+   "time": "2026-12-19T11:43:24.226022+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Bitcoin Magazine] Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
+   "body": "直接相关 利空 · 来源：Bitcoin Magazine · 发布 12-19 20:43\nBitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates\n\nhttps://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Bitcoin Magazine] Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates"
+  },
+  {
+   "time": "2026-12-19T11:43:24.224616+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Bitcoin Magazine] VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
+   "body": "直接相关 利多 · 来源：Bitcoin Magazine · 发布 12-19 20:43\nVanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation\n\nhttps://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Bitcoin Magazine] VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation"
+  },
+  {
+   "time": "2026-12-19T11:43:23.878455+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Decrypt] Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "body": "直接相关 利空 · 来源：Decrypt · 发布 12-19 20:43\nCrypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK\n\nhttps://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Decrypt] Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK"
+  },
+  {
+   "time": "2026-12-19T11:43:23.855349+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Decrypt] Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "body": "直接相关 利空 · 来源：Decrypt · 发布 12-19 20:43\nBrazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack\n\nhttps://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Decrypt] Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack"
+  },
+  {
+   "time": "2026-12-19T11:43:23.845353+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Decrypt] Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "body": "直接相关 中性 · 来源：Decrypt · 发布 12-19 20:43\nBitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy\n\nhttps://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Decrypt] Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy"
+  },
+  {
+   "time": "2026-12-19T11:43:23.843487+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Decrypt] Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "body": "直接相关 中性 · 来源：Decrypt · 发布 12-19 20:43\nCoinbase Drops Identity Verification Provider After Customer Data Breach\n\nhttps://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Decrypt] Coinbase Drops Identity Verification Provider After Customer Data Breach"
+  },
+  {
+   "time": "2026-12-19T11:43:23.742768+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Cointelegraph] EU adopts 22nd Russia sanctions package targeting crypto firms",
+   "body": "直接相关 中性 · 来源：Cointelegraph · 发布 12-19 20:43\nEU adopts 22nd Russia sanctions package targeting crypto firms\n\nhttps://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Cointelegraph] EU adopts 22nd Russia sanctions package targeting crypto firms"
+  },
+  {
+   "time": "2026-12-19T11:43:23.737848+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Cointelegraph] Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "body": "直接相关 利空 · 来源：Cointelegraph · 发布 12-19 20:43\nCrypto ETFs face uncertain 2027 recovery after billions in US outflows\n\nhttps://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Cointelegraph] Crypto ETFs face uncertain 2027 recovery after billions in US outflows"
+  },
+  {
+   "time": "2026-12-19T11:43:23.710984+00:00",
+   "time_local": "12-19 20:43",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Cointelegraph] Binance restricts KuCoin transactions following EU sanctions",
+   "body": "直接相关 利空 · 来源：Cointelegraph · 发布 12-19 20:43\nBinance restricts KuCoin transactions following EU sanctions\n\nhttps://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[Cointelegraph] Binance restricts KuCoin transactions following EU sanctions"
+  },
+  {
+   "time": "2026-12-19T11:43:23.354168+00:00",
+   "time_local": "12-19 20:43",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[SEC] SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million ",
+   "body": "间接相关 中性 · 来源：SEC · 发布 12-19 20:43\nSEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief\n\nhttps://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[SEC] SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million "
+  },
+  {
+   "time": "2026-12-19T11:43:23.347921+00:00",
+   "time_local": "12-19 20:43",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[SEC] SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO A",
+   "body": "间接相关 中性 · 来源：SEC · 发布 12-19 20:43\nSEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications\n\nhttps://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications\nBTC 当时 47,227",
+   "email": false,
+   "subject": "[SEC] SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO A"
+  }
+ ],
+ "news": [
+  {
+   "time": "12-19 21:37",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin Developers Drop Tripwire in Revised Waystone Cryptography Upgrade Proposal - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXljMUNnR2JwVDRmSjhZY0hqbFFRTmtrRlFUWjVTcTdyX0RhdnVSUVNmeEt0YkdaQnZCQ3RFY2RYcjRfcDNfSU9DSkZpYXBiUVFxNmI3TE41eGgyT29RU2xiRW5wSE53QjI3SlpWZ2xCcE01QWRHVE5odFdhX0xiaDJwZXRVNFVKb3lNaGJCQkdRQ2k2ak5rMktnQzc3am1aa0d6ckpQbm1mS2FTOHhCUDlPdkZsN0VGYkc5U21R?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:37",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin (BTC) Price Prediction 2027: Target Remains Between $60,000 to $150,000 - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LSGRyakRNZW1PQUQzWjRVSTBoWVBqWmNfbC0zcGZkRVlSUXBhMGU2WlNLenZfYVNPcW9jMjNhdHlhQWlYamlXYzJCbEotRFFid3Zxclo0QnU5M0RKMm5vdFRHZFFYdzRKRGp1MnppM2Z4QVc1V2R3RGpn?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:37",
+   "source": "Google新闻·比特币",
+   "title": "Shanghai Police Uncover 1.2 Billion Yuan Illegal Futures Scheme Using Crypto Deposits - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUTU1a0NQcEhmclZBV0x4RnBWRUpyVUZSdkxHeV9nczZNNGhfdS1PM0FoRzRtaFBiUmQyNi00Q284QUJ1bDdERW9HbE4zZ2N5WXV5dHpQZ1RJZktSNEhXV1MxZm1QdmpGbDM1cE16QmVmeExMbzBhbV9jRFk4TVY5ZURWWGl4OUdjeThIY2lXdHNMY3gtaU5hWGxDaVZIajdvUzhHZTFlODlKZmVPSmw2UUhKZ3Jtc3RYZE5F?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:37",
+   "source": "Google新闻·比特币",
+   "title": "Trezor: Safe 7 Chip Flaw Alone Cannot Expose User Crypto - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOek9WRVVoRjFGaEVyNThiOGI4eXRaS3hmdGdDclh5RE5hMHJxZXFDRXotRUF2M3poMHpXYUx2ZUNiWnZkWnJiNG8zZFAtSl85cXpXbmtNWll0NjFjMjlFaHhIbERfSlFnTUxIMVJsVERlNzVZeVR0T2pZR1dKUGRlTUpESlRINHhzcTN4VDBJZTFBSm8?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:37",
+   "source": "Google新闻·比特币",
+   "title": "Coinbase cuts ties with AU10TIX after vendor breach exposed customer data - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EbmFGb01OVzBUVjlnTXVaRnh0WmJzalBGeGNoOTdhR0RSTkN4WXc3R1Bkc0RzbF9mcnlYSkc2R0piS3dSREZFQnBHaWIteFRnQ05VenJFcDN1SFFPT3R2b2Jyajd1RV82S2MxWUlLOV9EV1ND?oc=5",
+   "level": "yellow",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:37",
+   "source": "Google新闻·比特币",
+   "title": "Will Bitcoin Crash in 2027? What the Data Says. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VHdqdUk0SW83ZUkyMlN6YWtTbDRpUEQ5a0FEakMxQmNQVWgzWmplTFdXTUxyY3V4aWVzZFJPdldTM2FXNXRocmNnV1pBNERGQ0xVLS12WllZdk9xTFdyV2Vhejdja0loYTNZSWZ2eHhYdzI3by1EdWx3?oc=5",
+   "level": "yellow",
+   "relevance": "直接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:36",
+   "source": "Google新闻·中文",
+   "title": "期货周评：贝森特批评美联储“粗暴加息”，金价出现磨底 - 东方财富",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LLWN3bjNJX3ZMNUYtNUt1OEUwVzk0ODRlUDFrOGNFVnVScldjT2FqLWZac09SS0ZuNjVocFBWUXhpbDhsZGNwTUY1NWdXaUpvWUlrcjc3X2xqVHFxNGpfa3BPaw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:36",
+   "source": "Google新闻·地缘",
+   "title": "US Sen. Coons to push for probe of purpose behind Iran war - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oWDFfSDV2RVNYVWdWLWFZTjNzZEVScEVSaVF1Z1JleTBrTThCQVZqUFdsY1Qybi1rVzVYb3pwT2UzYkw0S1ExVDMtaFVQNkNtOUliYTVzNUYyRFNqRWJYOXNDa3I?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:36",
+   "source": "Google新闻·地缘",
+   "title": "Country musician killed in home invasion, 16-year-old girl arrested: Here’s the latest - AL.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbmxTbDNRX3gxZnVKWE9XbHB3emZ4VG9kYTViZjJ0MUhGelRDSldLYXhnZkhjRnJPM3B0Mk1GYlhuVDVqMU9ySUw3cFJwNUlIWjh5ZnZiV0VnNWtfMmVoN3R1VDJOb3NpVllDYThlMFpralZST0VUelVSWVNlbkR5bDVmTzlGaTBSNjNnVHAxcUU3QkdLdkI3dmpSWElSNXQ0M1VlT1IyZ3RBZUFBOTVWUmlHUndVcnhobHRjVNIB0AFBVV95cUxPSkJhWE5POHZtbWdEdURuMDRyVUR6NG8yd1VlSWlVQTZKellLSEthazAxY3UzMlpnN2hjeUNiTzdzb3FiMXFBMUdlaHlRbkJzVi1FMllQbF9sQ2NsaU5Ta3g4TUJGNi1TaWVnZVlYUVhfZ1pKWWExS3A0UTNEVS1PM05pUHBnQV9OZktXYWYycm82c3hXb1lxVHFsdG43M0F1c0lPUWh1bFhSWWtqTlJOOEJxNVVTZlhlMjlOamdPd2JKQVMtUzZiNkZVUmtkNnVC?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:34",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin Climbs Back to $47,000 as Ether Jumps 10 Percent - www.trendingtopics.eu",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WeklLT0hrZGgxTE1WbzJCeWExV2hyTFY0SGQ3a0t5MXZLMlRkaEp6TGNYMFR0aXY0WExsWFdlT2k3MnJJTEVoTjhSZFFaZjNWNEMyVFluUWN2YVdpWXpXOW9XZVRNY2RMZ0N0VTJDOTBGdw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:34",
+   "source": "Google新闻·比特币",
+   "title": "The Fed Is Fighting the Wrong Inflation: Why Bitcoin Enters 2027 Oversold - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MSlktMFRBMHlmcWVyZ1RyZnV6QWl6U0Jkd2p6OXRkdE8zUklJWlJ2TXg5M3NxOG5lWUF5dC1Cb0tpdmFsRjVJeWE4OG1NekZRa3pjU0x5eVM?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:34",
+   "source": "Google新闻·比特币",
+   "title": "Will Bitcoin Crash in 2027? What the Data Says. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX05abEtVNThqaHlzM2xLdE0tdnp4Qks4X2FrekFRNmxiSm5nUmhWUkllUHM5d3I3RjFqY0NYUl91bVJLSFlDNE1MQmw1TVVkU3h4cXAwQzdBZGV6YWFYYkZydUpDSVVic2FZdGppWGRJRlNoVHRDMjk1Ym1KRDdKaTJNTXdkUEE4UTdKWDFxRlJ0MnhvWkFWUQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:32",
+   "source": "Google新闻·中文",
+   "title": "华尔街旧交易法则集体失灵：逢低买入难赚钱，黄金与美债避险也失效 - BlockBeats",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53RTh5djJuV21sWE4xemFnWmp6SUY3MTlQZzk1bUNISE9SbHpaa1dqZnRUY1JEWGIxaTVwYWg0aHZQY1doYmExMy1KVkJHX295dlpVa0NR?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:32",
+   "source": "Google新闻·地缘",
+   "title": "Why did Spartacus lead his army toward the Alps during the Third Servile War? - Britannica",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1E3YXYxcGpLanBFdldQeGlMSlZQTlZ5eVBwNXp2a1FJa3FiZi1yRUFVNjNyS2NFNHJLczFQNXIzaTJnLVNtMVFsTC1WOFJnREVGV3g3TGxhd3VJbUFBTDd3T09wZnVzdFpWYl84OTlZZ2VMaDdfM25hQnRkX3h2V0VwdFRqRDNjeEZ5UnF2T3lRUEhFc2gySDc0SHgtWnNOZE9kUy1Hb1BHbk4waFE?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:32",
+   "source": "Google新闻·比特币",
+   "title": "Velo's Bridge Partner Breach Triggers 829M VELO Theft and Emergency Suspension - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeS1pbERFV24xWmNpWUQ1SXRVb1NoNEJrUm9ncGl3UjQxVE5rNDBhV0VpQ1NHV3YxNzNKMGpkTzBXa2N6UmhKNkRvUC0zY05pcXk5dXBaa2lkaGN0ek9mS2ZPUURIY2tscXRwVHdCQUpZek1vMVdsTHR6akk3Z1puTm0tS0ptemhiU0VVTHU0UGZaY1dhTG5tQjhxei1semZmZWlzRV9BM2hDTlc1bWlvTDI3VGJqenM?oc=5",
+   "level": "red",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:29",
+   "source": "Google新闻·宏观",
+   "title": "Silver (XAG) Forecast: Can Silver Recover With Dollar Near 21-Month High? - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlJJdm9BTHdkU0RlbFpBbExHVlM0WGttdnZJYklsX1ljZ3JqMTZhOXJ6RnlHQVFSU3A5VTNCVHpKbksyaFhHQl93aXlabHR3dmpwMjZuV2lPNDhWOXQ3bHNyWXlwdHJQNl81OTBwLU1xWlpJSVE0dHpiTG40YmZWeW15emxzMWRTNU5BX1B0VHh3emJnZEN4eF9xeHI4VHZzRU9lYXU1MlU3MXpnWTY4TXo4VkI5RU52SG1Xbw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:29",
+   "source": "Google新闻·比特币",
+   "title": "Coinbase data breach at Au10tix: customer data exposed - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SY3F0VjU1UmpSczZtU2FwX3VabF9HUmlCbFBLYW5WQmpTWXgxYi1fWFlUMWtwaDlHeUdkVkRFOTdNU2NiTXdCeXlhRFpDQmZHMEtkbFJST3pVMmxmaC1KYy02SnkxNVk?oc=5",
+   "level": "yellow",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:29",
+   "source": "Google新闻·比特币",
+   "title": "Bank of Maharashtra discloses cybersecurity incident, sees no material impact so far - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qYmlVckxuT0lIdThMOVcyUjFFLWtRcVdJX2pPSlo5VVZ6bHNTcjRMZGFrZzZFU2FDaElfcDVVY3A4Q0t5Und5ZGpIeUpiNEV1ajM0ZVBBLXBYODlYcTZ0ZW1WTEVZNjltUDZBai04WlJxZ3lkSThOREtB?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:29",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin mining CEO explains how AI sped up deployment of this major upgrade - Blockspace Media",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaURicXo0N3dtcHBmY2Y0MWROVkxETmZPWjU3aUpVVjJOX2Ewel9KXzNjRjI3UVgzQUpncGYwcjlLbWxWc044RzcxR1B5Q0tSb0dJRE94bHBFUEs4UFRQdUFVR2RmTGF6SVgwN2wyUGVvdTlaWFVKVmNlR2UyNW9CR0dlemtPNmZOMUNvRi1sZ2pxZS1fTDFaR05ENGdfTmNfb2tFZHJnLTU1U28?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:28",
+   "source": "Google新闻·地缘",
+   "title": "3,000-Year Skeleton Record Just Upended Theory About Climate and War - StudyFinds",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT0wzbm1XVlp1blhROS1sOFY2Q2dzaV8wV1BNakdXMHJGeHpqTzY2alJWcndBSzFfQy1DcmtJT3hzbGtJVWp0TS1TeUhEMjVYa2pDUFBfUXpUcU5SX2hyQkw4QS1PS3FrNjlwbTd1SnlmbVFaNWQ2TE9CeEVWcDJyWDU2TzVCOHVucWNEWWllejNqQngzOUE?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:28",
+   "source": "Google新闻·地缘",
+   "title": "14 Years Ago Today, Chris Pratt Appeared in One of the ‘Best War Movies of All Time’ - Men's Journal",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTFhRkxrZ3FGdnpYTGozRWFMLURVWkExNmJqTE1aUjA4ZklXZkpGQkpWVjBBVFktQmRXZFpzZTBYRFBhZFNKaWlzc3NpZnJpaXBlOG80YTM2b3U3bHRZQ0JGZXRnbVM3blNsREV6VVlYM3ByY0J3dGFybXk2OWFWbGg2LXBJUlRndHlfd0pZQ0ptX19QWl9FWkRmeFU2Vmh1Z2FfT3VFOUVkR0VSX29nLWRGX00?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:28",
+   "source": "Google新闻·地缘",
+   "title": "Christmas in War-Torn Ukraine: A Prayer for Peace – Alexander Khara Speaks to TNH - The National Herald",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTJNMUJTNHk3S0Z4VEVyc3NLUUFXdGJGalE3R0FKdjdoc2s4SHJDd1ZlUk5CZGRGRElJYmRGWWNqd2thRWZGbnNmaTlaTkp0X0szOUlrN2lDUzdiT3NuMXlONTk1M0ZGaFVSOFdCRU5GU0NYa25MZFFNV2REckxoQTVHWERYWEpSNGJRQkVRWlAxRWRGc0htT2tJTVhsU2Q4ZkZINTdyaW8zN3Z1QXhlQ1BaNA?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:28",
+   "source": "Google新闻·地缘",
+   "title": "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says - WTVB",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlprXzVReU5zWHFhTVQzYWFINFoyaFFHc1J0cXM4MU1LQXVlZ0JMSTFpdVE2RkdINE5TbnFoVEQ1ZzJldDhBZGdPV0dvTEdrLXN6N0VoaTdWRjg5SjhTZE1SUkNneWU0ZnJjUE5UeGU5Ml9hbUtxWDU4NVpnMnRzczdMWS1xbkJWNG1hNlZReEZCSkhSZkJlM20xcVFvUFBYV21RZDB4ak9tNmNoOXpFbHhJTTd1Zw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:26",
+   "source": "Google新闻·比特币",
+   "title": "Dogecoin Cofounder Reacts to Crypto Market Surge, DOGE Rises 10% - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcEF5a3h6Q3pEVjFDLXlVb1BYOUV1V2NLZUdsNmV6bWs5TWVYRzNFZXQzZ082dk96YVYzWHh4bjlNa2RlOTB4ZlAtR2FWS2JZZjVXazlia1NkbUpRTHotQVJ6aVlPRmVSVllOdWRabVFiTWhpd2F0T2JTc3hGZ0NYN2NoY1nSAYoBQVVfeXFMTUlQMG8xbXZndjRqTkNiN0wwLTlrOUV4YVdfSGE5dDNvU21maWRZYWhYS1VGLVBqdEQ2QlBBR2dyb0ltRVdMSjh4Ujl0UkQxbmlpWE9pZmpBbWRxUkw4Si10QWVSSVBoZkV0X1NXc19yNEd4bUVNeUdsN1YtV0FweGlVeHR4VmpWTmRB?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "利多（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:25",
+   "source": "Google新闻·中文",
+   "title": "通胀或于2027年降温，高物价与风险仍存 - 新闻和统计 - IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWhmWWNoNkl2VXRVWXVFLWQtRHVSLXBacVJrVlJnUW5ER0ktRjUwMGFLQ0paRkZPN0pXdXFKV0h0MkZ2dVFrandWLTAwSl9ONWR6YjVwLUNwS1dHbUtEMGp0TWJYUVQ4WXY2S3F2OVpfUGhhOGk5SlIzSGM5cFVuQTRVZzAxS1B4ZmdqNGRQNzJ0WDF6cEVUbUw2NTd5eGlORGc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:25",
+   "source": "Google新闻·中文",
+   "title": "XRP价格逼近0.80美元 ETF九个交易日资金净流入为零 - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUV9WRXJZU2F6SFNEbkRZN0lCV3c1YXJBZDVBQWhPODlKcUZDeElyV0JxUEwtS042VnZCcE9XSGdlLWxvVHNHWGh3YnAxTDRyMm9OV25rZU1Qb3RLT0Z2bWdGYnpqM1hBamtpVVpVa0VCa1BfQW4xSEFaOEJaMnY3T0pmbkNxTGU2RzZBUDVUUFVobEhpSWNPbmhNdFphYmZxdjBHTGRzejNDZ3dRbXVWWmpfam9PZFFFd3c?oc=5",
+   "level": "yellow",
+   "relevance": "直接",
+   "lean": "利多",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:25",
+   "source": "Google新闻·中文",
+   "title": "比特币重回4.7万美元 14天恐慌期终结 - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTRRUFlBZFo2MHdQaVhUdE5ZWDZTSG9fNVVOM0ZIUkY3a191d3J6emxkeXZMNDhRc2pHbzRIcFBtVkpHX3c0ZENteFEzUzJXNzM3NjNQaTE3cklvRWt1M3lvZ2ZpajdBT1BXQmtlZm5ESkhIeG1MSWx6UWNCUVBfMVRESzNDTVJUYTAyd21qUXN0RHp5M0QzZjB3TkY0dmZ4Q0ptYUFZd2ZtMHp3?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:23",
+   "source": "Google新闻·比特币",
+   "title": "VanEck Sees Post-Quantum Cryptography as Key Variable for Bitcoin Outlook - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWW1hQzgzdV9UenV5QmVLelpyaGRiNGxvYUlPNkpvcngxbTVnWldjY3RLbDFzOUxEUURYeGxIVms2aWN2YWIwbGtMeHVTM3J0UF9kNC1VblRDQQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:23",
+   "source": "Google新闻·比特币",
+   "title": "Midnight Leads Crypto Gainers With an 18.03% Rise to $0.0388 - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUlN6anlGeHZZWjlGcnRtRjRId1ZLME5IZzRNXzVxNUY4OWdWRl82THFvRmpIa1ZoUGFOYUlrWHd4ZG1BRWQwZlYyM3NYRFBYOXdEazEwTl84dw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:21",
+   "source": "Google新闻·宏观",
+   "title": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHpjbmNHUFZnTVBiSjBWYi1hVThOQ0xDMEp4SWN1T1hyLXBpNFZUZ1Z6dEtJNk9RbEFzTVF1cnFzbTJheGJsTXVMM1ZtTUx5XzlDRThBY1pXTUg2WXR1QTNJZDFWWDJRSFRvNHl5WXpzUXdSR2wtWk9tSkdTQlp6RGJiREVPN3JCT094VThLcmYwWnlIQmFpWldTUkoyLXBFQUVLVEd3?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:21",
+   "source": "Google新闻·比特币",
+   "title": "Cathie Wood Backs ARK’s 5-Year Bitcoin Portfolio Bet Amid Quantum Fears - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQTVEYUpqcEJBdS01YmZ0cGFvWU1WNnZ1T3dxUS1WczZCTFhMYzNpZHdzTngtbFBLUUlyUnE3UzZDb0o2V0Qyc2ZNcDBPOW1zSXdmelZ4OXpjQmxjdmx4QmsyTm1pNnNaZHFVWWtaWldfdUp1UzJDaExRMXFZSVdBOHVVQm8zWkV3cV81a3VDLXNlVFd5Q3VjS0ZGYWFPeHZXN1ktMF9rbEJOTjc5X1E?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:21",
+   "source": "Google新闻·比特币",
+   "title": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWGRuNjVPRVhEMlBPZVFXeFNOS20xWm14ZUMzMzdncmtjUWxvR05sYnZad2J0MllPa25uLW5OdkZWalcxNWtlaXpkcFFzX3pUTFBUR1VSN3ZGSzBjd2VWdlBPb3dyOExIdWNoV3BtcC05UkY5WVJLUVBPbF9wYmluVDFKWTJiQkRmeDF4dHljV2NnaXFwTVNUX1hQSVZjMVQ3dVA0MmlPd2M?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:18",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin options open interest falls to $30.10 billion as $42,000 put leads volume - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nUVk5R0V6bEQ2MlZlUGgyMGpZM2lPZXdLMzVXOVJVMU13aFRKUUtWaEZMQ0dnckw2R0I4bTk2NjV3SU9TWHBqU2VncmxfMVA2UWFQUjV0d0tLUQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:18",
+   "source": "Google新闻·比特币",
+   "title": "Tokenized fund market cap reaches $40.1 billion, Token Terminal data shows - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NcDRmejhOaWJ0azJhZHdPNFFxZ0M2d2kwbFZ0RVZfUDhOUjREUDU0OG9lbUZ0QnhLbEtfOXlOZ1A0Q3NOUnhqYTduWTZYQVVwNk1KelkybkRPTEJhZUxLb0ZEblBsaFAyNWozQ1FWMUJWZw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:17",
+   "source": "Google新闻·中文",
+   "title": "VanEck对比特币未来12个月持谨慎乐观态度，后量子密码学进展成关键变量 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iLXlzZmlMYTduQTFXQ0JiV2gzeVY5cG1PRjIxMUZrRlZlLTBzTVA4b2h2Yk9ieGxtTFh5ZG1Lc1BPYTdDbVJOVVZLeTNCNWJTbk15TGFwbVYzbTBEQ1RrNGhibEVodw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:17",
+   "source": "Google新闻·中文",
+   "title": "美联储威廉姆斯称AI投资热潮加剧通胀压力 - 新浪网",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU1FpMm1GOTE5aDNvYWc2akM4eEVTaTd4R3NhSGV5bGgzb0ZLdm9mTkIzZTk0WXJNakZVVE1HOXNfTFg1aUFKUW9PZ0VLb0pCU3h0aWFYcm53UkZ5TzFLb3NiR2NTeERVUnFDckJ2amVlY3QyVXc1Z3JtNlpvY0REZGZB?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:17",
+   "source": "Google新闻·地缘",
+   "title": "GM Defense to Make Tomahawk Missile Parts for Raytheon - Hoodline",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRjZ1eWFCeEJxVkZNaWRwTzBVc1FDS1BqVFJaX0Y4by1EbVVVdloxVi14VGxmYmMySU9uY2t0a29XclVXYjEycVByY2psbFlJMnV5YUt3NWdGcUtybHdHMG5BYXRMeWxXOWhZWWlKTy11NEZiV0ZaZXpUY0VFRElUTHU5TG1zR1prMXlNanZvakkwSjRxVERlVHJuRlhrSDdrZHI4THdIUQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:17",
+   "source": "Google新闻·地缘",
+   "title": "War on Iran has undermined US allies' security in West Asia - Mehr News Agency",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczA5WGVhLUk0bVBJdjBkcWtUbTBFQUpiXzBVZ2hoSm9nS0pKMEs0NWZRYWxKcTkwTkhsRnhJT0FDZzZVdWVSb01jOEptTnprUEdJb1lYMEpSMDQ5Rk8zNzI3ZGZMZXJXRVhoTXJPeXRlUk96eEExLWg0R0o4b0haSFJPelVKVUxjYjQ4SEZlZ1VCMDVCdkZZS3h3?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:17",
+   "source": "Google新闻·地缘",
+   "title": "God of War Laufey Is Estimated To Be The #1 Most Pre-Ordered PlayStation 5 Game Of 2027, Despite Vocal Online Criticism - Wccftech",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWDFNT2JKSUpFMUNRMmlPY1Jsc2tEcW0xYThRVEZUTURPcHdxYXJsUUpXOC0xdDNCSkZRdWdkR2h6cTNRUXJHVi1lVlNLUUFjMVByMS01RUw0V3hFaWpiSHRfMklOcTlDMTlZWnlFelk4dVMzTk5ZZnc3cDFpYkZZRFRhUdIBiAFBVV95cUxOZTZibnhoRVhWQW9QYjJtZ2dJSG93WjVTSC11eThlQXYyZXhjOFZOSFJCOXd6a2Z5ZTBYUHl6V2pCTkVyZU1RWWFjYzBUZUI1VThSSTVsVkhtMEp2VXlBVVkxVHM0LTdOYTRUbGczdVhhU2pNTU1pY29ERzZqOXJrb3M4UVBuOGRF?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-19 21:15",
+   "source": "Google新闻·比特币",
+   "title": "Egrag Crypto Outlines Five XRP Price Phases With a $27–$33 Target - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vdEh5d0xrSkFESUQ3ajFkNGNGTkJQR1loMnlCOWVHc1NLZFZ1UUNVcWt6OFExN29xSW5oOHN3RUhNaDVjUm91LTM2bzgwNG92emtxaUF1eHI?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  }
+ ]
+}

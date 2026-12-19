@@ -1,0 +1,515 @@
+{
+ "updated": "2026-12-19T12:32:22Z",
+ "refit_at": "2026-12-19T11:44:33Z",
+ "lookback_days": 90,
+ "alpha": 1.0,
+ "definition": "振幅% = ln(区间最高/最低) × 100，和 (最高−最低)/价格 几乎相同",
+ "with_dvol": true,
+ "used_dvol": true,
+ "price": 47230.51,
+ "h4": {
+  "asof": "2026-12-19 11:00:00+00:00",
+  "pred_log": -4.035247,
+  "pred_pct": 1.7681,
+  "quintile": 3,
+  "quintile_label": "中等",
+  "intercept": -4.381968,
+  "weights": {
+   "rv1": 0.08387264403570148,
+   "rv4": 0.12624284887820159,
+   "rv24": 0.0963558925642872,
+   "rv168": 0.061591498629376844,
+   "logvol_rel": 0.11054990211099378,
+   "us_session_next": -0.08786793424310141,
+   "weekend": -0.077116859907981,
+   "hour_sin": -0.0269836000301721,
+   "hour_cos": -0.09885369201502739,
+   "dvol": 0.16885220377063073
+  },
+  "weights_rounded": {
+   "rv1": 0.084,
+   "rv4": 0.126,
+   "rv24": 0.096,
+   "rv168": 0.062,
+   "logvol_rel": 0.111,
+   "us_session_next": -0.088,
+   "weekend": -0.077,
+   "hour_sin": -0.027,
+   "hour_cos": -0.099,
+   "dvol": 0.169
+  },
+  "mu": {
+   "rv1": -5.150005741045254,
+   "rv4": -5.0765383775153445,
+   "rv24": -5.01741303297693,
+   "rv168": -4.98780748551978,
+   "logvol_rel": 0.09369606734068205,
+   "us_session_next": 0.21116138763197587,
+   "weekend": 0.27601809954751133,
+   "hour_sin": -0.0012765500307994426,
+   "hour_cos": 0.0007370165039160147,
+   "dvol": 3.82915281038817
+  },
+  "sd": {
+   "rv1": 0.7686019303196372,
+   "rv4": 0.6745239462337455,
+   "rv24": 0.5697876645886566,
+   "rv168": 0.43849636632004874,
+   "logvol_rel": 0.7259522856533273,
+   "us_session_next": 0.40823528126128933,
+   "weekend": 0.4471382643420726,
+   "hour_sin": 0.7070405298829379,
+   "hour_cos": 0.7075270548503808,
+   "dvol": 0.2739709278494203
+  },
+  "features": [
+   "rv1",
+   "rv4",
+   "rv24",
+   "rv168",
+   "logvol_rel",
+   "us_session_next",
+   "weekend",
+   "hour_sin",
+   "hour_cos",
+   "dvol"
+  ],
+  "equation": [
+   {
+    "key": "rv1",
+    "name": "过去 1 小时振幅",
+    "weight": 0.083873,
+    "now": -5.45203,
+    "now_text": "上一小时 0.43%",
+    "z": -0.393,
+    "contrib": -0.032958,
+    "amp_mult_per_std": 1.0875
+   },
+   {
+    "key": "rv4",
+    "name": "过去 4 小时平均振幅",
+    "weight": 0.126243,
+    "now": -4.9926,
+    "now_text": "对数均值 -4.99",
+    "z": 0.1244,
+    "contrib": 0.01571,
+    "amp_mult_per_std": 1.1346
+   },
+   {
+    "key": "rv24",
+    "name": "过去 24 小时平均振幅",
+    "weight": 0.096356,
+    "now": -4.486421,
+    "now_text": "对数均值 -4.49",
+    "z": 0.9319,
+    "contrib": 0.089795,
+    "amp_mult_per_std": 1.1012
+   },
+   {
+    "key": "rv168",
+    "name": "过去 7 天平均振幅",
+    "weight": 0.061591,
+    "now": -4.574255,
+    "now_text": "对数均值 -4.57",
+    "z": 0.9431,
+    "contrib": 0.058088,
+    "amp_mult_per_std": 1.0635
+   },
+   {
+    "key": "logvol_rel",
+    "name": "成交量相对近 7 天",
+    "weight": 0.11055,
+    "now": -0.357854,
+    "now_text": "成交量是近 7 天中位的 0.70 倍",
+    "z": -0.622,
+    "contrib": -0.068763,
+    "amp_mult_per_std": 1.1169
+   },
+   {
+    "key": "us_session_next",
+    "name": "下一小时在美股交易时段",
+    "weight": -0.087868,
+    "now": 0.0,
+    "now_text": "不是",
+    "z": -0.5173,
+    "contrib": 0.04545,
+    "amp_mult_per_std": 0.9159
+   },
+   {
+    "key": "weekend",
+    "name": "周末",
+    "weight": -0.077117,
+    "now": 1.0,
+    "now_text": "是",
+    "z": 1.6191,
+    "contrib": -0.124863,
+    "amp_mult_per_std": 0.9258
+   },
+   {
+    "key": "hour_sin",
+    "name": "钟点（正弦）",
+    "weight": -0.026984,
+    "now": 0.258819,
+    "now_text": "+0.26",
+    "z": 0.3679,
+    "contrib": -0.009926,
+    "amp_mult_per_std": 0.9734
+   },
+   {
+    "key": "hour_cos",
+    "name": "钟点（余弦）",
+    "weight": -0.098854,
+    "now": -0.965926,
+    "now_text": "-0.97",
+    "z": -1.3663,
+    "contrib": 0.135059,
+    "amp_mult_per_std": 0.9059
+   },
+   {
+    "key": "dvol",
+    "name": "Deribit 波动率指数",
+    "weight": 0.168852,
+    "now": 4.217152,
+    "now_text": "此刻 67.8",
+    "z": 1.4162,
+    "contrib": 0.239129,
+    "amp_mult_per_std": 1.1839
+   }
+  ],
+  "pred_check": -4.035247,
+  "n_train": 1989,
+  "train_start": "2026-09-27 10:00:00+00:00",
+  "train_end": "2026-12-19 06:00:00+00:00",
+  "context": {
+   "dvol": 67.84,
+   "last_hour_range_pct": 0.4288,
+   "close": 47230.51,
+   "us_session_next": false,
+   "weekend": true
+  },
+  "oos": {
+   "oos_start": "2026-10-27 10:00:00+00:00",
+   "oos_end": "2026-12-19 06:00:00+00:00",
+   "n": 1269,
+   "r2": {
+    "naive": -0.428,
+    "har": 0.438,
+    "full": 0.454,
+    "full_dvol": 0.428
+   },
+   "quintiles": [
+    {
+     "q": 1,
+     "label": "很安静",
+     "n": 254,
+     "pred_med_pct": 0.886,
+     "actual_med_pct": 0.799
+    },
+    {
+     "q": 2,
+     "label": "偏静",
+     "n": 254,
+     "pred_med_pct": 1.283,
+     "actual_med_pct": 1.276
+    },
+    {
+     "q": 3,
+     "label": "中等",
+     "n": 253,
+     "pred_med_pct": 1.729,
+     "actual_med_pct": 1.514
+    },
+    {
+     "q": 4,
+     "label": "偏大",
+     "n": 254,
+     "pred_med_pct": 2.291,
+     "actual_med_pct": 1.84
+    },
+    {
+     "q": 5,
+     "label": "很大",
+     "n": 254,
+     "pred_med_pct": 3.475,
+     "actual_med_pct": 3.131
+    }
+   ],
+   "median_actual_pct": 1.593,
+   "pred_col": "full_dvol"
+  },
+  "used_dvol": true
+ },
+ "h1": {
+  "asof": "2026-12-19 11:00:00+00:00",
+  "pred_log": -4.990988,
+  "pred_pct": 0.6799,
+  "quintile": 2,
+  "quintile_label": "偏静",
+  "intercept": -5.149482,
+  "weights": {
+   "rv1": 0.13184514733945596,
+   "rv4": 0.09322011613193575,
+   "rv24": 0.09132511329669796,
+   "rv168": 0.10417597569621787,
+   "logvol_rel": 0.17260797843491657,
+   "us_session_next": 0.0506843964832432,
+   "weekend": -0.033295731835615065,
+   "hour_sin": 0.01300162948488339,
+   "hour_cos": -0.01467834516879745,
+   "dvol": 0.12605823479341255
+  },
+  "weights_rounded": {
+   "rv1": 0.132,
+   "rv4": 0.093,
+   "rv24": 0.091,
+   "rv168": 0.104,
+   "logvol_rel": 0.173,
+   "us_session_next": 0.051,
+   "weekend": -0.033,
+   "hour_sin": 0.013,
+   "hour_cos": -0.015,
+   "dvol": 0.126
+  },
+  "mu": {
+   "rv1": -5.1497736633440185,
+   "rv4": -5.076162651403914,
+   "rv24": -5.016568205253951,
+   "rv168": -4.987189470053767,
+   "logvol_rel": 0.0931554532980871,
+   "us_session_next": 0.21084337349397592,
+   "weekend": 0.27710843373493976,
+   "hour_sin": -1.805784437643327e-17,
+   "hour_cos": -5.751757838419486e-17,
+   "dvol": 3.829709287062197
+  },
+  "sd": {
+   "rv1": 0.7683886879393501,
+   "rv4": 0.6740953249813652,
+   "rv24": 0.5697739714631302,
+   "rv168": 0.4384549048269388,
+   "logvol_rel": 0.7255665136666344,
+   "us_session_next": 0.40800982296585697,
+   "weekend": 0.4476828811990589,
+   "hour_sin": 0.7072843346811692,
+   "hour_cos": 0.7072843346811691,
+   "dvol": 0.27413935462273314
+  },
+  "features": [
+   "rv1",
+   "rv4",
+   "rv24",
+   "rv168",
+   "logvol_rel",
+   "us_session_next",
+   "weekend",
+   "hour_sin",
+   "hour_cos",
+   "dvol"
+  ],
+  "equation": [
+   {
+    "key": "rv1",
+    "name": "过去 1 小时振幅",
+    "weight": 0.131845,
+    "now": -5.45203,
+    "now_text": "上一小时 0.43%",
+    "z": -0.3934,
+    "contrib": -0.051863,
+    "amp_mult_per_std": 1.1409
+   },
+   {
+    "key": "rv4",
+    "name": "过去 4 小时平均振幅",
+    "weight": 0.09322,
+    "now": -4.9926,
+    "now_text": "对数均值 -4.99",
+    "z": 0.124,
+    "contrib": 0.011556,
+    "amp_mult_per_std": 1.0977
+   },
+   {
+    "key": "rv24",
+    "name": "过去 24 小时平均振幅",
+    "weight": 0.091325,
+    "now": -4.486421,
+    "now_text": "对数均值 -4.49",
+    "z": 0.9305,
+    "contrib": 0.084974,
+    "amp_mult_per_std": 1.0956
+   },
+   {
+    "key": "rv168",
+    "name": "过去 7 天平均振幅",
+    "weight": 0.104176,
+    "now": -4.574255,
+    "now_text": "对数均值 -4.57",
+    "z": 0.9418,
+    "contrib": 0.098112,
+    "amp_mult_per_std": 1.1098
+   },
+   {
+    "key": "logvol_rel",
+    "name": "成交量相对近 7 天",
+    "weight": 0.172608,
+    "now": -0.357854,
+    "now_text": "成交量是近 7 天中位的 0.70 倍",
+    "z": -0.6216,
+    "contrib": -0.107293,
+    "amp_mult_per_std": 1.1884
+   },
+   {
+    "key": "us_session_next",
+    "name": "下一小时在美股交易时段",
+    "weight": 0.050684,
+    "now": 0.0,
+    "now_text": "不是",
+    "z": -0.5168,
+    "contrib": -0.026192,
+    "amp_mult_per_std": 1.052
+   },
+   {
+    "key": "weekend",
+    "name": "周末",
+    "weight": -0.033296,
+    "now": 1.0,
+    "now_text": "是",
+    "z": 1.6147,
+    "contrib": -0.053764,
+    "amp_mult_per_std": 0.9673
+   },
+   {
+    "key": "hour_sin",
+    "name": "钟点（正弦）",
+    "weight": 0.013002,
+    "now": 0.258819,
+    "now_text": "+0.26",
+    "z": 0.3659,
+    "contrib": 0.004758,
+    "amp_mult_per_std": 1.0131
+   },
+   {
+    "key": "hour_cos",
+    "name": "钟点（余弦）",
+    "weight": -0.014678,
+    "now": -0.965926,
+    "now_text": "-0.97",
+    "z": -1.3657,
+    "contrib": 0.020046,
+    "amp_mult_per_std": 0.9854
+   },
+   {
+    "key": "dvol",
+    "name": "Deribit 波动率指数",
+    "weight": 0.126058,
+    "now": 4.217152,
+    "now_text": "此刻 67.8",
+    "z": 1.4133,
+    "contrib": 0.178159,
+    "amp_mult_per_std": 1.1343
+   }
+  ],
+  "pred_check": -4.990988,
+  "n_train": 1992,
+  "train_start": "2026-09-27 10:00:00+00:00",
+  "train_end": "2026-12-19 09:00:00+00:00",
+  "context": {
+   "dvol": 67.84,
+   "last_hour_range_pct": 0.4288,
+   "close": 47230.51,
+   "us_session_next": false,
+   "weekend": true
+  },
+  "oos": {
+   "oos_start": "2026-10-27 10:00:00+00:00",
+   "oos_end": "2026-12-19 09:00:00+00:00",
+   "n": 1272,
+   "r2": {
+    "naive": -0.364,
+    "har": 0.511,
+    "full": 0.534,
+    "full_dvol": 0.516
+   },
+   "quintiles": [
+    {
+     "q": 1,
+     "label": "很安静",
+     "n": 255,
+     "pred_med_pct": 0.387,
+     "actual_med_pct": 0.337
+    },
+    {
+     "q": 2,
+     "label": "偏静",
+     "n": 254,
+     "pred_med_pct": 0.6,
+     "actual_med_pct": 0.602
+    },
+    {
+     "q": 3,
+     "label": "中等",
+     "n": 254,
+     "pred_med_pct": 0.795,
+     "actual_med_pct": 0.719
+    },
+    {
+     "q": 4,
+     "label": "偏大",
+     "n": 254,
+     "pred_med_pct": 1.04,
+     "actual_med_pct": 0.896
+    },
+    {
+     "q": 5,
+     "label": "很大",
+     "n": 255,
+     "pred_med_pct": 1.728,
+     "actual_med_pct": 1.46
+    }
+   ],
+   "median_actual_pct": 0.73,
+   "pred_col": "full_dvol"
+  },
+  "used_dvol": true
+ },
+ "practical": {
+  "stop_pct": 1.7681,
+  "stop_usd": 835.08,
+  "price": 47230.51,
+  "basis": "参考止损距离 = 未来 4 小时预计振幅。这是正常波动大概会走出的高低跨度，用来对照强平距离，不是下单指令。",
+  "maintenance_margin_pct": 0.4,
+  "half_fraction": 0.5,
+  "max_leverage_stop_below_half_liq": 25,
+  "leverage": [
+   {
+    "lev": 20,
+    "liq_distance_pct": 4.6,
+    "half_liq_pct": 2.3,
+    "stop_below_half_liq": true,
+    "normal_move_reaches_liq": false
+   },
+   {
+    "lev": 40,
+    "liq_distance_pct": 2.1,
+    "half_liq_pct": 1.05,
+    "stop_below_half_liq": false,
+    "normal_move_reaches_liq": false
+   },
+   {
+    "lev": 50,
+    "liq_distance_pct": 1.6,
+    "half_liq_pct": 0.8,
+    "stop_below_half_liq": false,
+    "normal_move_reaches_liq": true
+   },
+   {
+    "lev": 100,
+    "liq_distance_pct": 0.6,
+    "half_liq_pct": 0.3,
+    "stop_below_half_liq": false,
+    "normal_move_reaches_liq": true
+   }
+  ]
+ },
+ "summary_zh": "4 小时样本外 R² 0.428，只看过去振幅 0.438，加时段和成交量 0.454，再加 DVOL 0.428（1269 个小时）。1 小时样本外 R² 0.516，只看过去振幅 0.511，加时段和成交量 0.534，再加 DVOL 0.516（1272 个小时）。权重是这次拟合得到的，不是手填的。",
+ "info_only": "只提供信息，不下单，也不是投资建议。"
+}
