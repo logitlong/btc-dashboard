@@ -1,0 +1,986 @@
+{
+ "updated": "12-27 05:31",
+ "tz": "Asia/Tokyo",
+ "price": 49450.04,
+ "market": {
+  "price": 49450.04,
+  "range5": 0.09787500333940885,
+  "base5": 0.142532207202948,
+  "move15": 0.15589470130175087,
+  "prev24": 3.267128188238501,
+  "vol_ratio": 0.597137826445791,
+  "oi": 34838.70010000014,
+  "funding": 0.00039649460282000003,
+  "ls": 1.54,
+  "ls_chg15": 0.0,
+  "ma7_slope": -0.028646410160937386,
+  "ma7_mode": "idle",
+  "cross": {
+   "美债10年收益率": null,
+   "美元兑日元": null,
+   "原油期货": null,
+   "黄金期货": null,
+   "美元指数": null,
+   "纳指期货": null
+  },
+  "stocks": {
+   "updated_ms": 1798317108971,
+   "data": {
+    "QQQ": {
+     "regular": 680.84,
+     "regular_at_ms": 1798135200000,
+     "prev_close": 677.26,
+     "ext": {
+      "price": 679.749,
+      "at_ms": 1798149575000,
+      "session": "盘后"
+     },
+     "fullday": 680.84
+    },
+    "SPY": {
+     "regular": 740.23,
+     "regular_at_ms": 1798135200000,
+     "prev_close": 734.44,
+     "ext": {
+      "price": 739.841,
+      "at_ms": 1798149595000,
+      "session": "盘后"
+     },
+     "fullday": 740.23
+    },
+    "IWM": {
+     "regular": 268.07,
+     "regular_at_ms": 1798135200000,
+     "prev_close": 266.77,
+     "ext": {
+      "price": 268.1,
+      "at_ms": 1798149301000,
+      "session": "盘后"
+     },
+     "fullday": 268.07
+    },
+    "NVDA": {
+     "regular": 141.83,
+     "regular_at_ms": 1798135200000,
+     "prev_close": 140.81,
+     "ext": {
+      "price": 140.86,
+      "at_ms": 1798149592000,
+      "session": "盘后"
+     },
+     "fullday": 141.83
+    },
+    "MSTR": {
+     "regular": 65.9,
+     "regular_at_ms": 1798135201000,
+     "prev_close": 61.41,
+     "ext": {
+      "price": 64.98,
+      "at_ms": 1798149597000,
+      "session": "盘后"
+     },
+     "fullday": 65.9
+    },
+    "COIN": {
+     "regular": 101.72,
+     "regular_at_ms": 1798135201000,
+     "prev_close": 98.23,
+     "ext": {
+      "price": 100.8329,
+      "at_ms": 1798149502000,
+      "session": "盘后"
+     },
+     "fullday": 101.72
+    },
+    "BMNR": {
+     "regular": 13.7,
+     "regular_at_ms": 1798135202000,
+     "prev_close": 13.25,
+     "ext": {
+      "price": 13.38,
+      "at_ms": 1798149620000,
+      "session": "盘后"
+     },
+     "fullday": 13.7
+    },
+    "CRCL": {
+     "regular": 47.91,
+     "regular_at_ms": 1798135202000,
+     "prev_close": 46.82,
+     "ext": {
+      "price": 47.48,
+      "at_ms": 1798149568000,
+      "session": "盘后"
+     },
+     "fullday": 47.91
+    },
+    "HOOD": {
+     "regular": 76.64,
+     "regular_at_ms": 1798135201000,
+     "prev_close": 75.76,
+     "ext": {
+      "price": 76.3441,
+      "at_ms": 1798149497000,
+      "session": "盘后"
+     },
+     "fullday": 76.64
+    },
+    "MARA": {
+     "regular": 4.9,
+     "regular_at_ms": 1798135201000,
+     "prev_close": 4.77,
+     "ext": {
+      "price": 4.8384,
+      "at_ms": 1798149493000,
+      "session": "盘后"
+     },
+     "fullday": 4.9
+    },
+    "IREN": {
+     "regular": 13.74,
+     "regular_at_ms": 1798135201000,
+     "prev_close": 12.65,
+     "ext": {
+      "price": 13.66,
+      "at_ms": 1798149589000,
+      "session": "盘后"
+     },
+     "fullday": 13.74
+    },
+    "BITO": {
+     "regular": 13.1,
+     "regular_at_ms": 1798135200000,
+     "prev_close": 12.45,
+     "ext": {
+      "price": 12.85,
+      "at_ms": 1798149530000,
+      "session": "盘后"
+     },
+     "fullday": 13.1
+    }
+   }
+  },
+  "taker": {
+   "sell": 23828915.4461,
+   "buy": 11475457.3673
+  },
+  "oi_coin": 10228.33637284701,
+  "oi_chg1h": 0.19132210494168245,
+  "px_chg1h": -0.21452655887278516,
+  "ls_1h": 1.54,
+  "ls_chg1h": 0.0,
+  "liq_1h": [
+   {
+    "long": 97546.0,
+    "short": 17662.0,
+    "source": "全网（Coinalyze）"
+   },
+   {
+    "long": 121838.09958999998,
+    "short": 0.0,
+    "source": "OKX"
+   }
+  ],
+  "oi_chg15": -0.07167084725334671
+ },
+ "ruler": {
+  "session": "周末",
+  "activity": "一般",
+  "h1_median_pct": 0.42,
+  "h4_p80_pct": 1.51,
+  "h1_median_pts": 208,
+  "h4_p80_pts": 747
+ },
+ "upcoming": [
+  {
+   "title": "美股开盘",
+   "at": "12-28 23:30",
+   "at_ms": 1798468200000,
+   "in_min": 2518
+  }
+ ],
+ "alerts": [
+  {
+   "time": "2026-12-26T20:27:59.439458+00:00",
+   "time_local": "12-27 05:27",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2026-12-26T20:27:59.439194+00:00",
+   "time_local": "12-27 05:27",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做多六维 1/6",
+   "body": "刚满足「MACD负柱向零收敛」。现在满足的是：MACD负柱向零收敛。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做多六维 1/6"
+  },
+  {
+   "time": "2026-12-26T20:22:27.697769+00:00",
+   "time_local": "12-27 05:22",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin ETFs in 2026: Record Outflows and the First Losing Year - Cryptonews.net",
+   "body": "直接相关 利空 · 来源：Cryptonews.net · 发布 12-27 05:22\nBitcoin ETFs in 2026: Record Outflows and the First Losing Year - Cryptonews.net\n\nhttps://news.google.com/rss/articles/CBMiWEFVX3lxTE5fQUJrTE9zNDl6THpONGRnMWZKMU03MXJodXB5bG5HQjhGMk4xNVdjYW51V01KY0lkNVdlRlV1VHp2S3FMSklBYkphWnZKUUxIS2IxNjBXWV8?oc=5\nBTC 当时 49,380",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin ETFs in 2026: Record Outflows and the First Losing Year - Cryptonews.net"
+  },
+  {
+   "time": "2026-12-26T20:22:24.236060+00:00",
+   "time_local": "12-27 05:22",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 14.8 倍",
+   "body": "这一分钟涨跌 -0.02%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 14.8 倍"
+  },
+  {
+   "time": "2026-12-26T20:19:24.530086+00:00",
+   "time_local": "12-27 05:19",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 8.5 倍",
+   "body": "这一分钟涨跌 -0.05%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 8.5 倍"
+  },
+  {
+   "time": "2026-12-26T20:17:24.312796+00:00",
+   "time_local": "12-27 05:17",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 11.0 倍",
+   "body": "这一分钟涨跌 -0.04%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 11.0 倍"
+  },
+  {
+   "time": "2026-12-26T20:16:35.815433+00:00",
+   "time_local": "12-27 05:16",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2026-12-26T20:16:35.815159+00:00",
+   "time_local": "12-27 05:16",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做多六维 1/6",
+   "body": "刚满足「RSI6触及30」。现在满足的是：RSI6触及30。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做多六维 1/6"
+  },
+  {
+   "time": "2026-12-26T20:16:24.095186+00:00",
+   "time_local": "12-27 05:16",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 8.7 倍",
+   "body": "这一分钟涨跌 -0.04%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 8.7 倍"
+  },
+  {
+   "time": "2026-12-26T20:12:24.118074+00:00",
+   "time_local": "12-27 05:12",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 21.0 倍",
+   "body": "这一分钟涨跌 +0.00%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 21.0 倍"
+  },
+  {
+   "time": "2026-12-26T20:11:06.611216+00:00",
+   "time_local": "12-27 05:11",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 8.0 倍",
+   "body": "这一分钟涨跌 +0.08%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 8.0 倍"
+  },
+  {
+   "time": "2026-12-26T20:08:13.284517+00:00",
+   "time_local": "12-27 05:08",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] Pakistan strongly condemns Houthi missile attack on Riyadh, expresses solidarity with Saud",
+   "body": "间接相关 中性 · 来源：24NewsHD、ARYnews.tv · 发布 12-27 05:08（2 家来源报道）\nPakistan strongly condemns Houthi missile attack on Riyadh, expresses solidarity with Saudi Arabia - 24NewsHD\n\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2RLOURDWWJqQlJsaEpzLXpTVVJxR3FHRTU4UF9UYWxUZ1NKMGtCcmhkOFJrYXFCUTEwUFV1OUw4a3NRSVBrZm04Vm55Zk1oYmNvNzZUVjhEMFJvdTZFOWpRWkJac0htSVZIMzZYSWF5Q2hweVljUlNobmtJODVMU0w4VTBwYy1BZ1N5dnlZc3N5a3BMZWFVMk9EWFI4R2lKQnEwZzdrWGk5Rl9HQXcyaWJpalM0UGpmXzM4amhleDREU3M?oc=5\nBTC 当时 49,456",
+   "email": false,
+   "subject": "[Google新闻·地缘] Pakistan strongly condemns Houthi missile attack on Riyadh, expresses solidarity with Saud"
+  },
+  {
+   "time": "2026-12-26T20:08:06.625994+00:00",
+   "time_local": "12-27 05:08",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 15.8 倍",
+   "body": "这一分钟涨跌 -0.05%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 15.8 倍"
+  },
+  {
+   "time": "2026-12-26T20:07:06.667360+00:00",
+   "time_local": "12-27 05:07",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 24.7 倍",
+   "body": "这一分钟涨跌 +0.06%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 24.7 倍"
+  },
+  {
+   "time": "2026-12-26T20:01:06.729514+00:00",
+   "time_local": "12-27 05:01",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 31.1 倍",
+   "body": "这一分钟涨跌 -0.07%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 31.1 倍"
+  },
+  {
+   "time": "2026-12-26T19:53:52.259173+00:00",
+   "time_local": "12-27 04:53",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2026-12-26T19:53:52.258915+00:00",
+   "time_local": "12-27 04:53",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做多六维 2/6",
+   "body": "刚满足「MA7下穿后拐头准备上穿」。现在满足的是：MACD负柱向零收敛、MA7下穿后拐头准备上穿。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做多六维 2/6"
+  },
+  {
+   "time": "2026-12-26T19:50:44.450898+00:00",
+   "time_local": "12-27 04:50",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas cea",
+   "body": "间接相关 中性 · 来源：WFIW、WWBL · 发布 12-27 04:50（2 家来源报道）\nRussia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends - WWBL\n\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxQSDR6V2ZLYTdrS0ozbDh5Q2kxVWU2OGRiYnh2TlplcGFiUEE2Q1k1OUE3MUVqUnFUVldIcFlsRGhLV0R6QmttQjNCaEhUVUhSZTBiYUtWb1YxbGJRWUdCeTgySTJuOW5TMm5Rc2tqT2FWZi1Ndi02MFhlYklnV0VMU1FtV2pnR0NUdGFUVGszeXNmYVdTZ05ET21paFNGeFp4cDhhX1FrZHpfR2VKd0p1RDRSTUlOYXUtWHFKakpLR1VfcTNMbmdWRVBWZTVCTEk?oc=5\nBTC 当时 49,470",
+   "email": false,
+   "subject": "[Google新闻·地缘] Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas cea"
+  },
+  {
+   "time": "2026-12-26T19:47:26.930537+00:00",
+   "time_local": "12-27 04:47",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] Military tankers, warship stoke fears of Trump invasion of Cuba - Yahoo",
+   "body": "间接相关 中性 · 来源：USA Today、Yahoo · 发布 12-27 04:47（2 家来源报道）\nMilitary tankers, warship stoke fears of Trump invasion of Cuba - Yahoo\n\nhttps://news.google.com/rss/articles/CBMinAFBVV95cUxNRkd5ZkMxdUh5Vk5WZnRURWw5akFTbzduMW1ocktwbUtLMUhFbllxOUZIUE5BMlZnaWQyZDJ1SW9YeDhnXzRGb2tCN3N6TktfRDdlWkhpNk4zZl9KenpJX1lxczRmYmJXbmZCOGcwN21iTWFUVVB2Y2NXMFpsam55N2drbW1qeEE0Q0F1eXZSdlVPMlRweVJyY1ZOTVE?oc=5\nBTC 当时 49,450",
+   "email": false,
+   "subject": "[Google新闻·地缘] Military tankers, warship stoke fears of Trump invasion of Cuba - Yahoo"
+  },
+  {
+   "time": "2026-12-26T19:37:15.386074+00:00",
+   "time_local": "12-27 04:37",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] 美国加息猜测升温，影响风险偏好，比特币走势震荡 - Traders Union",
+   "body": "直接相关 利空 · 来源：Traders Union · 发布 12-27 04:37\n美国加息猜测升温，影响风险偏好，比特币走势震荡 - Traders Union\n\nhttps://news.google.com/rss/articles/CBMinAFBVV95cUxQNy1EZEF3dFRSVXgtY0pKSF9BZ0lHbU1pWlBEcUJRMVZ1QlFZQVNHQUNFWEdJZFdXR09vWXh3clFPSHdaRUgxdUpyZE4tLXltWF9rNDRxOTNfSkZ3OGV3QmswSXJZR3pQNTY1c0ZsWGQ5VFFDQ1lhNndyckVCVV9ETjdhY0FTcE55WU9lcS0wZUw3YkVoeTlUbUxjaVM?oc=5\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[Google新闻·中文] 美国加息猜测升温，影响风险偏好，比特币走势震荡 - Traders Union"
+  },
+  {
+   "time": "2026-12-26T19:37:15.142463+00:00",
+   "time_local": "12-27 04:37",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] ‘US Not Planning Cuba Invasion With One Warship,’—Says Trump’s Ex-Security Adviser - Head ",
+   "body": "间接相关 中性 · 来源：Head Topics、LEADERSHIP Newspapers · 发布 12-27 04:37（2 家来源报道）\n‘US Not Planning Cuba Invasion With One Warship,’—Says Trump’s Ex-Security Adviser - Head Topics\n\nhttps://news.google.com/rss/articles/CBMilgFBVV95cUxPanV0Y3pJNUI2ZVR2Y1VxZFNrN0lUeUVmOFJOMjROaVV0Wl8xMTVHOGcyYy1EWnRmY3hZZ25WMUs1bWJBWDQ4QlQ4T25sRjIxMEs0U0VSSlg1bzFsZVBvU0VQOW51RXNHMmZibDdmMmFXbEdJTmxmeGwtUUxfLTJTeHl4T2RrTUhmVnREUk1UWXprcHBxcGc?oc=5\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[Google新闻·地缘] ‘US Not Planning Cuba Invasion With One Warship,’—Says Trump’s Ex-Security Adviser - Head "
+  },
+  {
+   "time": "2026-12-26T19:37:15.139196+00:00",
+   "time_local": "12-27 04:37",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] The Killers' guitarist wife Emilie Keuning wheelchair-bound after LA home invasion - Irish",
+   "body": "间接相关 中性 · 来源：E! News、Irish Star · 发布 12-27 04:37（2 家来源报道）\nThe Killers' guitarist wife Emilie Keuning wheelchair-bound after LA home invasion - Irish Star\n\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxNbWM5TzdDeDhSbm1LWThPX0dfVXFuMzVITmNZYmkxQ2gtc2xXRGRhREp5QUpmNi1mZWRxeUxiQzVBYkJuZFJhRzR5aXJtYTRlV09qN2wtM2VDWmI2T2oyRXhYbWhOazlQcXV2aGtpZEhMc0szZXg1RHNBX0RwQVFtOFVXR3FBYzlhRTBJSTlJWURKWFV3Y1FqeUFR0gGfAUFVX3lxTFBXalZkLU1zRWZFcjItdmcxeWhORTVYYlItc1NmdHdSYmJLZnlzWW9OejZXYS1sRDNLaV8wRU9VMWNiYi1DdHNrZzBzTEg2NTZ4Tm9BcU1USHE1dnpiMzRTcGVQMm4wRnRKSUtrczBXQkJld2R1SGFzZUZ0ZnN5N21mUWZEWjBhdFBCRGdBcWlTUTZmTnFfZmtMLVc3OEt2QQ?oc=5\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[Google新闻·地缘] The Killers' guitarist wife Emilie Keuning wheelchair-bound after LA home invasion - Irish"
+  },
+  {
+   "time": "2026-12-26T19:37:14.490533+00:00",
+   "time_local": "12-27 04:37",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin trades in a mixed pattern amid heightened US rate hike speculation impacting risk ",
+   "body": "直接相关 利空 · 来源：Traders Union · 发布 12-27 04:37\nBitcoin trades in a mixed pattern amid heightened US rate hike speculation impacting risk appetite - Traders Union\n\nhttps://news.google.com/rss/articles/CBMimAFBVV95cUxPZldGRWtVc1VSM0g2OWVsdDd1YjJPTEY3QkdTR3F4U1VUbUJScVl5djdHTHdZVWt3WFU3M0VJdVVqMDREZ3hpWnRiYzBqMFBNckZVbElUdjNLNkQyNmoyalZIbVFDdEdGMlM5WlZUWU94M1FPYlBUODlHQW1ESlk3MGwtOFBLbTFWV1lCUWpOdmRpNEl1U2dUTw?oc=5\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin trades in a mixed pattern amid heightened US rate hike speculation impacting risk "
+  },
+  {
+   "time": "2026-12-26T19:37:14.487920+00:00",
+   "time_local": "12-27 04:37",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] North Korean hackers exploit AI in $400 million crypto theft - MedyaPress",
+   "body": "直接相关 利空 · 来源：MedyaPress · 发布 12-27 04:37\nNorth Korean hackers exploit AI in $400 million crypto theft - MedyaPress\n\nhttps://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTFwcktsUHk3VlBSTXJkc29MZzRaUlV5WU5wb0VsTFdmWG1WdlhqeWVrOGRzZW1XOFdUWS00RWZLczNTZzFWR0RKS3otcEpmTHU0ZmRaVWdHS0didTZNY1lBdWFuajZlQklXUmZGcktzLXZZVHZnaU5Va0UtaWVZdFZIdDNZek1OamRZ?oc=5\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[Google新闻·比特币] North Korean hackers exploit AI in $400 million crypto theft - MedyaPress"
+  },
+  {
+   "time": "2026-12-26T19:37:12.931635+00:00",
+   "time_local": "12-27 04:37",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Bitcoin Magazine] Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Repor",
+   "body": "直接相关 利多 · 来源：Bitcoin Magazine · 发布 12-27 04:37\nBitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report\n\nhttps://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[Bitcoin Magazine] Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Repor"
+  },
+  {
+   "time": "2026-12-26T19:37:12.677193+00:00",
+   "time_local": "12-27 04:37",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Decrypt] Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "body": "直接相关 中性 · 来源：Decrypt · 发布 12-27 04:37\nBitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy\n\nhttps://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[Decrypt] Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy"
+  },
+  {
+   "time": "2026-12-26T19:37:12.675954+00:00",
+   "time_local": "12-27 04:37",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Decrypt] Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "body": "直接相关 中性 · 来源：Decrypt · 发布 12-27 04:37\nCoinbase Drops Identity Verification Provider After Customer Data Breach\n\nhttps://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[Decrypt] Coinbase Drops Identity Verification Provider After Customer Data Breach"
+  },
+  {
+   "time": "2026-12-26T19:37:12.671973+00:00",
+   "time_local": "12-27 04:37",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Decrypt] North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "body": "直接相关 中性 · 来源：Decrypt · 发布 12-27 04:37\nNorth Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months\n\nhttps://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[Decrypt] North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months"
+  },
+  {
+   "time": "2026-12-26T19:37:12.668053+00:00",
+   "time_local": "12-27 04:37",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Decrypt] 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+   "body": "直接相关 利多 · 来源：Decrypt · 发布 12-27 04:37\n'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase\n\nhttps://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[Decrypt] 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase"
+  },
+  {
+   "time": "2026-12-26T19:37:12.554761+00:00",
+   "time_local": "12-27 04:37",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[The Block] Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, t",
+   "body": "直接相关 利空 · 来源：The Block · 发布 12-27 04:37\nCrypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack\n\nhttps://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061\nBTC 当时 49,466",
+   "email": false,
+   "subject": "[The Block] Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, t"
+  }
+ ],
+ "news": [
+  {
+   "time": "12-27 05:31",
+   "source": "Google新闻·地缘",
+   "title": "Can Kyiv Stop russia’s Glide Bomb War by Hitting the Su-34 Factory in Novosibirsk? - Defense Express",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2F1SEkwbkpTcE1yczNfN2hXRXVwNlFxUjJlVVBwcW45YlNDUk1rTDVOSjRHaXBYc1M1SVZrdmpnRU5MaEJ3Ri02VU5lcF9KYmxicGZmcUFiWTFJdVNmaW9zWjV6QndOTWMwVzA0RkNpRVctM01VVG14a0ZYcEtKQk5aa1N2RFFxNmxZX2dsZHZFVEpucWFtdVBzclQweXNvYm1VYTdTWEZqT2w3Y1I3VlZwSGYwWXlGVmhHbDRBNUNqempN?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:29",
+   "source": "Google新闻·比特币",
+   "title": "MERRY GRIFTMAS! Trumps received $366M in CRYPTO: Report - Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZE9OelF4ZDhOMDl2STZvUVBVNUhHYjBGaGhLQmFNMnRfMTdSU2V1ZktpMFV2dzZNSXNkcmZJYWdVZ1hwN1hfeGYzaUg5OEdjVVhGTW9fLUZwSFZFNDVn0gFcQVVfeXFMT1hrUmZHUlY4bEFVLURLcTRJWG9hVHFZSWY2Ui1VTmRWOTlNSGphNnhhbHJoTTVvbXI1RjVVWUtLSHlWX3haNE5vMGlaWU03dzZfM1BITlBNdkQySng?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:27",
+   "source": "Google新闻·地缘",
+   "title": "JayMikee – Drums of War (Eni n wa Agbara) Mp3 Download - Tunesloaded",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVVNrdTZEQ0RvbHV1Z09mV1l2aFRWVzVqaEJiUVYtUWNPb0hxQ1FqTUdGdU93UVd5SWtXb0RPY0xLY3dmMkRKQkFYZlZfNDFSQXNaOU1uNVVyTGFNRG53T0FHa0UtNkk1b1lISXlfR0tScFlHR2xkX3AtQkN4UQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:27",
+   "source": "Google新闻·地缘",
+   "title": "Iran’s war beneath the war | EDITORIAL - Baltimore Sun",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5bzRJM2ZwMWw5cFdhRUpCblBFaUtKckRMZFA2SkM2S0x6dU0wV3hBSElzY0JCWWVHRDJER0c5d0JBUUhjdGlESms0eWFIWWFOV3ZhTl9GWWoxQkVFZEx6TFUzOWtRY2xIUVQ1M2lxemxHUTN5aXZMUQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:27",
+   "source": "Google新闻·比特币",
+   "title": "Bittensor Leads Crypto Gainers With an 11.14% Rise to $188.05 - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzakEwMEY2NGRrT2xpei03M3YzREhpY09IbVF2WkFEUnJ1bnB5dUJSZjFsN1JMb2ZwWWZhdDFYOHlRVWtXYjY2QmZrS2sxWTA5SF9fZm13TDZTUQ?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:24",
+   "source": "Google新闻·比特币",
+   "title": "Coinbase sees Fed hikes and quantum risks weighing on crypto into 2027 despite on-chain growth - Crypto Reporter",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN0JvZFRuM3RDbzMzaEFCNENMbzJDQVIwMU9YeUpFZHBpWDYyU0xFNlFBSGlYZVNURV8xZ1lCWjZER0tmbl9TOWZRYkFlRDJWekZYTDZIOFRlVVhUcnVQNFZWakxzSldYZHpjUmlyVkdOMjdBcld1cXFiX2tnbVdyZWtTcmp1dlVFOUhYYWZzUTl3d3BPNHE1c3lINWlfZzhEc0hxLVEydWtmSXhrMllMRDRndThvWnNOczJ2QjVsS3ZoOHlvb0FRb3N0VmFld0VXV0ZaWUln?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:23",
+   "source": "Google新闻·地缘",
+   "title": "A War Against Cuba May Be on the Horizon. Who Does Washington Think They’re Fooling? - MeidasTouch News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdjJxU0didDNuUnhhaUw5VnhYNlVFUjZsMFk4QWR0SGswU2xzQ2R4RGFmLTZuRGxuTHo2M1prUGI5eU5MS1l6eEZVd2dtcDBReUZkZVpfeW5fZ0N5Q1pGZEFmVVlhbWtIenV0d0JwNnNEVXptekdqRE9GUGlVRVN5ZmI2MEMxRzRrbEhCUUJONjRIV3dnT2QxZnNuR2tIUDhWLVRBWmZWdHMtN2tQMXc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:23",
+   "source": "Google新闻·地缘",
+   "title": "Cruise Missile Debris Falls in Saudi Capital Riyadh, Two Women Killed, 24 Injured - Pakistan Matters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRaYjZUNnBTcEJvQjFxc1VWZHRwcHhtX0lzNWU5eXNkMGhRQkF1WXRvQVExMUhwNEdIQ201M0hyckd5SXNiRVR3M3h1WUVLamFYb0VNYVdjMl9CRjRZUG1IZzd2VGV3ZXIyUjFaSlBTaU9PNXFlX1pKa25EYTd2Wnd1d002Ni1DX2dBZkFiMFdGN09IajZHOVNnSHVDdUFuNzY5aGl0YWpxMTVEeTlSa0JoS2wxUXl5TFQ0cWhn?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:23",
+   "source": "Google新闻·地缘",
+   "title": "Netflix's Brand-New Epic War Masterpiece Is Already the Streaming Event of the Year - Comic Book Resources",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wV1VVM1czRE5wRnFfeEwwTnFGeF9ndElnRm52WU9faVhOMmpzMkEtd1JVUUk4bjdsYjA2OWRKUzV1UjQ0U0NDaGhBRlpQLTE5MzkzR2c3ZUFGMzhsQzVXbGE0ZHozUWx6Y21lX011d01zcldrdlJEd2Nibw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:23",
+   "source": "Google新闻·地缘",
+   "title": "Houthi missile debris kills 2 in Saudi capital - France 24",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeVo5c3dBZFNOcURHZ2cxUkRCZ1VFMHVGYi05ZEh1b1pOR0trNE5iQ1NhQ2N3MklGSlFGWVZJMjU3bXotOGdGR3E4eDVncV9uRVMyOFp0d0hvR1hYd3lvN281N21Bc2FSS05mUkYzRkk5VDN3dWtkbVoyaWpyYVJzOGxIVmp4NTF2ODNKdFVXR1Y2dEJrS2g5SA?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:22",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin ETFs in 2026: Record Outflows and the First Losing Year - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fQUJrTE9zNDl6THpONGRnMWZKMU03MXJodXB5bG5HQjhGMk4xNVdjYW51V01KY0lkNVdlRlV1VHp2S3FMSklBYkphWnZKUUxIS2IxNjBXWV8?oc=5",
+   "level": "yellow",
+   "relevance": "直接",
+   "lean": "利空",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:22",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin price on 26 Dec at 3:20 pm ET Prediction & Odds - Bitcoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51Nm5Rajl6NmktLTlMbEdNa1FTMF9zNnpzZGVVRmpqYVFxX3V4bU5RN2tXN1diZjBaZWZfdVp0eW9XRm9TVWttc3hDUEdwcWNMN3A3bHdzQWRiYVdIb2tjNllKTWlqX1VUaVpFY3VRaXR3NkJR?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:22",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZYjhEN3FkS09rOWZtS1ZFRWRLNWpJcmtHMnJRNUp2VUx0bnRoX216OE91RVhoNVlobzdQbUxIZkVlb2JxanZ2TmdSeGl5U25VbGZPcVUzck8?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:22",
+   "source": "Google新闻·比特币",
+   "title": "What Will Bitcoin Creator Do Amid AI Threat?...\"Possibility of Moving or Cashing Out\" - news.sbs.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43Y1UxY1FPNVRHM1VIeXFCbVpUcElHbHVDZzNtUVloaTRvR045QzZHdmNjd2VYN2hXd2RVeW1sc2ppMnNOYWtUUnpPQ1RGRHk4OFY2TDRyQi1HM1ZjdWdIQUtSM1hkR3piMzlnWklB?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:22",
+   "source": "Google新闻·比特币",
+   "title": "We asked ChatGPT what will be the Bitcoin price in 2027; Here's what it said - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWXV6czJuUkV5WVlzWGg1SFh2QkN5QkY5SU00cXVrc3hHX0RGSHd6cmNzZDZGbjl0cV8zczdPSm00R2gwV1hCd1RzaEh1OHZacVVacjJpYUo?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:20",
+   "source": "Google新闻·地缘",
+   "title": "Trump is a lame duck and Putin’s war continues. What does 2027 hold in store for the world’s most powerful men? - Nine.com.au",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdEVQQ3ZsRmRoVkxzUG1KQUJXT09JX3A3VXYzaGw0T3dGSlRpZ0gzQlc5NlllZGVCajZ5RlFwZFNGeVF6UU9pZFdZZl9Ia2pXMVlEeFRiOVFQVHItZVhteGxhVHN0OW1lTmpMbC14RmdxV2JfT0ZsandtcGFPRkY4THdjWjRsT1ZkR0xwX3U5VzRHWk1Sa29rNnlJcFdvZTI0aTUwaVFwYThvUU9WNUhLZDVPaW5sM05Zck5jb25EdDdhS2hwM1UzXzdESmJMSG10ekdYM2UwVUZmUzlyLVYxRDNkN1FHcURlX3dVRlJTcjNtQmhDTGEzS1hRcjZkNnRJSkt2YWFhcTJwejJSc1E?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:20",
+   "source": "Google新闻·地缘",
+   "title": "Houthi missile debris kills 2 in Riyadh - The Daily Star",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmpNQ21wWHZTZkdwdVlVOWk4Y0RjWkVNMDR1ZlN1TFhzb2pFeW51YV83cXJuSm0wb1cyTjFFMkJnN3l1VmFLeXZsUjQ0Vy1iVUMyOUpWOTRVLTBzXzRpT1JOTTRNRDVXYmFXc3lQQTRDMlJHZUN0Z1Q2VkRxblZmeko0dF9PT0pjbFk3eGVhLS0wcjVzdEMyUXRqX3Nrd2xmRWtR?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:20",
+   "source": "Google新闻·地缘",
+   "title": "Iran Threatens US AI Centers in the Middle East if War Resumes: What Was Said - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUXNyZUN3dndZVjZ6SzFVeE85ejFvRXdwYk5XaDl4SmIzQnF4SzFuWklnYW9XZHFiQnoteTExUXNoTWZ5V3lHMjZldUFUaWRiTUcwaVRTZDFESWoyQTlqOGhCdy1YWmx2XzFCeV9FX0xjc0x0cHVmT2g3MzJfNVkwcm1QbWFrQkV4dlcwZVZxbUV0RWlsWkxFVzFLMlkwQ3lDaXhxSWdDR05vLXVlYlVwYktmZEg?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:19",
+   "source": "Google新闻·比特币",
+   "title": "BTC, ZEC and all cryptocurrencies share 95%+ of trust assumptions with banks on cybersecurity, Ari Paul says - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVzBWV1BWSWVrMnVjbWVmbmRyRGwwWDJxa3JHY18tODZmOUpSakhPOXVTSkdRSkZzZ2RQVl9DZjkzQ1EzMEFFWVVCRkdiSEtuV3lzWE12Vkk1ejd0LU1EZ1BlQ09TXzgxbVlLV0FSUlVkdldPUWFWbnFaYlRERGFoRTlnZm1lTC10aW03Qndib01tZFU?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:16",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin Holds Near $50,000 as Traders Await Dec. 30 Fed Minutes - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWGtSUWoxd1VNZzR3WUJxTEgwS0tBdU5ER3pKdlFYSXptRDVQdlN3MkJ4cjl3VmNzalRmenZSdF9HMmdNTlFYVjl3Vk9NNE4zOWpRLVhOWUlXeGFabUotQzZmc3FmbWMzdFJIa2d0UXNLY1BQZ014T0xIYVFqYXBIVFEyaFFkZmRDZmFoRFRqX1Y?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:13",
+   "source": "Google新闻·比特币",
+   "title": "Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter - Longbridge",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NZjZlSFowV1o2LTdJdVRQaGdXYzRfZ1QxaTNnWDBlYnNFR3JMTEZXSVNyTUxXTUoxMlZVQmIyTmpoZTV4bHlYc2dHUU01NWVWZXc?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:12",
+   "source": "Google新闻·地缘",
+   "title": "EU and NATO support Finland after downing of Russian missile - cna.al",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDh3TDkyMEtQZlc1cHV5am9rSnZrdktaVmc2bVpmazJoeWQwb0NCNGFQUGp2VVB2ck5oREZDakQ1d2JjRFpxTGF3RVE0NjVlVk1YdE5qdXpNVkVlRWpUR3daVG51ZWtQYWg2cFhuWGNDc3Jqa0NKZVc2R0p6T2ZNZVBGXzJ5czNHTGFHampiQ0YxYi1BTVJ2S1o3XzFsU3B4VV8xVFUzNUNJUDBX?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:12",
+   "source": "Google新闻·地缘",
+   "title": "Hezbollah's third chief of staff eliminated since start of war - JFeed",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1p3NU04cGpZZmhNcDE0YV9JdlFjcUJxRElIUnZ2ZlFCeWZDZHZOUWtOUC1UdlBjM01zWXlxUjBPQUtsX3JtcDJ6M3BSdzFtSTJHMEFVTTZXeFNvUVJZS2pnaW1QQ3RRUFF6T3ZaOU12RE5BNzl5NTQzNUlvVHROYk1pSzNNRExrLVdmVTd1N3lBOVBYbElnQnpleVAwdlgtQTNHeg?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:12",
+   "source": "Google新闻·地缘",
+   "title": "'Wag The Dog': El-Sayed Blasts Trump's Cuba War Threats Amid Epstein Fallout - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdExTanFabmNYRFd4UE4zMGlTc1oyQmk3OFFxUWlaYWUxQlpVYVNOT3ZUUGZ2UERPZjFKS2VkOGNzTDdXWmNNdVhzanZINm12eXFmbzZZOFR5MXQ5OEJRLTFuVXVuMU9ZSl9fYjgtZzJYclBBR3pPaDBFbC1FM2ZsaVg1NEFxNE1EMTZMLTNNODAzQW1IVVFzVmhVQnVuMkN1QXhNYU41LV9QU29BZXhQLUVRaHJveHZ6ZEw2cC03ZFFmcEhlUVdCdWNybFY0VTNBYkRxQTFYUENMaXRJOHhMR0RvTXRFR0Vl0gHuAUFVX3lxTE5zQy13YzdXWHozQnE4WVNfWkhEYzB4TFJfdzh6MDJBcjZsRUlvOVdEQk5XcEtQNXRTQTBRb3lYQ2lyUkJNLU1mdWo4NHQ2N2RQUGJ5cVhobTZoMGF1VWZ0cE03RFlPXzU1ZmJacjMyY19LakFvSDljOEwzNVNjWERaNmZLS3BXWXJUSFg2V2Y2RHhibFJmT3VON2kxMWtuYlgtUVVYTWxGOTNaQmVoVjJrX2lqQVB5Vlp2VmhKOXp1T3pVUTRpRzVPd0E5UWdNZlhyVDBuQmM5LVU4a3ZndHR1ZC1lZ0U1UXVCUmdVWWc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:12",
+   "source": "Google新闻·地缘",
+   "title": "Houthi missile debris kills 2 in Saudi capital - Yahoo News Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvbFhyU05KVUtZazBERmVlUEtoRTdwRG9ieHU4QVluRlFPc0FmVUZnWDZ0NjhOWGF0cHJoT21vRHN5bnRfZElIZFR5dUROaHpLNW53Tm5yRmVtVEd3S0gtR04tWjAxaVBQMllwOS1zbk5PN19rN2tKXzh3?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:12",
+   "source": "Google新闻·地缘",
+   "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says - KTVZ",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaHVxcm04MVVIUVgxT3NTNWNIbFk2YzdpWE52Q0dmUGdfMVZ6TGZtMUQzUWdvWFlVT19sT01HNFR2SE12N3FTUjR3R0JjeVllZWdrX2xVYlgzOS1MSk9vOTlTaHhydzhMM2pCYXl6ckliZjc4UlZ5eW9NT0RlNWg0c3A3VzI4OGFrS2dMTzBMZGxqcWplbGl3T2t6b2g2R0R4dGRBb2RuOVpuQ1dsN2pxdFdwbjFNS0pFeHhDLXp5QXViRjd5bEd1b3Nkd28wdHEyNHY1dmk0TzFFa0ti?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:12",
+   "source": "Google新闻·地缘",
+   "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmxSLU1OMHQ3dUl4cGItVnZIRVJOR1poVTlrdHF6SElXUHk1b1lFS21rb19ldWpBbHczVGN4dkdidXdKMEd3c0lhcUpWS0JIaVV1cHl0bW52b0tmZWpUNjZLRVB1Q2ZWQ1o5bURteWhNUFR1WDhSeEw3SkYyQ0l5dHBya1AtbHhUN1J0QVBn0gGTAUFVX3lxTE9vaEN1WUNBaHcweDN2RW9nczViYzVFRDJhbF9fNDZISmstUEdOYkhwNlJVdl9nVnhfYklMSUhsaU55dnRxM256WkxSRW9pNmxlRHdKZ3VoU2ZHUTBFRUEzRmJpTTcwRm9Rd181cDA5WmpfdVU4T0tEYU5KaVVLNE9IcVBqRnFmc2FBTzdCcy1lOFdQYw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:11",
+   "source": "Google新闻·比特币",
+   "title": "North Korean hackers breached computers of two Binance executives, WSJ reports - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWhjaXUza3JSdThfeV9aMjZkTTlWNjZUZERzZVd5YXMxQktWMkFCb0FILWhHZWFjaVNmOUlxNXh1SzYwVk5aeTQ0aDdySVI0aktRNTVTR0hBYXlYcmVYN0FoS09XT2RWUWZCUlJsdEdEZ2p2WFlvZjBZRWJQeDkwcTZubnRKTHZab3NBVlJOLXJUc1J3UEJCYVMtYnZKMjIzaWM1VnlSNA?oc=5",
+   "level": "yellow",
+   "relevance": "直接",
+   "lean": "利空",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:11",
+   "source": "Google新闻·比特币",
+   "title": "SpaceX, worth about $2 trillion, cannot join the S&P 500 before June 12, 2027 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUVnSWpTWGhHMGJDLXpENU5KSjdIX3BBeWQ2VUFCMUZLODV4R2JzNzZXOE52aGpVbGk5VnI5RVU2M0lVSDVLMXV4SDN2aDZXRU9zVE1nVnZwemFfdDQ5bmhEVUJubUVUeEY2dHJfUms5M1NnTXpmWVBpdG1obF94STgxRlpudTNycjVyVlk2ZWNhN1pZeVhodWliUDQ1Q3B4?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:08",
+   "source": "Google新闻·地缘",
+   "title": "Pakistan strongly condemns Houthi missile attack on Riyadh, expresses solidarity with Saudi Arabia - 24NewsHD",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2RLOURDWWJqQlJsaEpzLXpTVVJxR3FHRTU4UF9UYWxUZ1NKMGtCcmhkOFJrYXFCUTEwUFV1OUw4a3NRSVBrZm04Vm55Zk1oYmNvNzZUVjhEMFJvdTZFOWpRWkJac0htSVZIMzZYSWF5Q2hweVljUlNobmtJODVMU0w4VTBwYy1BZ1N5dnlZc3N5a3BMZWFVMk9EWFI4R2lKQnEwZzdrWGk5Rl9HQXcyaWJpalM0UGpmXzM4amhleDREU3M?oc=5",
+   "level": "yellow",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:08",
+   "source": "Google新闻·地缘",
+   "title": "Michael Savage to Newsmax: Eisenkot 'a Real War Hero' - Newsmax",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdzdFRnRmdDAtdHZocnVIZGp4NEFldWZKdFJWVlpuR1hORXkxaTJWOFY1Y0FwSUdFY1Q5d2RzbFVUMHJBQmotWFRUM21nTHVDV2QtVjdvV0NvWlAxWThTcDVURmhmNXBzSXZvZEhrUElJYndkZXdrdURoSnhrX2MtOFdIRDB4QmVCcTEwaENtNWYxMl9vQzU1Vg?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:08",
+   "source": "Google新闻·地缘",
+   "title": "Democrats decry Trump's potential war against Cuba - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeWNET3VXU21EeUFtVmZDRDBubElFU2lOWkF6a0pnenFfYzEtVk5XQVByQ29ad0ZlcmdZWUtYOXVWeGsycE05dDByZG9tSGlFSTlCaGJlU2s2eTREMU4zSThIVVJ4ZWp6VUVZaHJpbVY0QVoyNlI4c0VESVpYTnRtVnFVZ0R2ZnB4aVd6NUdMTnd4YWwtN3k0QmUxdw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:08",
+   "source": "Google新闻·地缘",
+   "title": "Can Russia continue the war until 2030? - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsczk5WHhnTmtkekh5N2dOeW5zbjFJMWlGMkJvTnh1X0RsYi1mT2MwVFljWWRPbHBqaFc4N3BfcVpoSV8zWUgzRmpET1NMY3BHYnpfblJQOWJ3cWRqOUxBQzdnc3dhdXBDSEZz?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:08",
+   "source": "Google新闻·地缘",
+   "title": "\"Get Lost\": secret network run helps 4,000 Russian soldiers desert war against Ukraine - Euromaidan Press",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcTZlNDJZR05ZbXN5RVFoblNVUndtMGh5eENIXzNlZXRSS0hubDBSRkwwRlZDN042d0JzQk9la3FEVmpiNUhTNHYwVzBINTYyaUl1UmhGbW5tR0FmeDZ3cFJyN0tqWU9BaG9lTmdxLVA0c25JV1B3NDJrc1hSRjRicjIyZEZNUUEwbUVuQW13WGR5MFVFbGI0dUF6a2s2Nzl5Nm5sNzhVWjFsVU1mdmlGUkM2b081MkRkS2NZM2ZvTEJEV2ZsOFpSUy1tRWhJbnFJTWFQaDRMZDdSbTV5dHNXTFU0VktVR2pWS0pUbEZ0NkllQW9sMlRCaGp0S1VULVk?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:08",
+   "source": "Google新闻·地缘",
+   "title": "Bulk Olive Oil Prices Fall in Spain, Italy and Tunisia - Olive Oil Times",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT1oxZndyQ0QzU3V4NklvQ19tSTBCSTBTWGc2elBRT3M5NUZuakpqUnJWeU9qQ1VWWkdxYjdvRDd0b3pNRWQxZDVTRlZkUzhtdmdtQU1iaFJhbF9LMW05YU9tTUMyUl9vWkhCRHl4NkxVMTJBOExNOHByam1RbnBieGw5d21sWmQ3UXBlc1lvLTBLVFNZY2JwU1ZXNVBXdF9TNENyMUJVbw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:08",
+   "source": "Google新闻·比特币",
+   "title": "XRP price at Dec 26, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTZpRkxCWHZSQnZ5ZXd3VjBCNjFaZlhHRm1jNzRhdF9WZ2RxOGt2cFY4Wms2VDhUNTVTOVpEeW1OeFM2c1dqMXdaRG8xZXFtOUEwZUpmdGdxMHNldENVUkNVV1Fhb0gtcFpJRFZKZkFnZjR3S182WloyeklXeFZrUzA2ZElISVVUNmhPeXdWMnh6aWUyVkpoY0lCVk9xWHYya3ZRSVBSNlliYXpGN2c?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:08",
+   "source": "Google新闻·比特币",
+   "title": "BTC price at 4 PM EST on Dec 26, 2026 - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3lMOU0yMGZYR29POUJQT3RZX1lpWjJacmlnMXc5VGNCTHBQMWt3SVpDMXRMMGx0cjVjSjNab3ZLYkQxd1k1NEI4SXpnMkw2ZkFZY3RqRDZVdHZxLUdXb0owcEtncmR4UXM1S1ZGeThSWGdNVGtrLTd2U01Fclo3SmZheUVFRGpyZjRkRFlwWG1sSF8zZFZDT0syU2J6b3VXZEVwRjNYbHpkRHFfZk9Z?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:05",
+   "source": "Google新闻·比特币",
+   "title": "Binance Launches $1M Cross-Chain Bridge Protection Program for Users - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW5ER1RTaklZdF80Y2EyM3d6S1dtXzJaVFl0NnFqTngzQUphanhvaTI5Ty1ySmg0ZV85VTV1TGpnSW1aWDBfb01sR042RnUxWk5SM2hNV1NYQ0dzTzdiUi1GVUVJb1hJc2NFUndqcHE2bjAyWDRTTlFVOW1Dbm1ldzl2R2ttbDBEc3ZrcGg2NWZnM2RFNlNR?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:05",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin price on 26 Dec at 3:00 pm ET Prediction & Odds - Bitcoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TTGJqTTl0anJTZlMtVGtOVmpabXJ1X3J6cnN6bTRJazU5cVNfUDVmVGNIRFN5dzFCY3U1UUxZNDRneVBLcXh0LTl1dDNYRDUyZ3l0UGtFaXExNzNRaGJvbjVnaUVjUUxWY01NcEpDajNhQ0FM?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "12-27 05:05",
+   "source": "Google新闻·比特币",
+   "title": "BTC price range on Dec 26, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeG15OVZIWEg4UWlZQ1pKb3VRcUZfWkd0NkhNY1lLdlJaeVN0VFZIaHRjMnBFZ0JkVGsxbGllLURRZjBRZE1BUVQ0Qy1iYWNpNGxWWFB2OHY1bUN5cWNiQy00QktVNzVrdDNCdktER1llclo4TUttWmVZbkhYb2VTSVhHUFdicHhSN3BfeW9HUWVqTzR4NjA0Z1BGWHNBV1lWVGdKdWJKN3A1RGZ6SWdEZkdKZ2tOZw?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  }
+ ]
+}
