@@ -3,13 +3,16 @@
 
 - monitor_state.json：新闻抓取时间表和去重簇、盘面冷却和持仓量历史、最近警报。和 events.db、
   paper_state.json 一起由 StatePublisher 定期推到本仓库的 monitor-state 分支（公开内容，不含人工喊单），
-  下一段运行开始前取回。
+  下一段运行开始前取回。大文件压缩成 .gz 再推；某个文件推不上去时沿用分支里的上一版，不影响其他文件。
+- 旧新闻归档：GitHub 接口一次收不下 40 MB 以上的文件，所以 events.db 只留最近 14 天，更早的按天追加到 events-history 分支
+  （events/年-月-日.jsonl.gz），推送成功后才从库里移走，并留下 key 用来去重。
 - 提醒（红 / 黄 / 持仓相关）写进私有仓库 btc-records 的 alerts.json（最近 300 条），Muse 定时读取新的条目推送给用户。
   需要 RECORDS_REPO 和 RECORDS_TOKEN（没有就退回 GITHUB_TOKEN）。
 
 只用标准库。
 """
 import base64
+import gzip
 import hashlib
 import json
 import os
@@ -25,6 +28,22 @@ from publish import Publisher
 
 STATE_FILES = ("events.db", "paper_state.json", "monitor_state.json", "market_log.csv", "alerts.jsonl", "zhang_alert_state.json",
                "vol_model.json", "factor_queue.jsonl")
+
+
+GZ_MIN = 200_000            # 超过这个大小的状态文件压缩后再推
+
+
+def unpack_state(out):
+    """把取回的 .gz 状态文件解开。要在打开 events.db 之前调用；解不开就直接报错，免得从空白开始再覆盖掉好的存档。"""
+    for n in STATE_FILES:
+        p = os.path.join(out, n)
+        if os.path.exists(p + ".gz"):
+            with gzip.open(p + ".gz", "rb") as f:
+                raw = f.read()
+            with open(p + ".tmp", "wb") as f:
+                f.write(raw)
+            os.replace(p + ".tmp", p)
+            os.remove(p + ".gz")
 
 
 def _dt(s):
@@ -85,7 +104,121 @@ class StatePublisher(Publisher):
             log(f"状态保存：每 {self.every // 60} 分钟推到 {self.repo} 的 {self.branch} 分支")
 
     def files(self):
-        return {n: open(os.path.join(self.out, n), "rb").read() for n in STATE_FILES if os.path.exists(os.path.join(self.out, n))}
+        out = {}
+        for n in STATE_FILES:
+            p = os.path.join(self.out, n)
+            if os.path.exists(p):
+                with open(p, "rb") as f:
+                    raw = f.read()
+                if len(raw) > GZ_MIN:
+                    out[n + ".gz"] = gzip.compress(raw, 6, mtime=0)
+                else:
+                    out[n] = raw
+        return out
+
+    def _saved(self):
+        """分支里现有的文件：{文件名: blob sha}。"""
+        try:
+            t = self._call("GET", f"/repos/{self.repo}/git/trees/{self.branch}")
+        except urllib.error.HTTPError as ex:
+            if ex.code == 404:
+                return {}
+            raise
+        return {x["path"]: x["sha"] for x in t["tree"] if x["type"] == "blob"}
+
+    def make_tree(self):
+        tree, saved = [], None
+        for name, content in self.files().items():
+            try:
+                sha = self._blob(content)
+            except Exception as ex:
+                base = name[:-3] if name.endswith(".gz") else name
+                if base == "paper_state.json":          # 模拟盘存不上就算整次失败，下一轮再试
+                    raise
+                if saved is None:
+                    saved = self._saved()
+                name = next((n for n in (base + ".gz", base) if n in saved), None)
+                self.log(f"状态文件 {base} 没存上（{len(content) / 1e6:.1f} MB，{ex}），{'沿用上一版' if name else '这次跳过'}，其他文件照常保存")
+                if not name:
+                    continue
+                sha = saved[name]
+            tree.append({"path": name, "mode": "100644", "type": "blob", "sha": sha})
+        return tree
+
+
+class EventArchive(Publisher):
+    """把 events.db 里 KEEP_DAYS 天以前的新闻按天归档到 events-history 分支（普通提交，只追加），再从库里移走。每段运行开始时做一次。"""
+
+    KEEP_DAYS = 14
+    MAX_DAYS = 20              # 一次最多归档多少天，积压多了分几段做完
+
+    def __init__(self, out_dir, db, log=print):
+        super().__init__(out_dir, lambda *a: None)
+        self.log, self.db = log, db
+        self.branch = os.environ.get("EVENTS_BRANCH", "events-history")
+        self.enabled = self.enabled and os.environ.get("SAVE_STATE") == "1"
+
+    # 还等着回填 1h / 4h 涨跌的先不归档
+    OLD = ("first_seen < ? AND NOT (level IN ('red','yellow','gray') AND price_at IS NOT NULL AND (ret_1h IS NULL OR ret_4h IS NULL))")
+
+    def _head(self):
+        try:
+            return self._call("GET", f"/repos/{self.repo}/git/ref/heads/{self.branch}")["object"]["sha"]
+        except urllib.error.HTTPError as ex:
+            if ex.code == 404:
+                return None
+            raise
+
+    def _read_day(self, path, head):
+        """这一天已经归档过的行：{key: 行}。"""
+        listing = self._call("GET", f"/repos/{self.repo}/git/trees/{head}?recursive=1")
+        if listing.get("truncated"):
+            raise RuntimeError("归档分支的文件列表不完整")
+        sha = next((x["sha"] for x in listing["tree"] if x["path"] == path), None)
+        if not sha:
+            return {}
+        raw = base64.b64decode(self._call("GET", f"/repos/{self.repo}/git/blobs/{sha}")["content"])
+        rows = [json.loads(x) for x in gzip.decompress(raw).decode("utf-8").splitlines() if x]
+        return {r["key"]: r for r in rows}
+
+    def run(self):
+        if not self.enabled:
+            return 0
+        cut = datetime.fromtimestamp(time.time() - self.KEEP_DAYS * 86400, ZoneInfo("UTC")).strftime("%Y-%m-%d")
+        days = [r[0] for r in self.db.execute(f"SELECT DISTINCT substr(first_seen,1,10) FROM items WHERE {self.OLD} ORDER BY 1 LIMIT ?", (cut, self.MAX_DAYS))]
+        if not days:
+            return 0
+        head, tree, keys = self._head(), [], []
+        for day in days:
+            cur = self.db.execute(f"SELECT * FROM items WHERE {self.OLD} AND substr(first_seen,1,10)=?", (cut, day))
+            cols = [c[0] for c in cur.description]
+            new = {r["key"]: r for r in (dict(zip(cols, x)) for x in cur.fetchall())}
+            path = f"events/{day}.jsonl.gz"
+            rows = {**(self._read_day(path, head) if head else {}), **new}
+            text = "".join(json.dumps(rows[k], ensure_ascii=False) + "\n" for k in sorted(rows))
+            tree.append({"path": path, "mode": "100644", "type": "blob", "sha": self._blob(gzip.compress(text.encode("utf-8"), 9, mtime=0))})
+            keys += list(new)
+        body = {"tree": tree}
+        if head:
+            body["base_tree"] = self._call("GET", f"/repos/{self.repo}/git/commits/{head}")["tree"]["sha"]
+        t = self._call("POST", f"/repos/{self.repo}/git/trees", body)
+        c = self._call("POST", f"/repos/{self.repo}/git/commits", {"message": f"归档新闻 {days[0]} 至 {days[-1]}", "tree": t["sha"], "parents": [head] if head else []})
+        if head:
+            self._call("PATCH", f"/repos/{self.repo}/git/refs/heads/{self.branch}", {"sha": c["sha"], "force": False})
+        else:
+            self._call("POST", f"/repos/{self.repo}/git/refs", {"ref": f"refs/heads/{self.branch}", "sha": c["sha"]})
+        with self.db:                                   # 已经推上去了才移走；key 留下，旧新闻再出现时不会当成新的
+            self.db.executemany("INSERT OR IGNORE INTO seen_keys VALUES(?)", [(k,) for k in keys])
+            self.db.executemany("DELETE FROM items WHERE key=?", [(k,) for k in keys])
+        self.db.execute("VACUUM")
+        self.log(f"旧新闻已归档到 {self.branch} 分支：{days[0]} 至 {days[-1]}，{len(keys)} 条")
+        return len(keys)
+
+    def step(self):
+        try:
+            self.run()
+        except Exception as ex:
+            self.log("旧新闻归档失败，留在库里，下一段再试:", ex)
 
 
 class Outbox:

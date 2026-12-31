@@ -47,13 +47,15 @@ class Publisher:
         out["rules_spec.json"] = open(os.path.join(ROOT, "rules_spec.json"), "rb").read()
         return out
 
+    def _blob(self, content):
+        return self._call("POST", f"/repos/{self.repo}/git/blobs", {"content": base64.b64encode(content).decode(), "encoding": "base64"})["sha"]
+
+    def make_tree(self):
+        return [{"path": name, "mode": "100644", "type": "blob", "sha": self._blob(content)} for name, content in self.files().items()]
+
     def push(self):
         repo = self.repo
-        tree = []
-        for name, content in self.files().items():
-            blob = self._call("POST", f"/repos/{repo}/git/blobs", {"content": base64.b64encode(content).decode(), "encoding": "base64"})
-            tree.append({"path": name, "mode": "100644", "type": "blob", "sha": blob["sha"]})
-        t = self._call("POST", f"/repos/{repo}/git/trees", {"tree": tree})
+        t = self._call("POST", f"/repos/{repo}/git/trees", {"tree": self.make_tree()})
         c = self._call("POST", f"/repos/{repo}/git/commits", {"message": "数据更新", "tree": t["sha"], "parents": []})
         try:
             self._call("PATCH", f"/repos/{repo}/git/refs/heads/{self.branch}", {"sha": c["sha"], "force": True})

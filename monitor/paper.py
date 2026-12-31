@@ -68,9 +68,24 @@ def p80_4h():
 
 
 
-def fetch_5m():
+WINDOW = 1500            # 平时每轮取的 5 分钟 K 线根数（约 5.2 天）
+
+
+def fetch_5m(last_bar=None):
     import market_data as MD           # 本机用币安永续；云上（MARKET_SOURCE=cloud）用币安公开行情镜像的现货
-    k = MD.klines("5m", 1500)
+    k = MD.klines("5m", WINDOW)
+    # 停了太久、平时的窗口接不上上次处理到的那根：从那根往前再留一个窗口（算指标用）开始，把中间的 K 线补齐
+    if last_bar is not None and k:
+        start = int(pd.Timestamp(last_bar).timestamp() * 1000)
+        if start < k[0][0]:
+            at, old = start - WINDOW * 300_000, []
+            while at < k[0][0]:
+                page = [x for x in MD.klines("5m", 1000, start_ms=at) if at <= x[0] < k[0][0]]
+                if not page:
+                    break
+                old += page
+                at = page[-1][0] + 300_000
+            k = old + k
     df = pd.DataFrame([[x[0], x[1], x[2], x[3], x[4], x[5], x[9]] for x in k],
                       columns=["open_time", "open", "high", "low", "close", "volume", "taker_buy_volume"])
     df["time"] = pd.to_datetime(df.open_time, unit="ms", utc=True)
@@ -116,7 +131,7 @@ class PaperTrader:
     # ---------- 逐根推进 ----------
     def step(self):
         try:
-            d = annotate(fetch_5m())
+            d = annotate(fetch_5m(self.st["last_bar"]))
         except Exception as ex:
             self.log("模拟盘取数失败:", ex); return
         last = self.st["last_bar"]
@@ -130,7 +145,8 @@ class PaperTrader:
         pos = {ts: i for i, ts in enumerate(d.index)}
         n_before = len(self.st["model_calls"])
         for t, bar in new.iterrows():
-            self.log_signals(t, bar, atr1h[pos[t]])
+            # 补很久以前的 K 线时只补模拟盘的成交，不补喊单：面板当时可能已经记过，补了会重复
+            self.log_signals(t, bar, atr1h[pos[t]], record=pos[t] >= len(d) - WINDOW)
             self.bar_a(t, bar)
             self.bar_b(t, bar)
             self.st["last_bar"] = t.isoformat()
@@ -257,14 +273,14 @@ class PaperTrader:
                 b_ = "short"
         return {"A": a, "B": b_}
 
-    def log_signals(self, t, b, atr1h):
+    def log_signals(self, t, b, atr1h, record=True):
         """信号从无到有（或换方向）时记一条模型喊单；连续几根都是同一个信号只记第一根，同方向 60 分钟内不重复。"""
         sig, prev = self.signals(b), self.st["sig_prev"]
         close_t = t + pd.Timedelta("5min")
         for rule, side in sig.items():
             # 同一规则同方向 60 分钟内只记一次，避免信号断一根又出现时重复记
             recent = any(c["id"].startswith(f"m-{rule}-{side}-") and close_t.timestamp() * 1000 - c["t"] < 3600e3 for c in self.st["model_calls"][-20:])
-            if side and side != prev.get(rule) and not recent:
+            if record and side and side != prev.get(rule) and not recent:
                 ref, sgn = float(b.close), 1 if side == "long" else -1
                 if rule == "A":
                     stop_d = p80_4h() * atr1h

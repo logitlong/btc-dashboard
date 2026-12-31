@@ -71,11 +71,14 @@ jobs:
       - name: 取回上一段的状态
         run: |
           mkdir -p monitor/out
-          if git fetch --depth 1 origin monitor-state 2>/dev/null; then
+          # 只有确认分支不存在才从头开始；分支在但取不回来就让这一段失败，免得空白状态覆盖掉存档
+          rc=0; git ls-remote --exit-code origin refs/heads/monitor-state >/dev/null || rc=$?
+          if [ "$rc" = 2 ]; then
+            echo "还没有保存过状态，从头开始"
+          else
+            for i in 1 2 3; do git fetch --depth 1 origin monitor-state && break; [ "$i" = 3 ] && exit 1; sleep 10; done
             git archive FETCH_HEAD | tar -x -C monitor/out
             ls -la monitor/out
-          else
-            echo "还没有保存过状态，从头开始"
           fi
 
       - name: 运行约 55 分钟

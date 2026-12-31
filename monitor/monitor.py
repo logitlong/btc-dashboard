@@ -110,10 +110,11 @@ class Store:
             level TEXT, relevance TEXT, lean TEXT, cluster TEXT, pushed INTEGER DEFAULT 0,
             price_at REAL, ret_1h REAL, ret_4h REAL)""")
         self.db.execute("CREATE TABLE IF NOT EXISTS flags(key TEXT PRIMARY KEY, at TEXT)")
+        self.db.execute("CREATE TABLE IF NOT EXISTS seen_keys(key TEXT PRIMARY KEY) WITHOUT ROWID")     # 已归档新闻的 key（cloudstate.EventArchive）
         self.db.commit()
 
     def seen(self, key):
-        return self.db.execute("SELECT 1 FROM items WHERE key=?", (key,)).fetchone() is not None
+        return self.db.execute("SELECT 1 FROM items WHERE key=? UNION ALL SELECT 1 FROM seen_keys WHERE key=?", (key, key)).fetchone() is not None
 
     def add(self, row):
         self.db.execute("INSERT OR IGNORE INTO items(key,first_seen,published,source,title,link,level,relevance,lean,cluster,pushed,price_at)"
@@ -707,13 +708,14 @@ def main():
     ap.add_argument("--no-push", action="store_true", help="不发邮件 / Telegram / Webhook，只写文件")
     args = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
+    from cloudstate import EventArchive, Outbox, StatePublisher, load_state, save_state, unpack_state
+    unpack_state(OUT)
     store = Store(os.path.join(OUT, "events.db"))
     notifier = Notifier(push=not args.no_push)
     market = Market(notifier)
     cal = Calendar(store, notifier)
     news = News(store, notifier, lambda: market.price)
     lab = LB.Labeler(store, OUT, log)
-    from cloudstate import Outbox, StatePublisher, load_state, save_state
     outbox = Outbox(OUT, log)
     notifier.outbox = outbox
     load_state(OUT, news, market, notifier, log)
@@ -752,6 +754,7 @@ def main():
         log("因子快照未启动:", ex)
     pub = Publisher(OUT, log)
     spub = StatePublisher(OUT, log)
+    EventArchive(OUT, store.db, log).step()
     log(f"提醒发件箱：{'私有仓库 ' + outbox.repo + ' 的 alerts.json（Muse 读取）' if outbox.enabled else '只记在本地 out/outbox.json'}")
     log(f"启动。输出目录 {OUT}，时区 {TZ}。首轮抓到的新闻只入库不推送。")
     liq = Liquidations(OUT, log)
