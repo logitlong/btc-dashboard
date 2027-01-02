@@ -1,0 +1,986 @@
+{
+ "updated": "01-02 19:56",
+ "tz": "Asia/Tokyo",
+ "price": 47166.16,
+ "market": {
+  "price": 47166.16,
+  "range5": 0.10991827308018047,
+  "base5": 0.16796197923340225,
+  "move15": 0.028354631825600052,
+  "prev24": 6.551170912282029,
+  "vol_ratio": 1.6025952103356305,
+  "oi": 34533.376600000156,
+  "funding": 0.00210205392224,
+  "ls": 2.43,
+  "ls_chg15": 0.0,
+  "ma7_slope": -0.005156690101404404,
+  "ma7_mode": "idle",
+  "cross": {
+   "美元兑日元": null,
+   "美债10年收益率": null,
+   "黄金期货": null,
+   "美元指数": null,
+   "原油期货": null,
+   "纳指期货": null
+  },
+  "stocks": {
+   "updated_ms": 1798887412617,
+   "data": {
+    "QQQ": {
+     "regular": 662.52,
+     "regular_at_ms": 1798750800000,
+     "prev_close": 669.63,
+     "ext": {
+      "price": 661.9605,
+      "at_ms": 1798765185000,
+      "session": "盘后"
+     },
+     "fullday": 662.52
+    },
+    "SPY": {
+     "regular": 723.41,
+     "regular_at_ms": 1798750800000,
+     "prev_close": 729.61,
+     "ext": {
+      "price": 722.47,
+      "at_ms": 1798765198000,
+      "session": "盘后"
+     },
+     "fullday": 723.41
+    },
+    "IWM": {
+     "regular": 259.94,
+     "regular_at_ms": 1798750800000,
+     "prev_close": 262.45,
+     "ext": {
+      "price": 259.3,
+      "at_ms": 1798765181000,
+      "session": "盘后"
+     },
+     "fullday": 259.94
+    },
+    "NVDA": {
+     "regular": 134.85,
+     "regular_at_ms": 1798750800000,
+     "prev_close": 136.67,
+     "ext": {
+      "price": 134.45,
+      "at_ms": 1798765198000,
+      "session": "盘后"
+     },
+     "fullday": 134.85
+    },
+    "MSTR": {
+     "regular": 64.1,
+     "regular_at_ms": 1798750800000,
+     "prev_close": 62.42,
+     "ext": {
+      "price": 64.13,
+      "at_ms": 1798765184000,
+      "session": "盘后"
+     },
+     "fullday": 64.1
+    },
+    "COIN": {
+     "regular": 94.46,
+     "regular_at_ms": 1798750800000,
+     "prev_close": 93.3,
+     "ext": {
+      "price": 93.8511,
+      "at_ms": 1798765171000,
+      "session": "盘后"
+     },
+     "fullday": 94.46
+    },
+    "BMNR": {
+     "regular": 12.71,
+     "regular_at_ms": 1798750802000,
+     "prev_close": 12.55,
+     "ext": {
+      "price": 12.6874,
+      "at_ms": 1798765183000,
+      "session": "盘后"
+     },
+     "fullday": 12.71
+    },
+    "CRCL": {
+     "regular": 43.89,
+     "regular_at_ms": 1798750802000,
+     "prev_close": 43.38,
+     "ext": {
+      "price": 43.8425,
+      "at_ms": 1798765090000,
+      "session": "盘后"
+     },
+     "fullday": 43.89
+    },
+    "HOOD": {
+     "regular": 69.96,
+     "regular_at_ms": 1798750801000,
+     "prev_close": 70.28,
+     "ext": {
+      "price": 69.6,
+      "at_ms": 1798765190000,
+      "session": "盘后"
+     },
+     "fullday": 69.96
+    },
+    "MARA": {
+     "regular": 4.46,
+     "regular_at_ms": 1798750800000,
+     "prev_close": 4.47,
+     "ext": {
+      "price": 4.45,
+      "at_ms": 1798765179000,
+      "session": "盘后"
+     },
+     "fullday": 4.46
+    },
+    "IREN": {
+     "regular": 12.63,
+     "regular_at_ms": 1798750801000,
+     "prev_close": 13.04,
+     "ext": {
+      "price": 12.54,
+      "at_ms": 1798765198000,
+      "session": "盘后"
+     },
+     "fullday": 12.63
+    },
+    "BITO": {
+     "regular": 12.99,
+     "regular_at_ms": 1798750800000,
+     "prev_close": 12.73,
+     "ext": {
+      "price": 12.99,
+      "at_ms": 1798764282000,
+      "session": "盘后"
+     },
+     "fullday": 12.99
+    }
+   }
+  },
+  "taker": {
+   "sell": 80079017.3834,
+   "buy": 93740486.616
+  },
+  "oi_coin": 9943.50966744663,
+  "oi_chg1h": -0.4150793635220418,
+  "px_chg1h": 0.4563864597538547,
+  "ls_1h": 2.44,
+  "ls_chg1h": 0.04999999999999982,
+  "liq_1h": [
+   {
+    "long": 64704.0,
+    "short": 1538547.0,
+    "source": "全网（Coinalyze）"
+   },
+   {
+    "long": 0.0,
+    "short": 737638.7405500001,
+    "source": "OKX"
+   }
+  ],
+  "oi_chg15": -0.033485363202556684
+ },
+ "ruler": {
+  "session": "周末",
+  "activity": "活跃",
+  "h1_median_pct": 0.65,
+  "h4_p80_pct": 2.22,
+  "h1_median_pts": 307,
+  "h4_p80_pts": 1047
+ },
+ "upcoming": [
+  {
+   "title": "美股开盘",
+   "at": "01-04 23:30",
+   "at_ms": 1799073000000,
+   "in_min": 3093
+  }
+ ],
+ "alerts": [
+  {
+   "time": "2027-01-02T10:52:00.644890+00:00",
+   "time_local": "01-02 19:52",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2027-01-02T10:52:00.644560+00:00",
+   "time_local": "01-02 19:52",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 2/6",
+   "body": "刚满足「MA7上穿后拐头准备下穿」。现在满足的是：MACD正柱见顶衰减、MA7上穿后拐头准备下穿。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 2/6"
+  },
+  {
+   "time": "2027-01-02T10:49:53.678168+00:00",
+   "time_local": "01-02 19:49",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] Cyprus issues emergency alert as war in Middle East reignites - Yahoo News Singapore",
+   "body": "间接相关 利空（弱） · 来源：Euronews.com、Yahoo News Singapore · 发布 01-02 19:49（2 家来源报道）\nCyprus issues emergency alert as war in Middle East reignites - Yahoo News Singapore\n\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTFBoRjJQMDlCYkI2a0Vsa1c1WTlzYl9aSTFCRVJMRDkzVlRidGJjTzRmV0VVOS1MdlZCT2VBYjZjSW5iRXB5NnRuOXRwal9YV3FYLUpqQWs4RHBiX25fVUlhM1FRWFlyT1d4bkMtS2I5OUR0OHZJMmRydjFKdlJXaEk?oc=5\nBTC 当时 47,150",
+   "email": false,
+   "subject": "[Google新闻·地缘] Cyprus issues emergency alert as war in Middle East reignites - Yahoo News Singapore"
+  },
+  {
+   "time": "2027-01-02T10:46:24.487982+00:00",
+   "time_local": "01-02 19:46",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] Renewed attacks on Iran put fresh upward pressure on oil prices - The Edge Malaysia",
+   "body": "间接相关 中性 · 来源：The Edge Malaysia、WTAQ · 发布 01-02 19:46（2 家来源报道）\nRenewed attacks on Iran put fresh upward pressure on oil prices - The Edge Malaysia\n\nhttps://news.google.com/rss/articles/CBMiUEFVX3lxTFBtQTAyLTh5a0FMMl9aWTNrdTZrVk5nYVVjT1Z2WFBCVU9UNWlKblVadms4VEM4d0tCWEtiMmQ4QkJINVpOeHV5WXVWMXdscm5t?oc=5\nBTC 当时 47,164",
+   "email": false,
+   "subject": "[Google新闻·地缘] Renewed attacks on Iran put fresh upward pressure on oil prices - The Edge Malaysia"
+  },
+  {
+   "time": "2027-01-02T10:45:20.395222+00:00",
+   "time_local": "01-02 19:45",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 12.4 倍",
+   "body": "这一分钟涨跌 -0.03%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 12.4 倍"
+  },
+  {
+   "time": "2027-01-02T10:41:22.189369+00:00",
+   "time_local": "01-02 19:41",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Renewed attacks on Iran push oil prices higher - Crypto Briefing",
+   "body": "直接相关 中性 · 来源：Crypto Briefing · 发布 01-02 19:41\nRenewed attacks on Iran push oil prices higher - Crypto Briefing\n\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTE1NVXV2amxQQkYzc0c1enMwTjZaaFVua1NvMl9TU3FYZnhLblpjelRKajk4YjJKM1hYcVVxMWlYREhnazZURUhuQ1lGdTVidVFqOFE2S2FpemdvNTVxMm1jLUV6Y25aRTB3ZjFfdENxNThNSl9kck9VdXRxUDFFLVE?oc=5\nBTC 当时 47,153",
+   "email": false,
+   "subject": "[Google新闻·比特币] Renewed attacks on Iran push oil prices higher - Crypto Briefing"
+  },
+  {
+   "time": "2027-01-02T10:40:30.265079+00:00",
+   "time_local": "01-02 19:40",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2027-01-02T10:37:01.754551+00:00",
+   "time_local": "01-02 19:37",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「MACD正柱比上一根短」。现在满足的是：近6根收盘都在MA7上、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2027-01-02T10:37:01.754256+00:00",
+   "time_local": "01-02 19:37",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「近6根收盘都在MA7上」。现在满足的是：近6根收盘都在MA7上、MACD正柱比上一根短。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2027-01-02T10:37:01.753959+00:00",
+   "time_local": "01-02 19:37",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 1/6",
+   "body": "刚满足「MACD正柱见顶衰减」。现在满足的是：MACD正柱见顶衰减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 1/6"
+  },
+  {
+   "time": "2027-01-02T10:33:03.513499+00:00",
+   "time_local": "01-02 19:33",
+   "level": "gray",
+   "kind": "共振",
+   "title": "共振档位失效",
+   "body": "共振档位失效：共振配对观察 已经不成立。之后重新满足会再报。现价 47,229。日线MA99偏空（斜率 -2503.0，-3.63%）；4小时MA99偏多（斜率 +230.5，+0.48%）。 冲突，以日线为准。1 小时下跌，30 分过渡震荡（都看价格和 MA25）。5 分 RSI 79.2 / J 94.9；15 分 RSI 73.0 / J 92.2；30 分 RSI 63.4 / J 102.1；1 小时 RSI 50.7 / J 71.5；4 小时 RSI 27.8 / J 15.8。只是提醒，不会下单。",
+   "email": false,
+   "subject": "共振档位失效"
+  },
+  {
+   "time": "2027-01-02T10:30:51.971969+00:00",
+   "time_local": "01-02 19:30",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 6.0 倍",
+   "body": "这一分钟涨跌 -0.02%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 6.0 倍"
+  },
+  {
+   "time": "2027-01-02T10:25:33.318498+00:00",
+   "time_local": "01-02 19:25",
+   "level": "yellow",
+   "kind": "共振",
+   "title": "共振配对观察 · 日线MA99偏空 · 4小时MA99偏多",
+   "body": "同指标配对 · 观察：5 分钟和 15 分钟 RSI 同时超买。只是配对，不是提示做空。现价 47,207。日线MA99偏空（斜率 -2503.1，-3.63%）；4小时MA99偏多（斜率 +230.5，+0.48%）。 冲突，以日线为准。1 小时下跌，30 分过渡震荡（都看价格和 MA25）。5 分 RSI 82.2 / J 88.6；15 分 RSI 73.8 / J 87.9；30 分 RSI 63.7 / J 93.2；1 小时 RSI 50.0 / J 69.8；4 小时 RSI 27.8 / J 15.7。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 共振配对观察 · 日线MA99偏空 · 4小时MA99偏多"
+  },
+  {
+   "time": "2027-01-02T10:25:33.318136+00:00",
+   "time_local": "01-02 19:25",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 2/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：RSI6>70、近3根量连续递减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 2/6"
+  },
+  {
+   "time": "2027-01-02T10:25:26.019621+00:00",
+   "time_local": "01-02 19:25",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran - Investing",
+   "body": "直接相关 利多（弱） · 来源：Investing.com、Investing.com Canada、Investing.com Nigeria · 发布 01-02 19:25（3 家来源报道）\nOil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran - Investing.com Nigeria\n\nhttps://news.google.com/rss/articles/CBMiywFBVV95cUxQWkpVTjJWZnNhMGNlSXFBY3ZvOTRyMjR3NXBjeXpJNnhXNEhSODJqUGVfcWZ5UFJ1ZE11RGlYcHV2UzVVQXRUekV6ZU9wQ2liQmpZX2xMcWVIbkdfU0UtQjdWVWZOTzBUVVA0Y3R5NFRwckltSDgxN3FtdExTUkRmNmlJZmg1aUtIMkRpR0tqbUZBb1d4ZWp0QzRfeF84UWZVRF9aQUNpMGtDSUR3QWVJUlZDeV9JR2lrTU5NMWxZZnIzbGNYRkhnREdpQQ?oc=5\nBTC 当时 47,201",
+   "email": false,
+   "subject": "[Google新闻·比特币] Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran - Investing"
+  },
+  {
+   "time": "2027-01-02T10:25:25.763458+00:00",
+   "time_local": "01-02 19:25",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Odaily快讯] pension-usdt.eth增持约900万美元BTC空单，此前平空获利约13万美元",
+   "body": "直接相关 利多 · 来源：Odaily快讯 · 发布 01-02 19:25\npension-usdt.eth增持约900万美元BTC空单，此前平空获利约13万美元\n\nhttps://www.odaily.news/zh-CN/newsflash/553237\nBTC 当时 47,201",
+   "email": false,
+   "subject": "[Odaily快讯] pension-usdt.eth增持约900万美元BTC空单，此前平空获利约13万美元"
+  },
+  {
+   "time": "2027-01-02T10:19:26.876918+00:00",
+   "time_local": "01-02 19:19",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin ",
+   "body": "间接相关 中性 · 来源：Asia Insurance Post、ClashReport · 发布 01-02 19:19（2 家来源报道）\nExperts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin - Asia Insurance Post\n\nhttps://news.google.com/rss/articles/CBMiV0FVX3lxTE1VUl9EMTFSN3NwRTRjMzN5VzktckVYTk55UlNUVERvOTFIWUNlOE04WnFNdWZFMEc5S21xd2dmRE1VZHR1dlFEekdyZ1JNelJHTDBiaXRsOA?oc=5\nBTC 当时 47,220",
+   "email": false,
+   "subject": "[Google新闻·地缘] Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin "
+  },
+  {
+   "time": "2027-01-02T10:19:23.196967+00:00",
+   "time_local": "01-02 19:19",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 7.7 倍",
+   "body": "这一分钟涨跌 -0.11%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 7.7 倍"
+  },
+  {
+   "time": "2027-01-02T10:18:22.883475+00:00",
+   "time_local": "01-02 19:18",
+   "level": "yellow",
+   "kind": "盘面异动",
+   "title": "1 分钟成交量是前 2 小时中位数的 9.8 倍",
+   "body": "这一分钟涨跌 +0.36%。量达到 6 倍就报，不要求同时大涨大跌。只是提醒，不会下单。",
+   "email": true,
+   "subject": "[BTC信号] 1 分钟成交量是前 2 小时中位数的 9.8 倍"
+  },
+  {
+   "time": "2027-01-02T10:17:34.985621+00:00",
+   "time_local": "01-02 19:17",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「RSI6>70」。现在满足的是：RSI6>70。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2027-01-02T10:17:34.985276+00:00",
+   "time_local": "01-02 19:17",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 1/6",
+   "body": "刚满足「RSI6触及70」。现在满足的是：RSI6触及70。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 1/6"
+  },
+  {
+   "time": "2027-01-02T10:14:01.945370+00:00",
+   "time_local": "01-02 19:14",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 自定义 1/6",
+   "body": "刚满足「近3根量连续递减」。现在满足的是：近3根量连续递减。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 自定义 1/6"
+  },
+  {
+   "time": "2027-01-02T10:14:01.945051+00:00",
+   "time_local": "01-02 19:14",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做多六维 2/6",
+   "body": "刚满足「MACD负柱向零收敛」。现在满足的是：MACD负柱向零收敛、MA7下穿后拐头准备上穿。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做多六维 2/6"
+  },
+  {
+   "time": "2027-01-02T10:11:54.341365+00:00",
+   "time_local": "01-02 19:11",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Odaily快讯] 萨尔瓦多总持仓7883枚比特币，价值3.72亿美元，30天增持31枚",
+   "body": "直接相关 利多 · 来源：Odaily快讯 · 发布 01-02 19:11\n萨尔瓦多总持仓7883枚比特币，价值3.72亿美元，30天增持31枚\n\nhttps://www.odaily.news/zh-CN/newsflash/553234\nBTC 当时 46,953",
+   "email": false,
+   "subject": "[Odaily快讯] 萨尔瓦多总持仓7883枚比特币，价值3.72亿美元，30天增持31枚"
+  },
+  {
+   "time": "2027-01-02T10:10:53.930858+00:00",
+   "time_local": "01-02 19:10",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Crypto.com: ScyllaDB breach may expose user data - Cryptonews",
+   "body": "直接相关 中性 · 来源：Cryptonews · 发布 01-02 19:10\nCrypto.com: ScyllaDB breach may expose user data - Cryptonews\n\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTFAzX2pCb3hodl9DdXNILS1HTlZTMTlvTmVXbGJ2SHpHU1JKdzhZNmZOZURPckpJYWI1M3F3TFdsN1R2NlQzNGZtNnRwNXQ3UE01RjAwdnhfa2J4SFN1dS1tOTJNb3NTbzJwMWtQdXpacjN4QWpKT3dBRUN3ZmNXS1k?oc=5\nBTC 当时 46,953",
+   "email": false,
+   "subject": "[Google新闻·比特币] Crypto.com: ScyllaDB breach may expose user data - Cryptonews"
+  },
+  {
+   "time": "2027-01-02T10:08:54.448102+00:00",
+   "time_local": "01-02 19:08",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·地缘] US raises tariff on Canadian cars, intensifying trade war - Sowetan",
+   "body": "间接相关 利空（弱） · 来源：Business Day、Sowetan · 发布 01-02 19:08（2 家来源报道）\nUS raises tariff on Canadian cars, intensifying trade war - Sowetan\n\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2I5QWxmSHVlWDc2cGI1Nlp2T054WlNDZXF1NU5XLVRjUnJ6OVhGTEhkYVBBTmMwSnI2UWdwVUplSGR5c0xWWC1qZVh2ZFpHM3g2Y190bGNDMlpSNVo4QVRjbnZzUjZKNFJpRUxUZE8zb3VtUjFObHBVbUVqcV91UHo2QmpCd0JONDRFX2llM3dvZjZCLWZlZjA4Tk9MQ0ZubFNkT1ctM1Q?oc=5\nBTC 当时 46,958",
+   "email": false,
+   "subject": "[Google新闻·地缘] US raises tariff on Canadian cars, intensifying trade war - Sowetan"
+  },
+  {
+   "time": "2027-01-02T10:07:53.680200+00:00",
+   "time_local": "01-02 19:07",
+   "level": "yellow",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Why Binance Restricted Cross-Chain Crypto Transfers After Relay Security Breach - Techecon",
+   "body": "直接相关 中性 · 来源：Techeconomy · 发布 01-02 19:07\nWhy Binance Restricted Cross-Chain Crypto Transfers After Relay Security Breach - Techeconomy\n\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTE0yazRGOGFjanNvbUI1QnV5OFhxVTZjeHZpVTJodTJwQUNqOXZ0ZEFFWmwzTWZwOWtWZ0dqSVIyX2F6MGQtQWdmZ0RtVTdvMVdrRkZnZHByWkpRNkh0ZFQ1QVhrSU1mQ3Q2QVhhMmd0YjJHMFBFX3c3aUY0c2lJVGs?oc=5\nBTC 当时 46,964",
+   "email": false,
+   "subject": "[Google新闻·比特币] Why Binance Restricted Cross-Chain Crypto Transfers After Relay Security Breach - Techecon"
+  },
+  {
+   "time": "2027-01-02T10:07:53.678567+00:00",
+   "time_local": "01-02 19:07",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[Google新闻·比特币] Bitcoin plunges to $46,000 level following Iran airstrikes - 재경일보",
+   "body": "直接相关 利空 · 来源：재경일보 · 发布 01-02 19:07\nBitcoin plunges to $46,000 level following Iran airstrikes - 재경일보\n\nhttps://news.google.com/rss/articles/CBMiYkFVX3lxTE8wSmNxNndFVWpreW9HQ0ppR0lmWWlITzZCekIxbl9rWEZWUmtCT25UOFBkd09xMC1jVzZIeGlIODNWQkRZbWlRWC1qSXI4QWc3M1lHdVplNi04bGZjSEF0NmtR?oc=5\nBTC 当时 46,964",
+   "email": false,
+   "subject": "[Google新闻·比特币] Bitcoin plunges to $46,000 level following Iran airstrikes - 재경일보"
+  },
+  {
+   "time": "2027-01-02T10:02:39.747341+00:00",
+   "time_local": "01-02 19:02",
+   "level": "gray",
+   "kind": "背景",
+   "title": "背景参考 · 做空六维 1/6",
+   "body": "刚满足「MA7上穿后拐头准备下穿」。现在满足的是：MA7上穿后拐头准备下穿。这一项只记背景。",
+   "email": false,
+   "subject": "背景参考 · 做空六维 1/6"
+  },
+  {
+   "time": "2027-01-02T10:02:18.340926+00:00",
+   "time_local": "01-02 19:02",
+   "level": "red",
+   "kind": "新闻",
+   "title": "[Google新闻·中文] 受伊朗空袭消息影响 比特币急跌至4.6万美元线 - 재경일보",
+   "body": "直接相关 中性 · 来源：재경일보 · 发布 01-02 19:02\n受伊朗空袭消息影响 比特币急跌至4.6万美元线 - 재경일보\n\nhttps://news.google.com/rss/articles/CBMiYkFVX3lxTFAyd18yNVB1WEV4em5CcGhFaEZqdHNNUXdFZU9TQllienhXWnRScVlfX1dlYWhXRnlVUW8xdnZibTdxb1JCd1VXcS04U2dnZWxwZ2VyOG1URXVlck1HT3hqekhR?oc=5\nBTC 当时 46,974",
+   "email": false,
+   "subject": "[Google新闻·中文] 受伊朗空袭消息影响 比特币急跌至4.6万美元线 - 재경일보"
+  }
+ ],
+ "news": [
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "Free Admission Gets You Donkey War Stories, Gold Panning And Rescue Tales At This Quirky Southern Nevada Museum - Fast Food Club",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVdYMGZtQUI0YllEVFhQUXJZbWZ6VFhnR29tNEJUZWs1VXVxeVAtVy00RGxqeUhrZlRaR3o1ZVptSm0xQmlRdDhpZ3huSmtPaHNnWWQyVlU1QVFxMnhUTUJQRXBMZHFtYklNSHM5VHlheUJhLUl0c0hpR1plLUp3TWpNTHRVZDJPM3lILS1WQWhucEIwZE9DTXZoQlRILWE3NnZEM2NnelBmSXc1YVRmblJWNkkzdUl5MzA3N0JJNVQwajNyWUxHX2dacFBzQ2R0aTJhcA?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "Voters Ignored Trump’s War On Mail Ballots - Political Wire",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV2lTZ1RoaXFoTTEtWTNOcnFtUHFKZzBVaEtRNVg4eEVUU2pzUVhsa2xzRjRSMGV5U0pPOTVUQlM0MC1MdDN5YV83N0RIQ1k1cVd0VUEwVXhZNmQ5LTlGcUVHQXM3c01Wdk1RR3pQN1BzYW9uMGphZlJOR1o2ZE55MHRERExRUQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "Belgium Expresses Concern Over Resumption of Iran War - Daily Beirut",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQUhjbUQ1TGtxVWh5LTFLanJSLXh6RVloLVRmZG84TXE5SDZMOFZ1S0FYOTB0TUdoUHZYOTNFMVQ4Snp1MTVoNU9XQlpWbzFoMjQtLTRvanZpN2NSc0VQaHpYa1R1UVhGSl9Nc2pVdmJTUTlvaUhjQkxFQ3JfN25ObjV6SHBFcTRSV0pSSnVtc3I?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "Trump Iran War: Military Decisiveness in Tehran - Daily Beirut",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ3RuY2RwajJOdi1lMDkyNUc5Y2ZGNFNfSEpkNlFZVVRUYTZYZVlZeTJ3TEthd0gwREpsNWZ3UGVhVmlWY19hTi1uVUFLZmJtd25qUGdGcXVzR2tsNFdYWjh5VG9rMUxpVFhxVm1sRlhLYUEzYjlMQ1gxSHNZQUYxdTM1RlNldjB6cy1uRkZhOTUxZVpGVGQxemNsdXNFcTZoaFNYd3FUaw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "Two injured in Jerusalem as Iranian missile debris falls after fresh attacks - News of Bahrain",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZHRkV0RCU3lQN3FoUTVxOUJuSXRTaDlTWnVvV19sR3RGRGwwSzRkektrV1RnR0NlQ3ZqWmhzLUZFdlo5YnBqcHpaT0I3cDd2YlhQdjBuQXFTYjdYNjJLMGxWMHExZ3NYZHN3ekdKSzd2Q0g3amRjZ1AySlNNdzJNUkxUNGVoRUplZDRyempMbkZKWGdVcEd4TnBYOVd5YjZMd3VxZDNybTE1c2tiV0plM1VzUU5iUFd6?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "Iran US War - The Batesville Daily Guard",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjBfV3d5RHBLYm11VG9hMmI0b0ZMNlNlbHhfbHBoRVdGNGsyV1hwdnhtNDNqMFdxT1NnU3NobTZlNjNPTXFWOWxxanI4RXZhdmNxQmZETXNIbGJwb2ZPY2oxLUhLTHJLNkQxT0RRVXFKZ3ZNQXFPd2FWV2RaR1I4NHdUQVgxaVgwd2xiZkxzdFNZYjlaMkJZM1lheTYxbzQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "Meet Coco Melon, a tug-of-war champ and font of affection - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWG9vLVE1NjNybGpWaFBUTFVXZU1OT1labUdEdUJiYnJCTDR1RFQ4NC03X3N4amM5ZThSbGMwZjIyWlRxcUVPalliQmxWZnJmWHdxWEVmR3hVcUhiZnk4SXFrWFZHVWREaUw2SlNqMmtNcEkzd3BwZzlXQVpFQXBiSHNTcVczRFNaeC04R3BkaDhhd3huX3Vr?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "Middle East nations deal with missile threats after US and Israel attack Iran - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa3VHSFpXakRUaDAyVDg5eVVLNVZSTENGVDJndEJKYXFEMF8wV1dXVXljSjg1ekF2M21rSzItRkRnUjJnb1ZTZnRzVTVfbnFMWGhKaXdhYWw4dWZKd3E4cUE4MXVxN2pzQUJJaDZidDNLNmdUVWVtdTBQeEZLUGlEV2J5MTdqQms3empvd1RSUFlHeGNsaktEcEZCLXJXZzY4OGotQWU2RVJPaUt1cU4wZzY0U191bzluU3F3NVRQdXk?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "Regional airlines adjust flight schedules as Iran war disrupts air travel - Free Press Kashmir",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHI2NXZwaWdjTE44dVM3MGJGYW5EN0owRDBuT0dvY0ljb2tSTkZScWNfWVRfaXZzN1R6MWRmUzMtRVNjaU9PUGMybC02RXJ0WXRqUzNCQ0hsdmQyRGExLTltZFloZS12ejIxdlNXODF2QlBuV2Y5UjdfTy1SLWdhV0ktbGJmS2tONzlXTFdrS244N1hLTFpTM2JnRXF0Mkpadm9fcE12MFlqdXdjOEtHQjJBOWVuQdIBuwFBVV95cUxOMUtqbXJvMnJ3R3FKOTNrVC0zT0lfTE1JWWxqWGRac0hWR2NEMGs0QUhCT0Z6b2Y5Z3JFYmNJbWdENXJ4Yi12YkxSUGR0V0NYYW1ua0NfbjdVaXNmVDI5dHZWMmh4dlYyUFM4Z09hY2Z3Mko3UG1zd2dEQzVadWNxQTJxNVRXUXhtRlQ0a2cwTTZEM1pIN1IwVk94eFhfLXNGT1UzLXJqTUZZLVJuT3BCOE0zRTliOHlwSUUw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "US and Israel target Iran's leadership in overnight strikes relaunching unpopular war - reflector.com",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSkpMd05xRXBtdHBRRHlaajZlSmV4MXY2ZU1GVWhXZjRuWGVjTWVBZElPVFQ1bGJJY0E1Q2sxdFRTd2kydFNkRWYzTGx3Z24yTDRtSzJQRkN5RlEyWWdRNDVRUTNuM2M1UEVNOFh3QVVlbjJVbVliTDRXUlZlV0lZSmZHRk1JTWlQLXJHRXZtTjhuVFczbkx1U181RS1zZVdLZERucHFoTzZrZWI2NTl2MUdVd3IwXzNJRDNaWWZQRll6ek1SSnRVdU5zNnZKRWEzdFRadjAtWC1KNy1jSGNKd3l5ZzY5Z0IwU0pWWDdvWVAzY01mU2NlbFREel9GWjZCY3gzMg?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "UAE Condemns Iranian Ballistic Missile Attacks On Its Soil - Kurdistan24",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNblRZNk9wYzc4azlNRldLV3FLR1JHX1FkNnlkRjVxT2VmOERicVNkamZ4Ni1hVWkxTUttTEJaSkVyOXVoQ3J1a09lU3hyTVhtQXRvenV4Zi0tbmljTEJJbTVQMGxvbmdrZ25sZlZHeVNyTGZkelVwNHktbG1MTExjbGpMTDJvNllmZUZ0a1FVQWJILWZUSGU4bEZ6RVFudWw5M25JSQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·地缘",
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - 93.3 The Drive",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnBja2pBdXJxQS1ZS1g0akhXVTFsUGdIQUw5YTBRUzA5Q1dvaVF0dUhSLVQtVno3QVdXYjhzWVZHZm54Wlc3ZXctUkhXb3poX0podml5NkZhNUYtU3ZMUThGRjZMd1VIbEhlMXBLdkswQUpHMjhoNXI3X1ZuV2c1UVlCYmc4UEdNNmdsYmVWLUczNnMxT2hkUDB2aGpJLUJxMFVzTkdR?oc=5",
+   "level": "yellow",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·宏观",
+   "title": "Tech Giants' Dollar Bond Issuance Surges to $231 Billion This Year; Deutsche Bank Expects US Treasury to Boost Medium- and Short-Term Debt Sales Starting August Next Year - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WcVlLaEsyUTNuVExuZ0pKVHI3NTAxWWJMaktiYzdHV1cxb3BXdC1UU1BoWW03WEdpWkZMa0dzVzlRNHNQVE5SamE2VlB5RmFLaXZ0RlJESENnZW9EZ3FtYzdxNDFGTzN5a2ZZSGM4VXNRdWQtWXc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:53",
+   "source": "Google新闻·宏观",
+   "title": "Tom Lee Bets the Fed Will Soften in 2027 Despite Hawkish Minutes - What Retirees Should Know - FinanceBuzz",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KYy10MmtWZy1yaEs4Q2M2T3M5ODluM2Jmc0lpdlVlS3VpeDlMeDY3QUdOVGV6ZW1zQUg5d0h2X3JRekxXUkhqR3dsRThaZm1QTU5xeU5IdFBtRnpPWmt5SkgyTUo?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:50",
+   "source": "Google新闻·比特币",
+   "title": "Crypto Predictions Falter in 2026 Amid Market Challenges - NewzTodays",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR25VSmJsUkRXMlVSYm9aOXByLW1pcDdXeFFQTDJJRWJjRkRTZ3diY0Z0MUtKZW5jbHJQTlJOZ3Zodm91UEdTZGE5TDI5U0phQmpob0JpUzNjd3RmSnJGZVJabHZ1c0stZDE4U2pNc1lfVVN2OUJpR2dtRXFHVGdHT3NkMnNDdDA?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:50",
+   "source": "Google新闻·比特币",
+   "title": "Bitcoin Ends 2026 About 35% Below Q2 Mining Cost Estimate - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbjBoMmtRMFdjR3VHNjNEaE5GR0tJVzNKLU5SU19mLWtpYmtiWEJNdTI3SVgxMFlHSVA5SEt2V3BDXzJOcDBzNkN5WFRWR2FfY1ItRUlyeWtIX3R4cmZpdUxXSTl1b2V6NS1ndGQtNy1xS3JvQ3ZOS2dyZG5iZjRYUEFIaEhwRm5SNThYY1pLTFg4bkFGeWc?oc=5",
+   "level": "gray",
+   "relevance": "直接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "US-Iran War: US Suspends Military Support For Ships Passing Via Strait Of Hormuz After Fresh Strikes - The Daily Jagran",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQzg2VFZJR2VmcnlvTjduZ1JISXdNck1vVjExM0dTTGtYMWtjZHpqMGptSmpFb0p4MExETjVQU21pNWN6UHpGREtIZUNReEdVaXZ4bDNaRHRYLURHWnl4OW50ZHRaMnREQnl0b2hKN0I5bzFSRXNMX1Y5YlE4U016NVdaQmZfTzlzY2I3Y2wwZ0xZeEVySkJEUEFlb2lpOVVMQXVWX1lHeDlNblhHVHA2ZmZVYnltREp6UnRvSFZISi1ka1ptTUFOdHllSjNGZDlpYnRMTmtQenZybWpxbTBLVGJYQdIB6gFBVV95cUxQRkE4a0lZZ0Z4Sy15aWhSLVBNNDdINHliRHdmWnVNSkdxNlVjb0tEMDFBblNvMjRaUnNOMFhKZ1N5bU4weEhJZHlhdllJYzlwYmc5M0RrTjNpdWltWlhTNDRnLWFiVmN2Ui02ZG1RUU1aNDEzZWgzQzJMVGNNRXFBTl9uY3NkTDNQRjJ0LUx2VlBLTkxqOTV6YXcxcGJuX3JlY0kyOVBsNnZDeVFub3hERFpnTENtUEZlS0plMmdueVNpMkhjbTF0UHh2TFUzZ1A2clZ1c0JwU3VvZmxMeHpIN1BxSlA1eER4Z2c?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "Castro regime's 'secret evacuation route' through sprawling tunnels under Havana in the event of all-out war with US - Daily Mail",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQmRSMzJZTHg1WjhhZWhHX3h3UHBOLXI2YkJLSjN1a0czcXJQM0JvT1ppUmRieW11cGN2YS12SWIwTkRKMjc3MTA5VV9LZUg2MWlCcUhrVUJvcS1jRlZ6SGV0ZkxzWjhlaDRTUDYzUFRiOVppMUpxX3hxQVp3cWJYMTF0a2JSUXBTUnlwSGRWRnJ2M1o2YTJTZHU1Q1RxMEZrY1N4WXR4RjNsaGVJRWFFb1l3U0RPNjQ5OGExT29wazQ1QTk5QmhoQw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "'Love & War' first song out: Alia Bhatt appears as a cabaret dancer, dances with her foot on Vicky Kaushal'... - Bhaskar English",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQREphZ1FpRktJMFZXN2Q0Q2hyUUR5WnNyVlNzVnpnM25rQjg1RldGaTgyNk9kMmJ0MExzSC15WVZROUhnVFpESnJMQm1EdjJDZS1fdE14RVFUbjY1Q0NaX2ZCT1lhT1ZrcmxRR19YaERsb1dzbGszQ2lMRlZKdGYxMkp3a0stTEk1cU00X1p1Uk1VdFFFOEh2THNZUWxvUjhQZUlvUVQwZGdPdU94N0tqcGpFd3NLM3IxVHVnaTBOa9IBxAFBVV95cUxNN3VtNHFodi1mbnpMb0JDYTNKQXc2TVR6VHVhQmJYWC1aUkZ4cjFjck9NOGcwSGttd2p3TUlFTml4dUZBVGJJOTRaNmJyVElpZ0RsX2NRTFhkZjZjUlRKQTZPX1EzMGw1eUdRZnBHX25wWVo5U2h2VFRrd2oyVTBzVkRCajNsVFh1eF9IQmNwSUV1Y2JJclg3SGhYSUktellQUlgtcTlDYzBPbWwwaXNjN1htN1FZMnJ3c3d1QjRIZTNYc1E3?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "EU chief calls for ‘maximum restraint’, urges return to diplomacy as war resumes in Gulf region - MaltaToday",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWDdUYVhvTW01cGcyYmo2a3FCbEZHZ0RuTENlejJZMlZWRWJiRzdpSG1BOEt2VEVuUDlEQkJfTXJOMGVJbGs0ajBGWlhMcGRZQXR6b2huTnV3UlZ3MjBrcjQxSUtIMnFOdDBILUliWVlQWDd4TDRDM01RREdDUkpnYXNyaElDQndNSDUzNUFfUUNoZGYycXY0V2NKNDhTQklMZU5zTTFEeDBqUWZoUlV5c2JEb21JaHNjSllNeU9lRlc5RTZJR3dseHV6Q1JQVFdDYm1Ccks2N08?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "A New Phase in the War on Iran – The Supreme Leader in the Crosshairs - blue News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVM2NVBrZ25pRUV2Yl9DcmJFYUh5MFdzbElCYlM2LVMwUXF4aHhrdXVkUU9xWWltSTYxY3BoanBrU1p1bDExa3NyMTJ3M293ZHFvMENFdmprUkRpOWFBMEcxcDNYRHZZMkJ6OXQtZmRRelpYd2R1b1FqQ20tTUh6OHk3NkFMb3RvamdJRm8xUFF4Z0p2SzlfdTF5dUlVWXEwYk1PLXBqVWFudU9lVVE?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "US Navy carries out missile strikes on Iran - Apa.az",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTm9xWm1udjhYVDZvczZYVG96d3VsVkVMN2xYTG1zRXlMb1dJN3pPQW42TEFJYVRpWlQ4NHVLbjZyVTBJdUNFYkpBRkNKOVQ1bXctbWFCdG8wOEpsbUlFTTFQRjh0akdmOF9ZbmQ3OGxjTVdwRmkyVWdEUVhXSHZzWWV3?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one - Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kQjRza2JhWXVFdGZHX2E5Y3JjNFZmVEhqZmE0VnBILThOOUtQWGdfUWNhTlFhcHR4ZWJjaXFKdEkxajNvQ2QxY29xUlRJS0VvNmNoODY4T1Z0SHBTTTBLSmZFTGY2Z9IBXEFVX3lxTE1seXkyRlhybi1EQ3Q2alFqYnc5NnJCLWZ6YVBtT1l1S3VhS3NGSk1jOVZoY2dvMzBvLXRLeDlXWGdPUUdlZkZSaDlBSEkzTi10elREck1FTVI3Nkhf?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "Trump’s Iran War Resumption Sparks Early Clash with Democrats... - Jordan News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVF6U2h0MC1XSHdrNWFUYjI3bU4yd0VRYUpfRkNWYlhpMjlPWVFvZjVTdDZzd2hVLVlVUGFiRzk1WDZIV2lzWnFETVA4QURoMWc3elg4MXRaOEpBdS0yUmtJYUJiSkMzR0J5QWpiUzVXclJpckpSYjJWVzl6Nk1MRXhkazhzdHdhWGN6WllVa29QTGtUZEw2cTlFRHd4bm9lcjdfSGxwMlV3SGtTNUE?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "Cyprus issues emergency alert as war in Middle East reignites - Yahoo News Singapore",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoRjJQMDlCYkI2a0Vsa1c1WTlzYl9aSTFCRVJMRDkzVlRidGJjTzRmV0VVOS1MdlZCT2VBYjZjSW5iRXB5NnRuOXRwal9YV3FYLUpqQWs4RHBiX25fVUlhM1FRWFlyT1d4bkMtS2I5OUR0OHZJMmRydjFKdlJXaEk?oc=5",
+   "level": "yellow",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "U.S., Israel strike Iran in major escalation of 10-month-old war - Honolulu Star-Advertiser",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSGh1elY2dFZMMW9EN2U0dXg3X0JZS2t5Z2cybEZvREdpemJDNVJ2UTFMR1VjUmxiWnZ2Y0Y1dWcxT2EwVldHakVQcUUwY1lnS3J4SFZrYkh6UHl6eTE0WEpTRFJHOXhqRG1YQmhydW43VzFFcS1pTTJ5WEZQWC1wdWVUTkVZWW5TclhKVUFUT1FScnNMQlpCd1ZWRmpCYzM0X1BJVk8tS1QtYklOdy0xY3JZQ0kySk9VMnR3?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "WATCH: IDF releases footage of strike on ballistic missile-launching cell in western Iran - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX3A0aEh0dzdNM2RYYmZNaTVHZlZWMUZUeVVUQ3FrV2dpUlpyalJKdW5zR0g2azdYMk9CeTBkT3BVRmRRMUpjdzRpUTItNzhqZUFCSkJwcEFMektIMEVvTTB1dnpWMDF2dUkxZ19XaGNyQzd0ZFA0d2F0SUpVY0sydVJnUFRoUWd1dWMtdFpKWnpUd2J2Yk1vOEhhbnpZcmZTMk9uamRRcHFFdGNYYmJJOTdvb08yMXhJejFvSjNVZnJXMjhvV3paZWlDekFWVnM?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "Iran warns of expanding war as Gulf nations face missile and drone attacks - Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NQVJtT2JoVE80elZkT2wzMVRRalBMWnl3a3BwUHNJbXlPSEJXckU3TFNOcXAxSGxPelo1NENkMG1XOVFIU2lhTnBWZkdmd0VOMVBEbWNuWQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:49",
+   "source": "Google新闻·地缘",
+   "title": "US-Israeli war against Iran Mk III: what each ally wants - Al Majalla",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGtoeDVzU1k3cjRreHpnUW1uRzd1MGtnZzNOZ05vQnVGUkpCRWJTMl9sWDdHTUNBd0tnYlNRX2hQTlY1aFphMG5qbjhZVV9jN19HOUVjMGZ6NHlfcjYyaE8xV0lmZXdWaF9JQkFxX0JJS1pJZGs0bXVaalVaQVBvR3J6bkRFNzhCS1FRaHdpbFN3Vm9pd0QtY05PWlZCYmJX?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "Middle East war delays several flights to the Maldives - Edition.mv",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ITV9NVEx0aXpBaFpEeTlfal9aYjUzOC1jZkQ0N1NlamxyNjkySkxMYXQzSUlsNG45ZGNSaXViVlp0cXpWLU0tZEVNQ040VkJ5WWdxbDJ3X0tJU1pnSWc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "US, Israel strike Iran in major escalation of 10-month-old war - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX1hPbWtTWVJQRDU0c2I3QkVXcVQ4Y25ZdGNKTjUwWm0yQWF3YzVUN083U2ZqMjJsT0dsN1hrRUl0TXRmT2ZJZFp0RmVEOVpmeUlNLW4tZWxCazkzZGRhT1B0S2N5MDZHT2tmV2dJRDFpaUFKcUVjUHF2amdlam43Y2VfUFA1WDI4RWNGMUxWR19rZXpRNXVmN29uRWtYRFdjbWVr0gFWQVVfeXFMTm5zS1BoMlNVRjZCOHhjQ3VoUjNfSG1HeWlVQlppdlhMcXd6NXhIVGlrX1g0TllhcHRFdlVwX0N1YmxhRXNSa0pYSmJEX1ptRGVQd0swZFE?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "Travel chaos after Trump launches strikes on Iran - ‘missile, aerial and drone attack' - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemR1UXlTWjdZTUlpRG8yekdRT3JJUnRmSkpQck5rU2lfb1pLODhRcWwwaVBxMHU5NWttSXJPeHlMUzZteDlhYmN5clRHTTh2UlVxS01uRnJYQjA5Nm1uMVdQWVIxMV9rZURaay01VWJiS3RjM3N1VUZkS2NpQTB1YUppVG0zZkVY?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "Iran war paralyses air traffic across the Middle East - BGNES",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXJrV0ZLdVBiZmxJY25zamJVQUg2NG41WFZLSE9SSVplQjVIWmxpVXJoRGJ0NlZ6N2oxNzBCV1R2YnpGVkF4eFR4LTZqZkdTSXVUWU44RTlJVU9kejNacjlHWjJuTXpNNGhZVTk4QnNDQ21BQmN3UUViVDdoa25BaWp6S29CVzZGMUhKUw?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "KRG says Dana Gas halted production amid renewed regional war - Rudaw",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUnJGblZZVkFaODhaQ1hwSlB4UGNVcWRjbzZQWXp5czVjcXZMaHo2c0JlU2k2QnpQSHhPM1RWYVpMd2pZVHJKRWtLeklBT2NqUXl0M1NUaUZhaURiMFAyaHM0LXdJcVpJZ0ZSSVV4alo0bmt5dG43MGp4TnkwY2NpUGNLQmRjelNzVTlQNENIMzFMY0pBTTRqZEZHNjBoaU5MS3gteE5oWXNReVJfZUZMektJWjhaNW8?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtQTAyLTh5a0FMMl9aWTNrdTZrVk5nYVVjT1Z2WFBCVU9UNWlKblVadms4VEM4d0tCWEtiMmQ4QkJINVpOeHV5WXVWMXdscm5t?oc=5",
+   "level": "yellow",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "Trump is world’s top terrorist as US launches new war on Iran - Socialist Worker",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQVZITnQ0bzNKci02RlN5MnVhRElyeGluSUJDNURHeFpCRTcyR0s0QlNaZXRpMHRPUmxyUGw2dU5fbHhOMjJoRkhRTkZLZ0xsUDV1cGRNbi1EenNERXRXWVREQnJWN092Q2ZzSklZSV9lWnF1N3ZBcHFnRUNXVTRhLUZVVzlUQ2ktZ19WTFRRU1BCRUZGQTF2NzNsQWZNWkpJQ0lJWGtjQTI?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "Oil could soar to $100 and higher after new strikes in the Middle East — forecast - Українські Національні Новини (УНН)",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVl3Z1R0X0x3THV0b2ltYzgxM0pMNWVqa09DRUJITHRjUFJiOFVDb25zdkVJVjZleGxOMzZjZDU2NmYtN0lrZWlZSUgyem1wUXVQSHBud1ZIeW9vTmJxOVl4MUlNM21IUHlNMnV6Nkt5MDVYUlJmWnhiQURKaXhwT01ORklFX2FwZDFHRm9HQ0Nzc3lSTnAyX0NlMUU5WG1JSzNoRlV0WGRXcWPSAaoBQVVfeXFMT1M5OGF5OV84VzBqRkl0NC1iX0Jra3NMUWZLRFpzWEZadjlneUpHNTNOcWc1YzFUcUllbnQ2dkNNLUNoaW12UDZieFFLRkFLSEthS0lnSHlLREZJQ01YWDNWcnRrVEdnelE1ZzVCUDgwLUZuYVFCTTRmTDN5aHA3LUhFQ3o3eGNLUll1VjhQbVMybkQ3WThXclg0cHdxZUZINFJuekRwY0ZpRnc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "中性",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "Iran under attack again: How the war might unfold this time - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOMHVfV3N5MHBhQmU2cGptMjJWc19uWURMenA0dHdrYk9FcTM5Yy14bloxZ0lia0J5Q2RqV1ktREdyb0QzNjFteW4xYzBndFFKOFdQbzNreGtXU251T0NUZ05yd005SDR4YWVqOEFnOTJ4d1A2T3Fvd1ZBOGlCenIzUUZuSy1pXzRDR05EalJ3QjlFblplSzdOaF95NlZZZ2NWMnh1Sjg4SzBUMzYybEUxT1FwYTF3WXBBMTNpeGRKS2REZ3B6WDBiZTBFaVIwaFliSGNkZXdsakNXNTdUUnpicmQ3RWdMUkNUVXF2QW5VcC12ZGhidFJRNEQ5UTNzY3I2QlU5N1ZFOHk0U1R0UXEwYUlrM1poYmJ2ZXc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "US and Israel target Iran's leadership in overnight strikes relaunching unpopular war - Herald Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSE1oa3ZHcGpQTEdTWWJwcm5FVUZsTlJweHQyU0lwU28tdW9zQnNvQnMzei1iVUN1eElJU0lFVEdIUnJWemh6V19hbEd0VVpnT09tcVF3Y1FkaFVFcjNzZXF3c3JqQVhsLWxpdHJxZllOajZuX0Y0LVNWOXlDc1BxQVgxeHZmX0gtaEpDR2ZadEhOcmlxLURBLTAzNzh3QUtkZkZnRHl5MUR5VldpS1NyWlVpZzhydEN0MVhyYW5MQXdzemtWMWFfb2tEMEJqajNBTHVYWWlwV1NpZWswVjBiZEhZV2JLRXpfOGQyWmtoUS1mUk1TdW5yZ2t5S0NqY1UyT3RaMzkzMUt3Y1h0YUw2SQ?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  },
+  {
+   "time": "01-02 19:46",
+   "source": "Google新闻·地缘",
+   "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation - France 24",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDhnbzJnNkRRZGdvZkgteVFvYk1LdXZQZzdrV2EtOWJySmlQbi01X2VSVWxyX2hVOGtqYXQwRTZqMGc0MDQ4aGRfMTVvVHNsT3B4ak9HZk8xczhCOE44Y1UyVXlCLTlhYTgxWjBqWDlqcllJWVNkTEV3UldPQVNUdWlxbTBNR2Y2bHBZUDVESmt2Y3ZrMm1QTll0OHlFYi1kMHc?oc=5",
+   "level": "gray",
+   "relevance": "间接",
+   "lean": "利空（弱）",
+   "title_zh": "",
+   "reason": "",
+   "lean_src": "规则"
+  }
+ ]
+}
